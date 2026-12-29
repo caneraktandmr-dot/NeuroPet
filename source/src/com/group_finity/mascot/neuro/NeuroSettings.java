@@ -68,7 +68,7 @@ final class NeuroSettings {
         if (f == null) {
             f = Font.DIALOG;
             for (String x : (lang.equals("ja") ? "Yu Gothic UI,Meiryo UI,Meiryo,Yu Gothic,MS UI Gothic" : lang.equals("ko") ? "Malgun Gothic,Gulim" : lang.equals("zh-CN") ? "Microsoft YaHei UI,Microsoft YaHei,SimSun"
-                    : lang.equals("en") ? "Segoe UI,Tahoma" : "Microsoft JhengHei UI,Microsoft JhengHei,微軟正黑體").split(","))
+                    : (lang.equals("en") || lang.equals("tr")) ? "Segoe UI,Tahoma" : "Microsoft JhengHei UI,Microsoft JhengHei,微軟正黑體").split(","))
                 if (!new Font(x, Font.PLAIN, 12).getFamily().equals(Font.DIALOG)) { f = x; break; }
             FAMILY.put(lang, f);
         }

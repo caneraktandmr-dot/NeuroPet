@@ -1,756 +1,756 @@
 # the words of menus and settings: zh-TW (as in the program), en, ja, ko, zh-CN; made by lines/make_ui.py
-Neuro 桌寵設定	Neuro pet settings	Neuro デスクトップペット設定	Neuro 데스크톱 펫 설정	Neuro 桌宠设置
-Neuro 桌寵	Neuro pet	Neuro ペット	Neuro 펫	Neuro 桌宠
-設定	Settings	設定	설정	设置
-設定…	Settings…	設定…	설정…	设置…
-除了你按「安裝」、從網站點歌，和自己設定的 NeoTTS／Ollama 位址，全部在本機執行。	Everything runs on this PC, except when you press "Install", pick a song from the site, or enter your own NeoTTS/Ollama address.	「インストール」を押したとき、サイトから曲を選んだとき、自分で設定した NeoTTS／Ollama のアドレス以外は、すべてこの PC で動きます。	"설치"를 누르거나 사이트에서 노래를 고르거나 직접 정한 NeoTTS/Ollama 주소를 쓸 때 말고는 모두 이 PC에서 실행돼요.	除了你按「安装」、从网站点歌，和自己设置的 NeoTTS／Ollama 地址，全部在本机运行。
-還原這一頁的預設值	Reset this page	このページを初期値に戻す	이 페이지 기본값으로	还原这一页的默认值
-取消	Cancel	キャンセル	취소	取消
-儲存	Save	保存	저장	保存
-點一下挑顏色	Click to pick a color	クリックして色を選ぶ	클릭해서 색 고르기	点一下挑颜色
-點一下切換深色／淺色桌面	Click for a dark / light desktop	クリックで背景の明暗を切り替え	클릭하면 어두운 / 밝은 배경으로	点一下切换深色／浅色桌面
-即時預覽（點一下換背景）	Live preview (click to change the background)	プレビュー（クリックで背景を変更）	미리 보기 (클릭하면 배경 변경)	实时预览（点一下换背景）
-語言	Language	言語	언어	语言
-牠們寫什麼字、說什麼話，字下面要不要附上翻譯。	What they write, what they speak, and whether there is a translation under the text.	表示する文字、話す言葉、文字の下に翻訳を付けるかどうか。	어떤 언어로 쓰고 말할지, 글자 아래에 번역을 붙일지 정해요.	它们写什么字、说什么话，字下面要不要附上翻译。
-不顯示	Off	表示しない	끄기	不显示
-跟 Windows 一樣	Same as Windows	Windows と同じ	Windows와 같게	跟 Windows 一样
-牠們	They	みんな	다들	它们
-文字	Text	文字	글자	文字
-頭上出現的字	The words above their heads	頭の上に出る文字	머리 위에 나오는 글자	头上出现的字
-語音	Voice	声	목소리	语音
-只有英文和中文兩種	English or Chinese only	英語と中国語だけです	영어와 중국어만 있어요	只有英文和中文两种
-英文	English	英語	영어	英文
-中文	Chinese	中国語	중국어	中文
-翻譯字幕	Translation	翻訳字幕	번역 자막	翻译字幕
-在字的下面用小字附上翻譯	In small letters under the text	文字の下に小さく翻訳を付ける	글자 아래에 작게 번역을 붙여요	在字的下面用小字附上翻译
-日文和韓文：台詞庫裡的句子都翻好了。小模型臨時想的話，日文和韓文翻得不好，所以選了這兩種的時候，牠們自己開口只講台詞庫裡的話；你跟牠們說話時還是會回答，只是偶爾會怪怪的。	Japanese and Korean: every line in the library is translated. What the small AI makes up on the spot does not translate well into these two, so with them they only use library lines when they talk by themselves. They still answer you, just a little oddly at times.	日本語と韓国語：台詞集の台詞はすべて翻訳済みです。小さなAIがその場で考えた言葉は、この2つの言語にはうまく訳せないので、自分から話すときは台詞集の台詞だけを使います。話しかければ答えますが、たまに少し変な文になります。	일본어와 한국어: 대사집의 대사는 전부 번역되어 있어요. 작은 AI가 즉석에서 지어낸 말은 이 두 언어로 잘 번역되지 않아서, 스스로 말할 때는 대사집의 대사만 써요. 말을 걸면 대답은 하지만 가끔 조금 어색할 수 있어요.	日文和韩文：台词库里的句子都翻好了。小模型临时想的话，日文和韩文翻得不好，所以选了这两种的时候，它们自己开口只讲台词库里的话；你跟它们说话时还是会回答，只是偶尔会怪怪的。
-選單	Menus	メニュー	메뉴	菜单
-選單和設定的語言	Language of menus and settings	メニューと設定の言語	메뉴와 설정의 언어	菜单和设置的语言
-字幕外觀	Captions	字幕	자막	字幕外观
-講話時頭上出現的字。預設是跟直播一樣的字幕：白字、深色描邊、沒有底框，邊講邊一個字一個字出現。	The words above their heads. By default like captions on a stream: white with a dark outline and no box, appearing letter by letter as they speak.	話すときに頭の上に出る文字です。初期設定は配信の字幕と同じで、白文字に濃いふち取り、枠なし、話すのに合わせて1文字ずつ出ます。	말할 때 머리 위에 나오는 글자예요. 기본은 방송 자막처럼 흰 글자에 진한 테두리, 상자 없이 말하는 속도에 맞춰 한 글자씩 나와요.	讲话时头上出现的字。默认是跟直播一样的字幕：白字、深色描边、没有底框，边讲边一个字一个字出现。
-樣式	Style	スタイル	스타일	样式
-顯示方式	Shown as	表示のしかた	표시 방식	显示方式
-泡泡的底色、邊框都可以自己調	The colors of the bubble can be changed below	吹き出しの色や枠は下で変えられます	말풍선의 배경색과 테두리는 아래에서 바꿀 수 있어요	泡泡的底色、边框都可以自己调
-直播字幕	Captions	配信字幕	방송 자막	直播字幕
-對話泡泡	Bubble	吹き出し	말풍선	对话泡泡
-逐字出現	Letter by letter	1文字ずつ表示	한 글자씩 표시	逐字出现
-跟著語音的長度一個字一個字打出來	Typed out in time with the voice	声の長さに合わせて1文字ずつ出します	목소리 길이에 맞춰 한 글자씩 나와요	跟着语音的长度一个字一个字打出来
-離頭頂的距離	Distance from the head	頭からの距離	머리와의 거리	离头顶的距离
-像素；負數會再往下貼近頭髮	Pixels; below 0 is closer to the hair	ピクセル。マイナスにすると髪に近づきます	픽셀. 음수면 머리카락에 더 가까워져요	像素；负数会再往下贴近头发
-一行最寬	Widest line	1行の最大幅	한 줄 최대 너비	一行最宽
-像素；超過就換行	Pixels; longer text goes on in the next line	ピクセル。超えると改行します	픽셀. 넘으면 줄을 바꿔요	像素；超过就换行
-字體	Fonts	フォント	글꼴	字体
-英文字體	Latin font	英字フォント	영문 글꼴	英文字体
-預設 First Coffee（直播字幕那套）	Default: First Coffee (the one from the stream captions)	初期設定は First Coffee（配信の字幕と同じ）	기본: First Coffee (방송 자막에 쓰는 글꼴)	默认 First Coffee（直播字幕那套）
-中文字體	Chinese, Japanese, Korean font	日本語・中国語・韓国語フォント	한중일 글꼴	中文字体
-預設源泉圓體 Heavy；兩套都在 fonts 資料夾	Default: GenSenRounded Heavy; both are in the folder "fonts"	初期設定は源泉圓體 Heavy。どちらも fonts フォルダーにあります	기본: GenSenRounded Heavy. 둘 다 fonts 폴더에 있어요	默认源泉圆体 Heavy；两套都在 fonts 文件夹
-字體大小	Font size	文字の大きさ	글자 크기	字体大小
-直播字幕的顏色	Colors of the captions	配信字幕の色	방송 자막 색	直播字幕的颜色
-字的顏色	Text color	文字の色	글자 색	字的颜色
-描邊顏色	Outline color	ふちの色	테두리 색	描边颜色
-描邊粗細	Outline width	ふちの太さ	테두리 두께	描边粗细
-0 = 不描邊	0 = no outline	0 = ふちなし	0 = 테두리 없음	0 = 不描边
-淡淡的陰影	Soft shadow	うすい影	옅은 그림자	淡淡的阴影
-在淺色桌面上比較看得清楚	Easier to read on a light desktop	明るい背景でも読みやすくなります	밝은 바탕화면에서 더 잘 보여요	在浅色桌面上比较看得清楚
-對話泡泡的顏色	Colors of the bubble	吹き出しの色	말풍선 색	对话泡泡的颜色
-底色	Background	背景色	배경색	底色
-底色不透明度	Background opacity	背景の不透明度	배경 불투명도	底色不透明度
-100% = 完全不透明	100% = solid	100% = 透けない	100% = 완전 불투명	100% = 完全不透明
-邊框顏色	Border color	枠の色	테두리 색	边框颜色
-講話	Talking	おしゃべり	말하기	讲话
-牠們多久講一次話、被叫閉嘴後安靜多久。	How often they talk, and how long they are quiet when told to.	どのくらいの間隔で話すか、だまってと言われたらどのくらい静かにするか。	얼마나 자주 말할지, 조용히 하라고 하면 얼마나 조용히 있을지 정해요.	它们多久讲一次话、被叫闭嘴后安静多久。
-讓牠們講話	Let them talk	しゃべらせる	말하게 하기	让它们讲话
-自己隨機講話、回你的話	On their own, and when you talk to them	自分から話したり、返事をしたりします	스스로 말하고 대답도 해요	自己随机讲话、回你的话
-顯示字幕	Show captions	字幕を出す	자막 표시	显示字幕
-關掉就只有聲音	Without them there is only the voice	オフにすると声だけになります	끄면 목소리만 나와요	关掉就只有声音
-平均幾秒講一次話	Seconds between two remarks, on average	平均で何秒ごとに話すか	평균 몇 초마다 말할지	平均几秒讲一次话
-字幕至少顯示幾秒	Captions stay for at least … seconds	字幕を最低何秒出すか	자막 최소 표시 시간(초)	字幕至少显示几秒
-安靜	Quiet	静かに	조용히	安静
-叫牠閉嘴後安靜幾秒	Quiet for … seconds after "Shush"	「だまって」のあと何秒静かにするか	'조용히 해' 뒤에 조용한 시간(초)	叫它闭嘴后安静几秒
-右鍵選單的「閉嘴」，或點一下字幕	"Shush" in the right-click menu, or a click on the caption	右クリックメニューの「だまって」、または字幕をクリック	오른쪽 클릭 메뉴의 '조용히 해' 또는 자막 클릭	右键菜单的「闭嘴」，或点一下字幕
-說「別吵」時安靜幾分鐘	Quiet for … minutes after "be quiet"	「静かにして」のあと何分静かにするか	'조용히 있어'라고 했을 때 조용한 시간(분)	说「别吵」时安静几分钟
-在「跟牠們說話」裡說「我要工作了別吵」之類的話	When you type something like "I need to work, be quiet" in "Talk to them"	「話しかける」で「仕事するから静かにして」などと書いたとき	'말 걸기'에서 "나 일해야 돼, 조용히 해" 같은 말을 했을 때	在「跟它们说话」里说「我要工作了别吵」之类的话
-固定的台詞用預錄語音；牠們臨時想出來的話，由處理器當場念出來，不吃顯卡。	Library lines are recorded. What they make up is read aloud by the processor on the spot, without using the graphics card.	決まった台詞は録音済みの声です。その場で考えた言葉はCPUで読み上げるので、グラフィックボードは使いません。	정해진 대사는 미리 녹음된 목소리예요. 즉석에서 지어낸 말은 CPU가 바로 읽어 주고 그래픽 카드는 쓰지 않아요.	固定的台词用预录语音；它们临时想出来的话，由处理器当场念出来，不吃显卡。
-開啟語音	Voice on	声を出す	목소리 켜기	打开语音
-音量	Volume	音量	음량	音量
-播放預錄語音	Play the recordings	録音済みの声を使う	녹음된 목소리 재생	播放预录语音
-voice 資料夾裡的 {0} 段	{0} in the folder "voice"	voice フォルダーの {0} 個	voice 폴더에 {0}개	voice 文件夹里的 {0} 段
-忙碌或遊戲模式時照樣播預錄語音	Recordings also when busy or in game mode	忙しいときやゲームモードでも録音済みの声を流す	바쁠 때나 게임 모드에서도 녹음된 목소리 재생	忙碌或游戏模式时照样播预录语音
-Tutel 的啾啾聲	Tutel's squeaks	Tutel の鳴き声	Tutel의 뀨 소리	Tutel 的啾啾声
-程式合成的聲音	Made by the program	プログラムで合成した音	프로그램이 합성한 소리	程序合成的声音
-臨時想的話	What they make up	その場で考えた言葉	즉석에서 지어낸 말	临时想的话
-怎麼念	Read aloud by	読み上げ方	읽는 방법	怎么念
-用處理器念時會多用約 1.4 GB 記憶體；電腦忙、記憶體不夠或一陣子沒用到就自動關掉	The processor voice needs about 1.4 GB of memory. It stops by itself when the PC is busy, memory is short or nobody used it for a while	CPUで読むときはメモリを約1.4 GB使います。PCが忙しいとき、メモリが足りないとき、しばらく使わないときは自動で終了します	CPU로 읽을 때는 메모리를 약 1.4 GB 더 써요. PC가 바쁘거나 메모리가 모자라거나 한동안 안 쓰면 저절로 꺼져요	用处理器念时会多用约 1.4 GB 内存；电脑忙、内存不够或一阵子没用到就自动关掉
-用處理器念	The processor	CPUで読む	CPU로 읽기	用处理器念
-用 NeoTTS 念（要自己開著，吃顯卡）	NeoTTS (you start it; uses the graphics card)	NeoTTS（自分で起動、GPU使用）	NeoTTS (직접 켜야 함, GPU 사용)	用 NeoTTS 念（要自己开着，吃显卡）
-不念，只顯示文字	Nobody, text only	読まない（文字だけ）	읽지 않고 글자만	不念，只显示文字
-目前狀態：<b>{0}</b>。還不能念的時候，牠們會改說錄好的台詞。	Right now: <b>{0}</b>. While it is not ready they use recorded lines.	今の状態：<b>{0}</b>。まだ読めないあいだは録音済みの台詞を話します。	지금 상태: <b>{0}</b>. 아직 읽을 수 없을 때는 녹음된 대사를 말해요.	目前状态：<b>{0}</b>。还不能念的时候，它们会改说录好的台词。
-幾分鐘沒用到就關掉	Stops after … minutes without use	何分使わなければ終了するか	몇 분 안 쓰면 끌지	几分钟没用到就关掉
-NeoTTS 程式	The program NeoTTS	NeoTTS	NeoTTS 프로그램	NeoTTS 程序
-NeoTTS 位址	NeoTTS address	NeoTTS のアドレス	NeoTTS 주소	NeoTTS 地址
-預設 http://127.0.0.1:18600	Default: http://127.0.0.1:18600	初期値は http://127.0.0.1:18600	기본값 http://127.0.0.1:18600	默认 http://127.0.0.1:18600
-Neuro 的音色名稱	Name of Neuro's voice	Neuro の声の名前	Neuro 목소리 이름	Neuro 的音色名称
-Evil 的音色名稱	Name of Evil's voice	Evil の声の名前	Evil 목소리 이름	Evil 的音色名称
-自動啟動 NeoTTS 的指令	Command that starts NeoTTS	NeoTTS を起動するコマンド	NeoTTS를 켜는 명령	自动启动 NeoTTS 的指令
-留空＝不自動開，只在你自己開著時使用	Empty = never started, only used while you have it open	空欄＝自動では起動せず、開いているときだけ使います	비워 두면 자동으로 켜지 않고, 직접 켜 둔 동안만 써요	留空＝不自动开，只在你自己开着时使用
-NeoTTS 資料夾	NeoTTS folder	NeoTTS のフォルダー	NeoTTS 폴더	NeoTTS 文件夹
-用處理器念的時候，聲音檔案也是從這裡讀	The processor voice reads its files from here too	CPUで読むときも、声のファイルはここから読みます	CPU로 읽을 때도 목소리 파일은 여기서 읽어요	用处理器念的时候，声音文件也是从这里读
-小模型與偷看	Small AI & peeking	小さなAIとのぞき見	작은 AI와 엿보기	小模型与偷看
-本機小模型（Ollama）會讓牠們說出台詞庫以外的話，也比較聽得懂你打的字。	A small AI on this PC (Ollama) lets them say things that are not in the library, and understand better what you type.	このPCで動く小さなAI（Ollama）があると、台詞集にない言葉も話し、入力した文もよく分かるようになります。	이 PC에서 도는 작은 AI(Ollama)가 있으면 대사집에 없는 말도 하고, 입력한 말도 더 잘 알아들어요.	本机小模型（Ollama）会让它们说出台词库以外的话，也比较听得懂你打的字。
-使用本機小模型	Use the small AI	小さなAIを使う	작은 AI 사용	使用本机小模型
-已經附在桌寵的資料夾裡，不用另外安裝	It came with the pet, nothing to install	ペットのフォルダに入っているので、インストールは不要です	펫 폴더에 들어 있어서 따로 설치하지 않아도 돼요	已经附在桌宠的文件夹里，不用另外安装
-附的這份只會用 CPU；要用顯卡請自己安裝 Ollama，再改下面的位址	The one that came with the pet only uses the processor; for the graphics card install Ollama yourself and change the address below	付属のものはCPUだけで動きます。GPUを使うには自分でOllamaを入れて、下のアドレスを変えてください	함께 들어 있는 것은 CPU만 써요. 그래픽카드를 쓰려면 Ollama를 직접 설치하고 아래 주소를 바꾸세요	附的这份只会用 CPU；要用显卡请自己安装 Ollama，再改下面的地址
-用處理器念的聲音檔案已經附在桌寵的資料夾裡，這裡不用填	The files for speaking with the processor came with the pet, nothing to fill in here	CPUで話すためのファイルはペットのフォルダに入っています。ここは入力不要です	CPU로 말할 때 쓰는 파일은 펫 폴더에 들어 있어요. 여기는 비워 둬도 돼요	用处理器念的声音文件已经附在桌宠的文件夹里，这里不用填
-沒裝 Ollama 時會自動改用台詞庫	Without Ollama they use the library	Ollama がなければ台詞集を使います	Ollama가 없으면 대사집을 써요	没装 Ollama 时会自动改用台词库
-模型	Model	モデル	모델	模型
-1.5b 約 1GB；3b 比較聰明但比較慢	1.5b is about 1 GB; 3b is smarter but slower	1.5b は約1GB。3b のほうが賢いですが遅くなります	1.5b는 약 1GB, 3b는 더 똑똑하지만 느려요	1.5b 约 1GB；3b 比较聪明但比较慢
-小模型用顯卡	Small AI on the graphics card	小さなAIをGPUで動かす	작은 AI를 GPU로 실행	小模型用显卡
-預設關閉＝只用 CPU，不佔顯存	Off = processor only, no video memory used	オフ＝CPUだけで動き、VRAMを使いません	끄면 CPU만 쓰고 비디오 메모리는 안 써요	默认关闭＝只用 CPU，不占显存
-台詞由小模型產生的機率	Chance of a made-up line	AIが台詞を作る確率	AI가 대사를 지어낼 확률	台词由小模型产生的几率
-Ollama 位址	Ollama address	Ollama のアドレス	Ollama 주소	Ollama 地址
-閒置多久卸載模型	Unload the model after	使わないモデルを終了するまで	안 쓰면 모델을 내릴 때까지	闲置多久卸载模型
-例如 3m	For example 3m (3 minutes)	例：3m（3分）	예: 3m (3분)	例如 3m
-偷看視窗標題	Peeking at window titles	ウィンドウのタイトルをのぞく	창 제목 엿보기	偷看窗口标题
-偷看目前視窗的標題	Peek at the title of the current window	今のウィンドウのタイトルを見る	지금 창의 제목 보기	偷看目前窗口的标题
-只讀視窗標題文字，不記錄鍵盤；除非你打開上面的「可以把視窗標題送過去」，不會上傳。關掉的話「我在幹嘛」也不看	Reads only the title. Nothing you type is recorded, and nothing is uploaded unless you turn on "Window titles may be sent" (online model). When off, "What am I doing?" does not look either	タイトルの文字だけを読みます。キー入力は記録しません。「ウィンドウのタイトルを送ってもよい」をオンにしない限り、送信もしません。オフにすると「私、何してる？」でも見ません	제목 글자만 읽어요. 키 입력은 기록하지 않고, "창 제목을 보내도 됨"을 켜지 않으면 업로드도 안 해요. 끄면 '내가 뭐 하고 있게?'라고 해도 보지 않아요	只读窗口标题文字，不记录键盘；除非你打开上面的「可以把窗口标题送过去」，不会上传。关掉的话「我在干嘛」也不看
-切換程式時馬上有反應	React when you switch programs	アプリを切り替えたらすぐ反応	프로그램을 바꾸면 바로 반응	切换程序时马上有反应
-打開或切到另一種程式，停留幾秒就會有一隻吐槽；同一種 15 分鐘內只講一次	A few seconds after you open another kind of program one of them comments on it; only once in 15 minutes for each kind	別の種類のアプリを開いて数秒たつと、だれかがひとこと言います。同じ種類は15分に1回だけです	다른 종류의 프로그램을 열고 몇 초 지나면 한 명이 한마디 해요. 같은 종류는 15분에 한 번만요	打开或切到另一种程序，停留几秒就会有一只吐槽；同一种 15 分钟内只讲一次
-平常聊到視窗的機率	Chance to talk about your window	ウィンドウの話をする確率	창 이야기를 할 확률	平常聊到窗口的几率
-0～1；同一個程式待越久，會聊得越少	0 to 1; the longer you stay in one program, the less they talk about it	0～1。同じアプリを長く使うほど話題にしなくなります	0~1. 한 프로그램을 오래 쓸수록 덜 이야기해요	0～1；同一个程序待越久，会聊得越少
-不讀的標題關鍵字	Never read titles with	読まないタイトルのキーワード	읽지 않을 제목 키워드	不读的标题关键字
-一行一個。無痕視窗、網路銀行、密碼管理程式本來就不讀。畫面上有這些視窗時，問「我在幹嘛」也不會截圖	One per line. Private windows, online banking and password managers are never read anyway. While such a window is visible, "What am I doing?" takes no screenshot	1行に1つ。シークレットウィンドウ、ネットバンキング、パスワード管理ソフトはもともと読みません。画面にあるあいだは「私、何してる？」でもスクリーンショットを撮りません	한 줄에 하나씩. 시크릿 창, 인터넷 뱅킹, 비밀번호 관리 프로그램은 원래 읽지 않아요. 이런 창이 화면에 있으면 '내가 뭐 하고 있게?'라고 해도 스크린샷을 찍지 않아요	一行一个。无痕窗口、网络银行、密码管理程序本来就不读。画面上有这些窗口时，问「我在干嘛」也不会截屏
-問「我在幹嘛？」時看螢幕	Looking at the screen for "What am I doing?"	「私、何してる？」で画面を見る	'내가 뭐 하고 있게?' 때 화면 보기	问「我在干嘛？」时看屏幕
-允許截圖給看圖模型看	Let the picture AI see a screenshot	画像AIにスクリーンショットを見せる	그림 AI에게 스크린샷 보여 주기	允许截屏给看图模型看
-只在你問的時候截一張目前螢幕，只送到本機 Ollama，不存檔、不上傳	One picture of the current screen, only when you ask. It goes to Ollama on this PC only and is neither saved nor uploaded	聞かれたときだけ今の画面を1枚撮り、このPCの Ollama にだけ渡します。保存も送信もしません	물어볼 때만 지금 화면을 한 장 찍어 이 PC의 Ollama에만 보내요. 저장도 업로드도 안 해요	只在你问的时候截一张目前屏幕，只送到本机 Ollama，不保存、不上传
-看圖模型	Picture AI	画像AI	그림 AI	看图模型
-qwen3-vl:2b 約 1.9GB；沒裝時改看視窗標題來猜	qwen3-vl:2b is about 1.9 GB; without it they guess from the window titles	qwen3-vl:2b は約1.9GB。なければウィンドウのタイトルから当てます	qwen3-vl:2b는 약 1.9GB. 없으면 창 제목을 보고 맞혀요	qwen3-vl:2b 约 1.9GB；没装时改看窗口标题来猜
-看圖模型用顯卡	Picture AI on the graphics card	画像AIをGPUで動かす	그림 AI를 GPU로 실행	看图模型用显卡
-用顯卡幾秒就看好，不用的話約半分鐘；電腦忙或遊戲模式時不會看圖	A few seconds with the graphics card, about half a minute without; not used while the PC is busy or in game mode	グラボなら数秒、なしだと30秒ほど。PC が忙しいときやゲームモードでは見ません	그래픽카드로는 몇 초, 없으면 30초쯤 걸려요. PC가 바쁘거나 게임 모드일 때는 보지 않아요	用显卡几秒就看好，不用的话约半分钟；电脑忙或游戏模式时不会看图
-效能與遊戲	PC load & games	負荷とゲーム	성능과 게임	性能与游戏
-電腦很忙時，牠們不用小模型、不即時合成語音（預錄語音照樣播）。	While the PC is busy they use neither the small AI nor the live voice (recordings still play).	PCが忙しいときは、小さなAIもその場の読み上げも使いません（録音済みの声は流れます）。	PC가 바쁠 때는 작은 AI도 즉석 목소리도 쓰지 않아요(녹음된 목소리는 나와요).	电脑很忙时，它们不用小模型、不实时合成语音（预录语音照样播）。
-目前狀態：<b>{0}</b>	Right now: <b>{0}</b>	今の状態：<b>{0}</b>	지금 상태: <b>{0}</b>	目前状态：<b>{0}</b>
-忙碌中（{0}）	busy ({0})	忙しい（{0}）	바쁨 ({0})	忙碌中（{0}）
-不忙	not busy	忙しくない	안 바쁨	不忙
-{0}；安靜模式中	{0}; quiet mode	{0}、静かにしている最中	{0}, 조용한 상태	{0}；安静模式中
-遊戲模式	Game mode	ゲームモード	게임 모드	游戏模式
-手動關掉小模型和即時語音，直到你再關掉遊戲模式	Turns off the small AI and the live voice until you switch game mode off again	小さなAIとその場の読み上げを止めます。ゲームモードをオフにするまで続きます	게임 모드를 끌 때까지 작은 AI와 즉석 목소리를 꺼 둬요	手动关掉小模型和实时语音，直到你再关掉游戏模式
-自動偵測電腦很忙	Notice when the PC is busy	PCが忙しいのを自動で検知	PC가 바쁜지 자동으로 감지	自动检测电脑很忙
-關掉的話，下面的條件全部不生效	When off, none of the rules below count	オフにすると下の条件はすべて無効になります	끄면 아래 조건이 전부 적용되지 않아요	关掉的话，下面的条件全部不生效
-小模型暫停／恢復時跳出提示	Notice when the small AI pauses / is back	AIの停止・再開を知らせる	작은 AI가 멈추거나 돌아오면 알림	小模型暂停／恢复时跳出提示
-右下角的小卡片，5 秒後自己消失，點一下也會關掉	A small card in the corner for 5 seconds; a click closes it	右下に小さなカードが5秒出ます。クリックでも閉じます	오른쪽 아래에 작은 카드가 5초 동안 나와요. 클릭해도 닫혀요	右下角的小卡片，5 秒后自己消失，点一下也会关掉
-哪些情況要關掉小模型	When to pause the small AI	小さなAIを止める条件	작은 AI를 멈출 조건	哪些情况要关掉小模型
-CPU 使用率太高	Processor (CPU) under load	CPU使用率が高いとき	CPU 사용률이 높을 때	CPU 使用率太高
-取平均值，短暫衝高不算，牠們自己想話、念話也不算	On average: short peaks do not count, nor does their own thinking and speaking	平均値で見ます。一瞬の上昇や、AIと読み上げ自身の負荷は数えません	평균값으로 봐요. 잠깐 치솟는 것과 AI·목소리 자신의 사용량은 빼고 세요	取平均值，短暂冲高不算，它们自己想话、念话也不算
-　超過幾 %	above … %	何％を超えたら	몇 %를 넘으면	　超过几 %
-顯示卡使用率太高	Graphics card under load	GPU使用率が高いとき	GPU 사용률이 높을 때	显卡使用率太高
-每 10 秒讀一次；顯示卡在休息時（例如動態桌布）不算	Read every 10 seconds; an idling card (a moving wallpaper, say) does not count	10秒ごとに確認。省電力で動いているとき（動く壁紙など）は数えません	10초마다 확인해요. GPU가 쉬는 상태(움직이는 배경화면 등)는 세지 않아요	每 10 秒读一次；显卡在休息时（例如动态壁纸）不算
-最上層是全螢幕程式	A full-screen program is in front	全画面のアプリが前面にあるとき	전체 화면 프로그램이 맨 앞일 때	最上层是全屏程序
-全螢幕遊戲、全螢幕看影片等	Games, films and so on	全画面のゲームや動画など	전체 화면 게임이나 영상 등	全屏游戏、全屏看视频等
-這些連接埠有程式在用	A program uses one of these ports	これらのポートが使われているとき	이 포트를 쓰는 프로그램이 있을 때	这些端口有程序在用
-　連接埠	Ports	ポート	포트	　端口
-8188 是 ComfyUI；多個用逗號分隔	8188 is ComfyUI; separate several with commas	8188 は ComfyUI。複数はコンマで区切ります	8188은 ComfyUI. 여러 개는 쉼표로 구분해요	8188 是 ComfyUI；多个用逗号分隔
-這些程式在跑時要關掉小模型	Programs that pause the small AI	動いていたらAIを止めるアプリ	실행 중이면 작은 AI를 멈출 프로그램	这些程序在跑时要关掉小模型
-使用程式清單	Use the list	リストを使う	목록 사용	使用程序清单
-關掉的話，整份清單都不生效	When off, the whole list is ignored	オフにするとリスト全体が無効になります	끄면 목록 전체가 적용되지 않아요	关掉的话，整份清单都不生效
-每個程式可以單獨開關；預設全部照清單。下面可以加入你自己的遊戲（填執行檔名稱，例如 Palworld-Win64-Shipping.exe）。	Every program has its own switch. Add your own games below (the name of the program file, such as Palworld-Win64-Shipping.exe).	アプリごとにオン・オフできます。下に自分のゲームを追加できます（実行ファイル名。例：Palworld-Win64-Shipping.exe）。	프로그램마다 따로 켜고 끌 수 있어요. 아래에 내 게임을 추가할 수 있어요(실행 파일 이름, 예: Palworld-Win64-Shipping.exe).	每个程序可以单独开关；默认全部照清单。下面可以加入你自己的游戏（填程序文件名，例如 Palworld-Win64-Shipping.exe）。
-崩壞：星穹鐵道	Honkai: Star Rail	崩壊：スターレイル	붕괴: 스타레일	崩坏：星穹铁道
-原神	Genshin Impact	原神	원신	原神
-絕區零	Zenless Zone Zero	ゼンレスゾーンゼロ	젠레스 존 제로	绝区零
-英雄聯盟	League of Legends	リーグ・オブ・レジェンド	리그 오브 레전드	英雄联盟
-加入	Add	追加	추가	加入
-刪除	Remove	削除	삭제	删除
-心情與行為	Mood & behavior	気分と行動	기분과 행동	心情与行为
-心情、無聊、好感度會影響牠們做什麼、說什麼。	Mood, boredom and affection change what they do and say.	気分、退屈、好感度で、することや言うことが変わります。	기분, 심심함, 호감도에 따라 하는 행동과 말이 달라져요.	心情、无聊、好感度会影响它们做什么、说什么。
-心情、無聊、好感度系統	Mood, boredom and affection	気分・退屈・好感度	기분·심심함·호감도	心情、无聊、好感度系统
-幾分鐘沒理牠就跑來找滑鼠	Comes to the mouse after … lonely minutes	何分かまわないとマウスに来るか	몇 분 안 놀아 주면 마우스로 올지	几分钟没理它就跑来找鼠标
-Neuro 和 Evil 每小時大約吵幾次架	Squabbles of Neuro and Evil per hour	Neuro と Evil の1時間あたりのけんか	Neuro와 Evil의 시간당 말다툼 횟수	Neuro 和 Evil 每小时大约吵几次架
-互動	Interaction	ふれあい	상호작용	交互
-點牠會有反應	They react to clicks	クリックに反応する	클릭하면 반응	点它会有反应
-按頭＝摸頭（什麼姿勢都可以），點身體＝戳一下（連戳會生氣），點兩下＝打開說話視窗；抓著牠、一直盯著牠也會有反應	Press on the head = pat (in any pose), click on the body = poke (too many make her angry), double click = talk window. Holding her or staring at her does something too	頭を押す＝なでる（どんな姿勢でも）、体をクリック＝つつく（続けると怒ります）、ダブルクリック＝会話ウィンドウ。つかんだままや、じっと見つめても反応します	머리를 누르면 쓰다듬기(어떤 자세든), 몸을 클릭하면 콕 찌르기(계속하면 화내요), 더블클릭하면 대화 창. 잡고 있거나 계속 쳐다봐도 반응해요	按头＝摸头（什么姿势都可以），点身体＝戳一下（连戳会生气），点两下＝打开说话窗口；抓着它、一直盯着它也会有反应
-牠們會互相接話	They answer each other	おたがいに会話する	서로 말을 받아 주기	它们会互相接话
-一隻講完，另一隻有時會回嘴或附和；Neuro 和 Evil 也會自己聊起天來	When one has spoken, the other sometimes replies; Neuro and Evil also chat with each other	ひとりが話すと、もうひとりがときどき返事をします。Neuro と Evil だけでおしゃべりもします	한 명이 말하면 다른 한 명이 가끔 대꾸해요. Neuro와 Evil 둘이서 수다도 떨어요	一只讲完，另一只有时会回嘴或附和；Neuro 和 Evil 也会自己聊起天来
-接話的機率	Chance of a reply	返事をする確率	대꾸할 확률	接话的几率
-0～1；越高也越常自己聊起來	0 to 1; higher also means more chats between them	0～1。高いほどふたりのおしゃべりも増えます	0~1. 높을수록 둘이 수다도 더 자주 떨어요	0～1；越高也越常自己聊起来
-0～1	0 to 1	0～1	0~1	0～1
-坐在全螢幕的網頁和遊戲裡	Sit inside full-screen pages and games	全画面のページやゲームの中に座る	전체 화면 웹페이지와 게임 안에 앉기	坐在全屏的网页和游戏里
-找畫面裡的圖片、按鈕、框框來坐。只找顏色的邊緣，看完就丟：不認內容、不存檔、不上傳	They sit on pictures, buttons and boxes. Only edges of color are looked for: nothing is recognized, saved or uploaded	画像、ボタン、枠を見つけて座ります。色の境目を探すだけで、内容は認識せず、保存も送信もしません	그림, 버튼, 상자를 찾아 앉아요. 색의 경계만 찾고, 내용은 알아보지 않으며 저장도 업로드도 안 해요	找画面里的图片、按钮、框框来坐。只找颜色的边缘，看完就丢：不认内容、不保存、不上传
-打招呼	Greetings	あいさつ	인사	打招呼
-離開一陣子回來會說歡迎回來（鍵盤滑鼠都沒動才算離開）、早上說早安、半夜叫你去睡	Welcome back after a while away (no keyboard or mouse), good morning, and off to bed at night	しばらく離れて戻ると「おかえり」（キーボードもマウスも動かないとき）、朝は「おはよう」、夜中は「もう寝て」と言います	한동안 자리를 비웠다 오면(키보드·마우스가 안 움직인 경우) 어서 와, 아침엔 좋은 아침, 한밤중엔 자러 가라고 해요	离开一阵子回来会说欢迎回来（键盘鼠标都没动才算离开）、早上说早安、半夜叫你去睡
-離開幾分鐘算「回來」	Away for at least … minutes	何分離れたら「おかえり」か	몇 분 비우면 '어서 와'인지	离开几分钟算「回来」
-生氣	Anger	怒る	화내기	生气
-短時間被甩幾次就生氣	Angry after … throws in a short time	短い間に何回投げられたら怒るか	짧은 시간에 몇 번 던져지면 화낼지	短时间被甩几次就生气
-生氣時會躲開滑鼠、不想抱抱	She then avoids the mouse and wants no hugs	怒るとマウスをよけて、ハグもいやがります	화나면 마우스를 피하고 안기기도 싫어해요	生气时会躲开鼠标、不想抱抱
-「短時間」是幾秒	"A short time" in seconds	「短い間」は何秒か	'짧은 시간'은 몇 초	「短时间」是几秒
-生氣多久（秒）	Angry for … seconds	怒っている時間（秒）	화내는 시간(초)	生气多久（秒）
-摸摸牠會比較快消氣	Patting her helps	なでると早く機嫌が直ります	쓰다듬어 주면 빨리 풀려요	摸摸它会比较快消气
-{0}：心情 {1}、無聊 {2}、好感 {3}	{0}: mood {1}, boredom {2}, affection {3}	{0}：気分 {1}、退屈 {2}、好感 {3}	{0}: 기분 {1}, 심심함 {2}, 호감 {3}	{0}：心情 {1}、无聊 {2}、好感 {3}
-{0}：心情 {1}、無聊 {2}、好感 {3}（生氣中）	{0}: mood {1}, boredom {2}, affection {3} (angry)	{0}：気分 {1}、退屈 {2}、好感 {3}（怒っています）	{0}: 기분 {1}, 심심함 {2}, 호감 {3} (화남)	{0}：心情 {1}、无聊 {2}、好感 {3}（生气中）
-現在的狀態	Right now	今の様子	지금 상태	现在的状态
-桌寵基本	Basics	基本	기본	桌宠基本
-大小、畫質、能做哪些動作。原本工作列「設定」裡的東西都在這裡。	Size, quality and what they may do.	大きさ、画質、できる動作。	크기, 화질, 할 수 있는 동작.	大小、画质、能做哪些动作。原本任务栏「设置」里的东西都在这里。
-外觀	Looks	見た目	모습	外观
-大小（倍）	Size (times)	大きさ（倍）	크기(배)	大小（倍）
-原始大小是 1；改了會重新載入牠們	1 is the original size; they are loaded again after a change	1 が元の大きさ。変えると読み込み直します	1이 원래 크기예요. 바꾸면 다시 불러와요	原始大小是 1；改了会重新加载它们
-放大時的畫質	When enlarged	拡大したときの画質	확대했을 때 화질	放大时的画质
-像素：銳利的點陣風；平滑：柔和	Pixels: sharp dots; smooth: soft	ドット：くっきり。なめらか：やわらかい	픽셀: 또렷한 도트. 부드럽게: 매끈함	像素：锐利的点阵风；平滑：柔和
-像素	Pixels	ドット	픽셀	像素
-平滑	Smooth	なめらか	부드럽게	平滑
-流暢動作	Smooth movement	なめらかな動き	부드러운 움직임	流畅动作
-移動時每秒畫 60 次（原本 25 次），圖都是原圖；CPU 很忙或有全螢幕程式時自動減半	Drawn 60 times a second while moving (originally 25), always the original pictures; half of that when the processor is busy or a program fills the screen	動くとき毎秒60回描きます（元は25回）。絵は元のままです。CPUが忙しいときや全画面アプリがあるときは半分にします	움직일 때 초당 60번 그려요(원래 25번). 그림은 원본 그대로예요. CPU가 바쁘거나 전체 화면 프로그램이 있으면 절반으로 줄여요	移动时每秒画 60 次（原本 25 次），图都是原图；CPU 很忙或有全屏程序时自动减半
-補幀	In-between frames	中割り	중간 프레임	补帧
-動作之間多畫幾張圖。關掉就只用原本的圖，跟以前一樣；右鍵選單也可以開關	More drawings between the poses. When off only the original pictures are used, as before; also in the right-click menu	動きの間に絵を足します。オフにすると元の絵だけになります。右クリックメニューでも切り替えられます	동작 사이에 그림을 더 넣어요. 끄면 예전처럼 원래 그림만 써요. 오른쪽 클릭 메뉴에서도 바꿀 수 있어요	动作之间多画几张图。关掉就只用原本的图，跟以前一样；右键菜单也可以开关
-補幀用在哪裡	In-between frames for	中割りを使う動き	중간 프레임을 쓸 동작	补帧用在哪里
-全部動作：爬、坐、抱、掙扎這些也有重新畫的中間圖，原本的圖都還在	Everything: climbing, sitting, hugging and struggling have drawings of their own too; the original pictures are all still there	すべての動き：登る、座る、抱きつく、もがく動きにも中割りがあります。元の絵はすべて残っています	모든 동작: 오르기, 앉기, 안기, 버둥거리기에도 새로 그린 중간 그림이 있어요. 원래 그림은 모두 그대로예요	全部动作：爬、坐、抱、挣扎这些也有重新画的中间图，原本的图都还在
-全部動作	Everything	すべての動き	모든 동작	全部动作
-只有走路跑步	Walking and running	歩く・走るだけ	걷기와 달리기만	只有走路跑步
-活潑程度	Liveliness	元気さ	활발함	活泼程度
-越活潑越常換動作	The livelier, the more often they do something else	元気なほど動きがよく変わります	활발할수록 동작이 자주 바뀌어요	越活泼越常换动作
-普通	Normal	ふつう	보통	普通
-活潑	Lively	元気	활발	活泼
-允許的動作	What they may do	してもよい動き	허용할 동작	允许的动作
-丟來丟去	Throwing	投げる	던지기	丢来丢去
-丟視窗，也包含 Neuro 甩 Evil、丟 Tutel	Throwing windows, Neuro hurling Evil, throwing Tutel	ウィンドウを投げる、Neuro が Evil を振り回す、Tutel を投げる	창 던지기, Neuro가 Evil 던지기, Tutel 던지기	丢窗口，也包含 Neuro 甩 Evil、丢 Tutel
-分裂／複製	Cloning	分裂・複製	분열·복제	分裂／复制
-會自己多出一隻，而且一直留著	Now and then there is one more, and she stays	ときどきひとり増えて、そのまま残ります	가끔 한 명이 늘어나고 계속 남아요	会自己多出一只，而且一直留着
-暫時分身	Temporary clones	一時的な分身	임시 분신	暂时分身
-分出來的過一段時間會自己消失。開著的話，就算上面的「分裂／複製」關著也會分身，而且分出來的都是暫時的	Clones vanish after a while. With this on they clone themselves even when "Cloning" above is off, and all of those are temporary	分身はしばらくすると消えます。オンにすると、上の「分裂・複製」がオフでも分身し、すべて一時的なものになります	분신이 시간이 지나면 저절로 사라져요. 켜면 위의 '분열·복제'가 꺼져 있어도 분신하고, 전부 임시예요	分出来的过一段时间会自己消失。开着的话，就算上面的「分裂／复制」关着也会分身，而且分出来的都是暂时的
-分身幾秒後消失	A clone vanishes after … seconds	分身が何秒で消えるか	분신이 사라지기까지(초)	分身几秒后消失
-抓著牠、正在抱抱或開著選單時不會消失	Not while you hold her, during a hug or while her menu is open	つかんでいるとき、ハグの最中、メニューを開いているときは消えません	잡고 있거나, 안고 있거나, 메뉴가 열려 있으면 사라지지 않아요	抓着它、正在抱抱或开着菜单时不会消失
-最多同時幾隻分身	Clones at the same time, at most	同時に出せる分身の数	동시에 있을 수 있는 분신 수	最多同时几只分身
-分身自己不會再分身	Clones do not clone themselves	分身はもう分身しません	분신은 다시 분신하지 않아요	分身自己不会再分身
-變身	Transforming	変身	변신	变身
-例如變身成魔女	Into a witch, for example	たとえば魔女に	예를 들어 마녀로	例如变身成魔女
-被丟出去會撞到東西	Bump into things when thrown	投げられると物にぶつかる	던져지면 물건에 부딪히기	被丢出去会撞到东西
-可以跑到別的螢幕	May go to other screens	別のモニターにも行く	다른 모니터로도 가기	可以跑到别的屏幕
-音效	Sound effects	効果音	효과음	音效
-動作音效，不影響說話語音	Sounds of their actions; their voices are not affected	動きの効果音です。話す声には関係ありません	동작 효과음이에요. 말하는 목소리와는 상관없어요	动作音效，不影响说话语音
-其他	More	その他	기타	其他
-滑鼠穿透	Click-through	クリックを通す	클릭 통과	鼠标穿透
-開了以後點不到牠們（右鍵選單也叫不出來，要從工作列圖示關掉）	You can no longer click them (no right-click menu either; switch it off at the icon in the taskbar)	オンにするとクリックできなくなります（右クリックメニューも出ません。タスクバーのアイコンからオフにします）	켜면 클릭할 수 없어요(오른쪽 클릭 메뉴도 안 나와요. 작업 표시줄 아이콘에서 끄세요)	开了以后点不到它们（右键菜单也叫不出来，要从任务栏图标关掉）
-記住牠們的位置	Remember where they were	位置を覚える	위치 기억하기	记住它们的位置
-下次開啟時回到原本的地方	They start there the next time	次に起動したとき同じ場所に出ます	다음에 켜면 원래 있던 곳에서 시작해요	下次打开时回到原本的地方
-特效用分身	Clones for effects	エフェクト用の分身	효과용 분신	特效用分身
-給有特效動畫的角色用，Neuro、Evil、Tutel 都用不到	For characters with effect animations; Neuro, Evil and Tutel do not need it	エフェクトのあるキャラクター用です。Neuro、Evil、Tutel では使いません	효과 애니메이션이 있는 캐릭터용이에요. Neuro, Evil, Tutel은 안 써요	给有特效动画的角色用，Neuro、Evil、Tutel 都用不到
-每次啟動都先選角色	Choose the characters at every start	起動のたびにキャラクターを選ぶ	켤 때마다 캐릭터 고르기	每次启动都先选角色
-選擇角色…	Choose…	選ぶ…	고르기…	选择角色…
-要出現哪些角色	Which characters appear	出すキャラクター	나올 캐릭터	要出现哪些角色
-Neuro、Evil、Tutel…（會先儲存這裡的設定）	Neuro, Evil, Tutel… (saves these settings first)	Neuro、Evil、Tutel…（先にここの設定を保存します）	Neuro, Evil, Tutel… (먼저 이 설정을 저장해요)	Neuro、Evil、Tutel…（会先保存这里的设置）
-開啟…	Open…	開く…	열기…	打开…
-原版進階設定	Original advanced settings	元の詳細設定	원래의 고급 설정	原版高级设置
-可互動視窗清單、環境等較少用的選項（會先儲存這裡的設定）	Interactive windows, environment and other rare options (saves these settings first)	対象ウィンドウ、環境など、あまり使わない項目（先にここの設定を保存します）	상호작용할 창 목록, 환경 등 잘 안 쓰는 옵션 (먼저 이 설정을 저장해요)	可交互窗口清单、环境等较少用的选项（会先保存这里的设置）
-關閉選單（也可以點選單外面，或按 Esc）	Close the menu (or click outside it, or press Esc)	メニューを閉じる（外をクリック、または Esc でも）	메뉴 닫기 (밖을 클릭하거나 Esc를 눌러도 돼요)	关闭菜单（也可以点菜单外面，或按 Esc）
-心情：被摸會變好、被甩太多會變差｜好感：常跟牠說話、摸牠會上升｜無聊：太久沒理牠會跑來找滑鼠	Mood: better when petted, worse when thrown a lot | Affection: grows when you talk to her and pet her | Boredom: alone for too long, she comes to your mouse	気分：なでると良くなり、何度も投げると悪くなる｜好感：話しかけたりなでたりすると上がる｜退屈：長くかまわないとマウスに来る	기분: 쓰다듬으면 좋아지고 자꾸 던지면 나빠져요 | 호감: 말을 걸고 쓰다듬으면 올라가요 | 심심함: 오래 안 놀아 주면 마우스로 찾아와요	心情：被摸会变好、被甩太多会变差｜好感：常跟它说话、摸它会上升｜无聊：太久没理它会跑来找鼠标
-心情	Mood	気分	기분	心情
-好感	Affection	好感	호감	好感
-無聊	Boredom	退屈	심심함	无聊
-生氣中	Angry	怒っています	화났어요	生气中
-有點難過	A bit sad	少し悲しい	조금 슬퍼요	有点难过
-心情很好	In a great mood	ごきげん	기분 최고	心情很好
-暫時分身，{0} 秒後消失	Temporary clone, gone in {0} s	一時的な分身、あと{0}秒	임시 분신, {0}초 뒤 사라짐	暂时分身，{0} 秒后消失
-暫時分身，關掉選單就會消失	Temporary clone, gone when this menu closes	一時的な分身、メニューを閉じると消えます	임시 분신, 메뉴를 닫으면 사라져요	暂时分身，关掉菜单就会消失
-點外面或按 Esc 關閉	Click outside or press Esc to close	外をクリックか Esc で閉じる	밖을 클릭하거나 Esc로 닫기	点外面或按 Esc 关闭
-對話	Talk	会話	대화	对话
-對話與語音	Talk and voice	会話と声	대화와 목소리	对话与语音
-跟牠們說話…	Talk to them…	話しかける…	말 걸기…	跟它们说话…
-跟 {0} 說話…	Talk to {0}…	{0} に話しかける…	{0}에게 말 걸기…	跟 {0} 说话…
-打字給牠，例如「我在幹嘛？」「陪我聊天」；視窗裡也可以改成對大家說	Write to her, "What am I doing?" or "Chat with me" for example; in the window you can also talk to everyone	「私、何してる？」「おしゃべりしよう」などと書いてみてください。ウィンドウの中で全員あてにもできます	"내가 뭐 하고 있게?", "나랑 얘기하자"처럼 써 보세요. 창에서 모두에게 말할 수도 있어요	打字给它，例如「我在干嘛？」「陪我聊天」；窗口里也可以改成对大家说
-閉嘴	Shush	だまって	조용히 해	闭嘴
-馬上停止講話和語音，之後安靜一下子（點一下字幕也可以）	Stops all talk at once and keeps them quiet for a moment (a click on the caption does the same)	すぐに話すのをやめて、しばらく静かにします（字幕をクリックしても同じ）	바로 말을 멈추고 잠깐 조용히 있어요 (자막을 클릭해도 돼요)	马上停止讲话和语音，之后安静一下子（点一下字幕也可以）
-遊戲模式（關掉小模型和即時語音）	Game mode (no small AI, no live voice)	ゲームモード（AIと読み上げを止める）	게임 모드 (작은 AI와 즉석 목소리 끄기)	游戏模式（关掉小模型和实时语音）
-補幀（動作之間多畫的圖）	In-between frames (more drawings)	中割り（動きの間の絵）	중간 프레임 (동작 사이 그림)	补帧（动作之间多画的图）
-關掉就只用原本的圖，跟以前一樣；設定的「桌寵基本」裡可以改成只有走路和跑步補幀	When off only the original pictures are used, as before. In Settings, "Basics", you can have them for walking and running only	オフにすると元の絵だけになります。設定の「基本」で、歩く・走るだけにもできます	끄면 예전처럼 원래 그림만 써요. 설정의 '기본'에서 걷기와 달리기만으로 바꿀 수도 있어요	关掉就只用原本的图，跟以前一样；设置的「桌宠基本」里可以改成只有走路和跑步补帧
-安靜 {0} 分鐘	quiet for {0} minutes	{0}分静かにする	{0}분 동안 조용히	安静 {0} 分钟
-可以講話了	may talk again	話してよい	다시 말해도 됨	可以讲话了
-過來找滑鼠	come to the mouse	マウスのところへ来る	마우스로 오기	过来找鼠标
-去玩	go and play	遊びに行く	놀러 가기	去玩
-去玩（跟 {0}）	go and play (with {0})	遊びに行く（{0} と）	놀러 가기 ({0}와/과)	去玩（跟 {0}）
-抱抱	hug	ハグ	안기	抱抱
-丟 Tutel	throw Tutel	Tutel を投げる	Tutel 던지기	丢 Tutel
-坐下	sit down	座る	앉기	坐下
-跳舞	dance	踊る	춤추기	跳舞
-睡覺	sleep	寝る	자기	睡觉
-變回來	change back	元に戻る	원래대로	变回来
-聊天	chat	おしゃべり	수다	聊天
-兩個人聊天	the two of them talk	ふたりでおしゃべり	둘이서 수다	两个人聊天
-偷看你在幹嘛	peek at what you are doing	何をしているかのぞく	뭐 하는지 엿보기	偷看你在干嘛
-說說自己在幹嘛	tell what she is doing	自分が何をしているか話す	자기가 뭐 하는지 말하기	说说自己在干嘛
-變出分身	make a clone	分身を出す	분신 만들기	变出分身
-收回分身	clones gone	分身を消す	분신 없애기	收回分身
-聽不懂，亂做一通	no idea, does something random	分からないので適当にやる	못 알아듣고 아무거나 하기	听不懂，乱做一通
-大家	Everyone	みんな	모두	大家
-{0}：{1}（小模型）	{0}: {1} (small AI)	{0}：{1}（AI）	{0}: {1} (작은 AI)	{0}：{1}（小模型）
-{0}：{1}（關鍵字）	{0}: {1} (keyword)	{0}：{1}（キーワード）	{0}: {1} (키워드)	{0}：{1}（关键字）
-跟牠們說話	Talk to them	話しかける	말 걸기	跟它们说话
-跟 {0} 說話	Talk to {0}	{0} に話しかける	{0}에게 말 걸기	跟 {0} 说话
-問「我在幹嘛？」牠會偷看一下你的螢幕	Ask "What am I doing?" and they peek at your screen	「私、何してる？」と聞くと画面をのぞきます	'내가 뭐 하고 있게?'라고 물으면 화면을 엿봐요	问「我在干嘛？」它会偷看一下你的屏幕
-跟誰說：	To:	だれに：	누구에게:	跟谁说：
-選好要跟誰說，然後打字。例如：我要工作了別吵、去跟 Evil 玩、你們兩個聊聊天。	Choose who you talk to, then write. For example: I need to work, be quiet. / Go play with Evil. / You two, talk to each other.	相手を選んで書いてください。例：仕事するから静かにして、Evil と遊んで、ふたりで話して。	누구에게 말할지 고르고 써 보세요. 예: 나 일해야 돼 조용히 해, Evil이랑 놀아, 둘이 얘기 좀 해.	选好要跟谁说，然后打字。例如：我要工作了别吵、去跟 Evil 玩、你们两个聊聊天。
-我在幹嘛？	What am I doing?	私、何してる？	내가 뭐 하고 있게?	我在干嘛？
-陪我聊聊天	Chat with me	おしゃべりしよう	나랑 얘기하자	陪我聊聊天
-安靜 30 分鐘	Be quiet for 30 minutes	30分静かにして	30분만 조용히 해 줘	安静 30 分钟
-過來	Come here	こっち来て	이리 와	过来
-說	Send	送る	보내기	说
-{0}正在偷看你的螢幕……	{0}: peeking at your screen…	{0}：画面をのぞいています…	{0}: 화면을 엿보는 중…	{0}正在偷看你的屏幕……
-{0}在想……	{0}: thinking…	{0}：考えています…	{0}: 생각하는 중…	{0}在想……
-{0}想好了，正在準備聲音……	{0}: getting the voice ready…	{0}：声を準備しています…	{0}: 목소리를 준비하는 중…	{0}想好了，正在准备声音……
-聲音還在準備，好了就跟文字一起出來（剛打開時要半分鐘左右）	The voice is getting ready; text and voice come together (about half a minute after the start)	声を準備中です。できたら文字と一緒に出ます（起動直後は30秒ほど）	목소리를 준비하는 중이에요. 다 되면 글자와 함께 나와요 (켠 직후엔 30초쯤)	声音还在准备，好了就跟文字一起出来（刚打开时要半分钟左右）
-牠們理解成：{0}	They understood: {0}	こう理解しました：{0}	이렇게 알아들었어요: {0}	它们理解成：{0}
-看了螢幕截圖（只傳給本機的看圖模型，不會上傳）	Looked at a screenshot (only given to the picture AI on this PC, never uploaded)	スクリーンショットを見ました（このPCの画像AIに渡すだけで、送信はしません）	스크린샷을 봤어요 (이 PC의 그림 AI에만 보내고 업로드하지 않아요)	看了屏幕截图（只传给本机的看图模型，不会上传）
-看了視窗標題（還沒裝看圖模型，所以沒有截圖）	Looked at the window titles (no picture AI installed, so no screenshot)	ウィンドウのタイトルを見ました（画像AIがないのでスクリーンショットはなし）	창 제목을 봤어요 (그림 AI가 없어서 스크린샷은 안 찍었어요)	看了窗口标题（还没装看图模型，所以没有截屏）
-偷看已關閉：設定 →「小模型與偷看」	Peeking is off: Settings → "Small AI & peeking"	のぞき見はオフです：設定 →「小さなAIとのぞき見」	엿보기가 꺼져 있어요: 설정 → '작은 AI와 엿보기'	偷看已关闭：设置 →「小模型与偷看」
-畫面上有「不讀的標題關鍵字」，所以沒截圖	A window with a "never read" title is visible, so no screenshot	「読まないタイトル」のウィンドウがあるので、スクリーンショットは撮りませんでした	'읽지 않을 제목' 창이 보여서 스크린샷을 찍지 않았어요	画面上有「不读的标题关键字」，所以没截屏
-對大家說	Talk to everyone	みんなに話す	모두에게 말하기	对大家说
-只對 {0} 說	Only to {0}	{0} だけに話す	{0}에게만 말하기	只对 {0} 说
-直接說「{0}」	Say "{0}"	「{0}」と言う	"{0}"라고 말하기	直接说「{0}」
-遊戲模式開著，這句只有文字	Game mode is on: this one has no voice	ゲームモード中なので、文字だけです	게임 모드라서 이번엔 글자만 나와요	游戏模式开着，这句只有文字
-這句沒有聲音：{0}	No voice for this one: {0}	今回は声がありません：{0}	이번엔 목소리가 없어요: {0}	这句没有声音：{0}
-這句的聲音沒做好，先只有文字	The voice for this one did not work out, text only	今回は声を作れなかったので、文字だけです	이번엔 목소리를 못 만들어서 글자만 나와요	这句的声音没做好，先只有文字
-找不到 {0} 裡的聲音檔案	no voice files in {0}	{0} に声のファイルがありません	{0}에 목소리 파일이 없어요	找不到 {0} 里的声音文件
-記憶體不夠（剩 {0} MB）	not enough memory ({0} MB left)	メモリが足りません（残り {0} MB）	메모리가 모자라요 ({0} MB 남음)	内存不够（剩 {0} MB）
-沒辦法啟動：{0}	could not be started: {0}	起動できません：{0}	켤 수 없어요: {0}	没办法启动：{0}
-沒有準備好，原因在 tts/server.log	did not get ready, see tts/server.log	準備できませんでした。原因は tts/server.log にあります	준비하지 못했어요. 이유는 tts/server.log에 있어요	没有准备好，原因在 tts/server.log
-記憶體不夠，先關掉了	switched off for now, memory is short	メモリが足りないので、いったん終了しました	메모리가 모자라서 일단 껐어요	内存不够，先关掉了
-語音關著	the voice is off	声はオフです	목소리가 꺼져 있어요	语音关着
-臨時想的話只顯示文字	made-up lines are text only	その場で考えた言葉は文字だけです	지어낸 말은 글자만 나와요	临时想的话只显示文字
-NeoTTS 開著，可以用	NeoTTS is open and can be used	NeoTTS が開いていて使えます	NeoTTS가 켜져 있어서 쓸 수 있어요	NeoTTS 开着，可以用
-NeoTTS 沒開，所以牠們只說錄好的台詞	NeoTTS is not open, so they only use recorded lines	NeoTTS が開いていないので、録音済みの台詞だけ話します	NeoTTS가 꺼져 있어서 녹음된 대사만 말해요	NeoTTS 没开，所以它们只说录好的台词
-準備好了	ready	準備できています	준비됐어요	准备好了
-關著	off	オフ	꺼져 있어요	关着
-正在準備	getting ready	準備中	준비하는 중	正在准备
-記憶體不夠，先用台詞庫	not enough free memory, using the library for now	空きメモリが足りないので、今は台詞集を使います	메모리가 부족해서 지금은 대사집을 써요	内存不够，先用台词库
-沒有準備好，原因在 ai/server.log	not ready, the reason is in ai/server.log	準備できませんでした。理由は ai/server.log にあります	준비되지 않았어요. 이유는 ai/server.log에 있어요	没有准备好，原因在 ai/server.log
-找不到 Ollama 或這個模型，先用台詞庫	Ollama or this model was not found, using the library	Ollamaかこのモデルが見つからないので、台詞集を使います	Ollama나 이 모델을 찾을 수 없어서 대사집을 써요	找不到 Ollama 或这个模型，先用台词库
-正在準備（十幾秒，剛打開時半分鐘左右）	getting ready (some 15 seconds, half a minute after the start)	準備中（十数秒、起動直後は30秒ほど）	준비하는 중 (십몇 초, 켠 직후엔 30초쯤)	正在准备（十几秒，刚打开时半分钟左右）
-還沒開，牠們要用時會自己開	not started yet, it starts when needed	まだ起動していません。必要になると自動で起動します	아직 안 켜졌어요. 필요하면 저절로 켜져요	还没开，它们要用时会自己开
-設定裡的「分裂／複製」和「暫時分身」都關著	"Cloning" and "Temporary clones" are both off in the settings	設定の「分裂・複製」と「一時的な分身」がどちらもオフです	설정의 '분열·복제'와 '임시 분신'이 둘 다 꺼져 있어요	设置里的「分裂／复制」和「暂时分身」都关着
-分身不能再分身	A clone cannot clone itself	分身はもう分身できません	분신은 다시 분신할 수 없어요	分身不能再分身
-已經有 {0} 隻暫時分身了（上限可以在設定裡改）	There are {0} temporary clones already (the limit is in the settings)	一時的な分身がもう {0} 体います（上限は設定で変えられます）	임시 분신이 벌써 {0}명 있어요 (한도는 설정에서 바꿀 수 있어요)	已经有 {0} 只暂时分身了（上限可以在设置里改）
-要有一個開著的視窗在角色上方的{0}	Needs an open window above her, on the {0}	キャラクターの上の{0}に開いたウィンドウが必要です	캐릭터 위 {0}에 열린 창이 있어야 해요	要有一个开着的窗口在角色上方的{0}
-右側	right	右側	오른쪽	右侧
-左側	left	左側	왼쪽	左侧
-要站在螢幕底部、某個視窗的正下方	Must stand at the bottom of the screen, right under a window	画面の一番下、ウィンドウの真下に立っている必要があります	화면 맨 아래, 창 바로 밑에 서 있어야 해요	要站在屏幕底部、某个窗口的正下方
-角色已經有 50 隻，不能再增加	There are 50 of them already, no more	もう50体いるので、これ以上増やせません	벌써 50명이라 더 늘릴 수 없어요	角色已经有 50 只，不能再增加
-要先站在地面或視窗上	Must stand on the ground or on a window first	先に地面かウィンドウの上に立つ必要があります	먼저 바닥이나 창 위에 서 있어야 해요	要先站在地面或窗口上
-要站在螢幕最底部	Must stand at the very bottom of the screen	画面の一番下に立っている必要があります	화면 맨 아래에 서 있어야 해요	要站在屏幕最底部
-要先爬到螢幕邊的牆上	Must be on the wall at the edge of the screen first	先に画面の端の壁に登る必要があります	먼저 화면 가장자리 벽에 올라가 있어야 해요	要先爬到屏幕边的墙上
-要先爬到天花板上	Must be on the ceiling first	先に天井に登る必要があります	먼저 천장에 올라가 있어야 해요	要先爬到天花板上
-需要位置剛好的視窗	Needs a window in the right place	ちょうどいい位置のウィンドウが必要です	딱 맞는 자리에 창이 있어야 해요	需要位置刚好的窗口
-目前的位置不符合條件	Not possible from here	今の場所ではできません	지금 자리에서는 할 수 없어요	目前的位置不符合条件
-需要 Evil 站在同一層地面上（沒被拖著、沒在互動）	Evil must stand on the same ground (not dragged, not busy with somebody)	Evil が同じ地面に立っている必要があります（つかまれていない、ほかの相手と遊んでいない）	Evil이 같은 바닥에 서 있어야 해요 (끌려가거나 다른 상호작용 중이 아닐 때)	需要 Evil 站在同一层地面上（没被拖着、没在交互）
-需要 Neuro 站在同一層地面上（沒被拖著、沒在互動）	Neuro must stand on the same ground (not dragged, not busy with somebody)	Neuro が同じ地面に立っている必要があります（つかまれていない、ほかの相手と遊んでいない）	Neuro가 같은 바닥에 서 있어야 해요 (끌려가거나 다른 상호작용 중이 아닐 때)	需要 Neuro 站在同一层地面上（没被拖着、没在交互）
-需要 Tuteling 站在同一層地面上	Tutel must stand on the same ground	Tutel が同じ地面に立っている必要があります	Tutel이 같은 바닥에 서 있어야 해요	需要 Tuteling 站在同一层地面上
-畫面上要有 {0}	{0} must be on the screen	画面に {0} がいる必要があります	화면에 {0}이(가) 있어야 해요	画面上要有 {0}
-畫面上要有 Neuro 或 Evil	Neuro or Evil must be on the screen	画面に Neuro か Evil がいる必要があります	화면에 Neuro나 Evil이 있어야 해요	画面上要有 Neuro 或 Evil
-設定裡的「變身」已關閉	"Transforming" is off in the settings	設定の「変身」がオフです	설정의 '변신'이 꺼져 있어요	设置里的「变身」已关闭
-找不到魔女形態（img\Weuron）	The witch form is missing (img\Weuron)	魔女の姿が見つかりません（img\Weuron）	마녀 모습을 찾을 수 없어요 (img\Weuron)	找不到魔女形态（img\Weuron）
-設定裡的「丟擲視窗」已關閉	"Throwing" is off in the settings	設定の「投げる」がオフです	설정의 '던지기'가 꺼져 있어요	设置里的「抛出窗口」已关闭
-暫時分身（會自己消失）	Temporary clones (they vanish by themselves)	一時的な分身（自然に消えます）	임시 분신 (저절로 사라져요)	暂时分身（会自己消失）
-全部關閉（結束桌寵）	Close all (quit the pet)	すべて閉じる（終了）	모두 닫기 (펫 끝내기)	全部关闭（结束桌宠）
-動作	Actions	動作	동작	动作
-叫牠做…	Tell her to…	してほしいこと…	시키기…	叫它做…
-關閉	Close	閉じる	닫기	关闭
-小模型回來了	The small AI is back	小さなAIが戻ってきました	작은 AI가 돌아왔어요	小模型回来了
-電腦不忙了，牠們又會自己想新台詞。	The PC has time again, so they make up new lines.	PCに余裕ができたので、また新しい台詞を考えます。	PC가 한가해져서 다시 새 대사를 지어내요.	电脑不忙了，它们又会自己想新台词。
-小模型先休息一下	The small AI takes a break	小さなAIはひと休み	작은 AI는 잠깐 쉬어요	小模型先休息一下
-{0}。牠們改講台詞庫，預錄語音照常播放。	{0}. They use the library meanwhile; recordings still play.	{0}。そのあいだは台詞集を使います。録音済みの声は流れます。	{0}. 그동안은 대사집을 써요. 녹음된 목소리는 나와요.	{0}。它们改讲台词库，预录语音照常播放。
-你在設定裡關掉了小模型	You switched it off in the settings	設定でオフにしました	설정에서 껐어요	你在设置里关掉了小模型
-遊戲模式開著	Game mode is on	ゲームモード中です	게임 모드예요	游戏模式开着
-電腦有點忙	The PC is busy	PCが忙しいようです	PC가 조금 바빠요	电脑有点忙
-CPU 使用率 {0}	Processor at {0}	CPU使用率 {0}	CPU 사용률 {0}	CPU 使用率 {0}
-顯示卡使用率 {0}	Graphics card at {0}	GPU使用率 {0}	GPU 사용률 {0}	显卡使用率 {0}
-偵測到全螢幕程式	A program fills the screen	全画面のアプリがあります	전체 화면 프로그램이 있어요	检测到全屏程序
-全螢幕程式	full-screen program	全画面のアプリ	전체 화면 프로그램	全屏程序
-ComfyUI 正在執行	ComfyUI is running	ComfyUI が動いています	ComfyUI가 실행 중이에요	ComfyUI 正在运行
-連接埠 {0} 有程式在用	Port {0} is in use	ポート {0} が使われています	포트 {0}을(를) 쓰는 프로그램이 있어요	端口 {0} 有程序在用
-偵測到 {0} 正在執行	{0} is running	{0} が動いています	{0} 실행 중이에요	检测到 {0} 正在运行
-Neuro 桌寵：{0}	Neuro pet: {0}	Neuro ペット：{0}	Neuro 펫: {0}	Neuro 桌宠：{0}
-提醒與記憶	Reminders & memory	お知らせと記憶	알림과 기억	提醒与记忆
-到時間叫你、記住你的事。都只存在你的電腦裡。	They call you when it's time and remember things about you. All of it stays on your computer.	時間になったら呼び、あなたのことを覚えます。すべてこのパソコンの中だけに保存されます。	시간이 되면 부르고, 당신에 대한 것을 기억해요. 모두 이 컴퓨터에만 저장돼요.	到时间叫你、记住你的事。都只存在你的电脑里。
-提醒	Reminders	お知らせ	알림	提醒
-幫我記時間	Remind me	時間になったら知らせる	시간 되면 알려 주기	帮我记时间
-在說話視窗打「30 分鐘後叫我收衣服」「明天早上七點叫我起床」「每小時提醒我喝水」。桌寵開著才叫得到你	In the talk window, type "remind me to bring in the laundry in 30 minutes", "wake me up at 7 tomorrow" or "remind me to drink water every hour". Works only while the pet is open	話す窓に「30分後に洗濯物を取り込むって教えて」「明日の朝7時に起こして」「1時間ごとに水を飲むって教えて」と入力します。ペットを開いている間だけ働きます	말하기 창에 "30분 뒤에 빨래 걷으라고 알려 줘", "내일 아침 7시에 깨워 줘", "1시간마다 물 마시라고 알려 줘"라고 쓰세요. 펫이 켜져 있을 때만 알려 줘요	在说话窗口打「30 分钟后叫我收衣服」「明天早上七点叫我起床」「每小时提醒我喝水」。桌宠开着才叫得到你
-叫我之前先叮一聲	Ring a small bell first	先にベルを鳴らす	먼저 종소리 울리기	叫我之前先叮一声
-記得你	About you	あなたのこと	당신에 대해	记得你
-記住我說的事	Remember what I tell them	話したことを覚える	내가 한 말 기억하기	记住我说的事
-名字、生日、喜歡和不喜歡的東西，還有叫牠們記住的事。打字說就好：「叫我小明」「我喜歡拉麵」「記住鑰匙在抽屜裡」	Name, birthday, what you like and don't like, and what you tell them to remember. Just type it: "call me Sam", "I like ramen", "remember the key is in the drawer"	名前、誕生日、好きなものと苦手なもの、覚えてと頼んだこと。入力するだけです：「サムって呼んで」「ラーメンが好き」「鍵は引き出しにあるって覚えておいて」	이름, 생일, 좋아하는 것과 싫어하는 것, 기억해 달라고 한 것. 그냥 쓰면 돼요: "샘이라고 불러", "라면 좋아해", "열쇠는 서랍에 있다고 기억해 줘"	名字、生日、喜欢和不喜欢的东西，还有叫它们记住的事。打字说就好：「叫我小明」「我喜欢拉面」「记住钥匙在抽屉里」
-只存在這台電腦的 conf\memory.txt。別把密碼告訴牠們：會被念出來。	Kept only in conf\memory.txt on this computer. Don't tell them passwords: they would say them out loud.	このパソコンの conf\memory.txt だけに保存します。パスワードは教えないでください。声に出して読んでしまいます。	이 컴퓨터의 conf\memory.txt에만 저장해요. 비밀번호는 말하지 마세요. 소리 내어 읽어 버려요.	只存在这台电脑的 conf\memory.txt。别把密码告诉它们：会被念出来。
-全部忘掉	Forget everything	ぜんぶ忘れる	전부 잊기	全部忘掉
-真的要全部忘掉？再按一次	Really forget everything? Press again	本当に全部忘れる？もう一度押す	정말 전부 잊을까요? 한 번 더 누르세요	真的要全部忘掉？再按一次
-叫你起床	Wake you up	起こす	깨우기	叫你起床
-叫你一聲	Call you	声をかける	부르기	叫你一声
-現在沒有要提醒的事。	No reminders right now.	今はお知らせがありません。	지금은 알림이 없어요.	现在没有要提醒的事。
-還沒有記住什麼。	Nothing remembered yet.	まだ何も覚えていません。	아직 기억한 것이 없어요.	还没有记住什么。
-過一會兒叫我	Call me in a while	あとで呼んで	잠시 후에 불러 줘	过一会儿叫我
-1 小時後	In 1 hour	1 時間後	1시간 후	1 小时后
-{0} 分鐘後	In {0} minutes	{0} 分後	{0}분 후	{0} 分钟后
-自己打字…	Type it myself…	自分で入力…	직접 입력…	自己打字…
-看全部…	Show all…	全部見る…	모두 보기…	看全部…
-例如「30 分鐘後叫我收衣服」「明天早上七點叫我起床」「每小時提醒我喝水」	For example "remind me to bring in the laundry in 30 minutes", "wake me up at 7 tomorrow", "remind me to drink water every hour"	例：「30分後に洗濯物を取り込むって教えて」「明日の朝7時に起こして」「1時間ごとに水を飲むって教えて」	예: "30분 뒤에 빨래 걷으라고 알려 줘", "내일 아침 7시에 깨워 줘", "1시간마다 물 마시라고 알려 줘"	例如「30 分钟后叫我收衣服」「明天早上七点叫我起床」「每小时提醒我喝水」
-30 分鐘後叫我	In 30 minutes remind me to	30分後に	30분 뒤에	30 分钟后叫我
-記住你的事	remember things about you	あなたのことを覚える	당신에 대해 기억하기	记住你的事
-也可以叫牠們提醒你或記住你的事：30 分鐘後叫我收衣服、明天早上七點叫我起床、叫我小明、我喜歡拉麵。	They can also remind you and remember things about you: remind me to bring in the laundry in 30 minutes, wake me up at 7 tomorrow, call me Sam, I like ramen.	お知らせを頼んだり、あなたのことを覚えてもらったりもできます：30分後に洗濯物を取り込むって教えて、明日の朝7時に起こして、サムって呼んで、ラーメンが好き。	알림을 부탁하거나 당신에 대해 기억하게 할 수도 있어요: 30분 뒤에 빨래 걷으라고 알려 줘, 내일 아침 7시에 깨워 줘, 샘이라고 불러, 라면 좋아해.	也可以叫它们提醒你或记住你的事：30 分钟后叫我收衣服、明天早上七点叫我起床、叫我小明、我喜欢拉面。
-記下了	Noted	メモしました	적어 뒀어요	记下了
-取消了	Cancelled	取り消しました	취소했어요	取消了
-時間到了	It's time	時間です	시간이 됐어요	时间到了
-你叫我這時候叫你	You asked me to call you now	今呼ぶように頼まれていました	지금 불러 달라고 했어요	你叫我这时候叫你
-原本是	It was due	予定	원래 시간	原本是
-時間過了，你剛剛不在	It was time while you were away	いない間に時間になりました	자리를 비운 사이에 시간이 됐어요	时间过了，你刚刚不在
-知道了	Got it	わかった	알겠어	知道了
-不用再叫了	Stop reminding me	もう知らせない	이제 그만 알려 줘	不用再叫了
-5 分鐘後再叫我	Again in 5 minutes	5 分後にもう一度	5분 뒤에 다시	5 分钟后再叫我
-名字	Name	名前	이름	名字
-生日	Birthday	誕生日	생일	生日
-喜歡	Likes	好き	좋아함	喜欢
-不喜歡	Doesn't like	苦手	싫어함	不喜欢
-記住的事	To remember	覚えること	기억할 것	记住的事
-記住了	I'll remember	覚えました	기억했어요	记住了
-已經記得	I knew that	もう覚えています	이미 알고 있어요	已经记得
-忘掉了	Forgotten	忘れました	잊었어요	忘掉了
-全部忘掉了，檔案也刪了。	Everything is forgotten, and the file is gone too.	すべて忘れました。ファイルも消しました。	전부 잊었어요. 파일도 지웠어요.	全部忘掉了，文件也删了。
-聽到音樂會跳舞	Dance when there is music	音楽を聞くと踊る	음악이 들리면 춤추기	听到音乐会跳舞
-電腦在放音樂時，有空的會跟著節拍跳。只看聲音多大，不錄音、不存檔、不上傳	When the PC plays music, whoever is free dances to the beat. It only looks at how loud the sound is: nothing is recorded, saved or uploaded	パソコンで音楽が流れると、手の空いている子がリズムに合わせて踊ります。見るのは音の大きさだけで、録音も保存もアップロードもしません	PC에서 음악이 나오면 한가한 아이가 박자에 맞춰 춤춰요. 소리 크기만 보고, 녹음·저장·업로드는 하지 않아요	电脑在放音乐时，有空的会跟着节拍跳。只看声音多大，不录音、不保存、不上传
-唱歌	Sing	歌う	노래하기	唱歌
-別唱了	Stop singing	歌うのをやめて	그만 부르기	别唱了
-換一首	Another song	別の曲	다른 노래	换一首
-隨便一首	Any song	おまかせで一曲	아무 노래나	随便一首
-也可以打字，例如「唱歌」「唱 Closer」「別唱了」	You can also type it, for example "sing", "sing Closer" or "stop singing"	「歌って」「Closerを歌って」「歌うのをやめて」のように入力してもOK	"노래해 줘", "Closer 불러 줘", "노래 그만"처럼 입력해도 돼요	也可以打字，例如「唱歌」「唱 Closer」「别唱了」
-唱歌的音量	Singing volume	歌の音量	노래 음량	唱歌的音量
-牠們唱歌時歌有多大聲；歌放在 songs 資料夾裡，現在有 {0} 首	How loud the songs are when they sing. The songs are in the folder "songs"; there are {0} now	歌うときの曲の大きさ。曲は songs フォルダーにあり、今は {0} 曲	노래할 때 노래 소리의 크기. 노래는 songs 폴더에 있고, 지금 {0}곡이에요	它们唱歌时歌有多大声；歌放在 songs 文件夹里，现在有 {0} 首
-唱歌時有舞台燈光	Stage lights while they sing	歌うときにステージライト	노래할 때 무대 조명	唱歌时有舞台灯光
-聚光燈從螢幕上方照下來，照拍子左右輪流閃：Neuro 粉色，Evil 紅色。不會擋到滑鼠	Spotlights shine down from the top of the screen and flash by turns on the beat: pink for Neuro, red for Evil. They never block the mouse	画面の上からスポットライトが照らし、拍に合わせて左右交互に光ります。Neuroはピンク、Evilは赤。マウスの邪魔にはなりません	화면 위에서 스포트라이트가 비추며 박자에 맞춰 좌우로 번갈아 반짝여요. Neuro는 분홍, Evil은 빨강. 마우스를 막지 않아요	聚光灯从屏幕上方照下来，照拍子左右轮流闪：Neuro 粉色，Evil 红色。不会挡到鼠标
-燈光跟著節奏搖晃	Lights swing to the beat	ライトをリズムに合わせて動かす	조명을 박자에 맞춰 움직이기	灯光跟着节奏摇晃
-輪到的那盞甩過來對準她、彈一下	The lamp whose turn it is swings over to her with a little bounce	順番が来たライトが彼女のほうを向いて、ぴょんと弾みます	차례가 된 조명이 그쪽으로 휙 돌며 살짝 튀어요	轮到的那盏甩过来对准她、弹一下
-唱歌時顯示歌詞	Show the lyrics while they sing	歌うときに歌詞を表示	노래할 때 가사 표시	唱歌时显示歌词
-歌的旁邊有同名的 .lrc 檔才有；顏色照唱的人	Needs a .lrc file with the same name beside the song; the colour shows who sings	曲と同じ名前の .lrc ファイルが必要です。色は歌っている人の色になります	노래와 이름이 같은 .lrc 파일이 있어야 해요. 색은 부르는 사람의 색이에요	歌的旁边有同名的 .lrc 档才有；颜色照唱的人
-歌詞下面附上翻譯	Translation under the lyrics	歌詞の下に翻訳を付ける	가사 아래에 번역 표시	歌词下面附上翻译
-翻成「語言」頁選的翻譯字幕	In the subtitle language chosen on the Language page	「言語」ページで選んだ字幕の言語になります	「언어」 페이지에서 고른 자막 언어로 나와요	翻成「语言」页选的翻译字幕
-在哪裡唱	Where they sing	どこで歌うか	어디서 부를지	在哪里唱
-站在網頁或視窗上時，先一起跳下來再唱	If they are standing on a page or a window, they all jump down first	ページやウィンドウの上にいるときは、先にみんなで飛び降りてから歌います	페이지나 창 위에 있으면 먼저 다 같이 뛰어내린 뒤에 불러요	站在网页或窗口上时，先一起跳下来再唱
-螢幕最底層	Bottom of the screen	画面のいちばん下	화면 맨 아래	屏幕最底层
-畫面下半部就好	Anywhere in the lower half	画面の下半分ならどこでも	화면 아래쪽 절반이면 어디든	画面下半部就好
-留在原地	Right where they are	その場で	있던 자리에서	留在原地
-唱歌時跟著節拍搖擺	Sway to the beat while singing	歌うときにリズムに合わせて揺れる	노래할 때 박자에 맞춰 흔들기	唱歌时跟着节拍摇摆
-關掉就站著唱，只有嘴巴動	Off: she stands still and only her mouth moves	オフにすると立ったまま、口だけ動きます	끄면 가만히 서서 입만 움직여요	关掉就站着唱，只有嘴巴动
-沒唱的坐在旁邊跟著搖頭	The others sit beside her and nod along	歌わない子は隣に座って首を振る	안 부르는 애들은 옆에 앉아 고개 흔들기	没唱的坐在旁边跟着摇头
-烏龜跳到頭上一起唱	The turtle sings along on her head	カメが頭に乗って一緒に歌う	거북이가 머리 위에 올라가 함께 노래	乌龟跳到头上一起唱
-跟 Vedal 合唱的歌	In songs sung with Vedal	Vedalと歌う曲で	Vedal과 함께 부르는 노래에서	跟 Vedal 合唱的歌
-描邊照說話的人換顏色	Outline in the speaker's colour	縁取りを話す人の色にする	테두리를 말하는 사람의 색으로	描边照说话的人换颜色
-Neuro 粉色、Evil 紅色、Vedal（烏龜）綠色；對話泡泡換的是邊框	Neuro pink, Evil red, Vedal (the turtle) green; with speech bubbles it is the border	Neuroはピンク、Evilは赤、Vedal（カメ）は緑。吹き出しでは枠の色が変わります	Neuro는 분홍, Evil은 빨강, Vedal(거북이)은 초록. 말풍선에서는 테두리 색이 바뀌어요	Neuro 粉色、Evil 红色、Vedal（乌龟）绿色；对话泡泡换的是边框
-Neuro 的顏色	Neuro's colour	Neuroの色	Neuro의 색	Neuro 的颜色
-Evil 的顏色	Evil's colour	Evilの色	Evil의 색	Evil 的颜色
-Vedal（烏龜）的顏色	Vedal's (the turtle's) colour	Vedal（カメ）の色	Vedal(거북이)의 색	Vedal（乌龟）的颜色
-沒有照人換顏色的時候	When the speaker's colours are off	話す人の色を使わないとき	말하는 사람의 색을 쓰지 않을 때	没有照人换颜色的时候
-摸頭時冒愛心	Hearts while petting	なでるとハートが出る	쓰다듬으면 하트가 나와요	摸头时冒爱心
-摸得越勤，愛心越多	The more you stroke, the more hearts	たくさんなでるほど、ハートが増えます	많이 쓰다듬을수록 하트가 많아져요	摸得越勤，爱心越多
-語音輸入	Talking to them	音声入力	음성 입력	语音输入
-按住 F8 就能用說的，不用打字。聲音只在這台電腦上變成文字，不存檔、不上傳	Hold F8 and speak instead of typing. Your voice is turned into text on this PC only; nothing is saved or uploaded	F8 を押しているあいだ、打たずに話せます。声はこの PC の中だけで文字になり、保存も送信もしません	F8을 누르고 있으면 타자 대신 말로 할 수 있어요. 목소리는 이 PC 안에서만 글자로 바뀌고, 저장하거나 올리지 않아요	按住 F8 就能用说的，不用打字。声音只在这台电脑上变成文字，不保存、不上传
-看圖	Seeing the screen	画面を見る	화면 보기	看图
-問「我在幹嘛？」時真的看一眼螢幕。截圖只給這台電腦上的模型看，不存檔、不上傳	When you ask "What am I doing?" they really take a look at the screen. The picture only goes to the model on this PC; it is not saved or uploaded	「私なにしてる？」と聞くと本当に画面をちらっと見ます。画像はこの PC のモデルだけが見て、保存も送信もしません	"나 뭐 하고 있어?"라고 물으면 정말로 화면을 봐요. 그림은 이 PC의 모델만 보고, 저장하거나 올리지 않아요	问「我在干嘛？」时真的看一眼屏幕。截屏只给这台电脑上的模型看，不保存、不上传
-歌詞翻譯	Translating lyrics	歌詞の翻訳	가사 번역	歌词翻译
-從網站點的歌也附上歌詞翻譯。平常聊天不會用到它	Songs fetched from the site get translated lyrics, too. It is not used for chatting	サイトから取った曲にも歌詞の翻訳がつきます。ふだんのおしゃべりには使いません	사이트에서 받은 노래에도 가사 번역이 붙어요. 평소 대화에는 쓰지 않아요	从网站点的歌也附上歌词翻译。平常聊天不会用到它
-安裝	Install	インストール	설치	安装
-移除	Remove	削除	제거	移除
-真的移除？	Really remove?	本当に削除？	정말 제거할까요?	真的移除？
-下載中 {0}%	Downloading {0}%	ダウンロード中 {0}%	다운로드 중 {0}%	下载中 {0}%
-已經裝好了	Installed	インストール済み	설치됨	已经装好了
-還沒裝，{0}	Not installed, {0}	未インストール、{0}	설치 안 됨, {0}	还没装，{0}
-約 {0} MB	about {0} MB	約 {0} MB	약 {0} MB	约 {0} MB
-約 {0} GB	about {0} GB	約 {0} GB	약 {0} GB	约 {0} GB
-要先有小模型（ai 資料夾）或自己裝的 Ollama	Needs the small model first (folder "ai") or your own Ollama	先に小さいモデル（ai フォルダー）か自分で入れた Ollama が必要です	먼저 작은 모델(ai 폴더)이나 직접 설치한 Ollama가 필요해요	要先有小模型（ai 文件夹）或自己装的 Ollama
-硬碟空間不夠	Not enough space on the disk	ディスクの空きが足りません	디스크 공간이 부족해요	硬盘空间不够
-下載失敗，檢查網路後再按一次	The download failed. Check the network and press again	ダウンロードできませんでした。ネットワークを確認してもう一度押してください	다운로드에 실패했어요. 네트워크를 확인하고 다시 눌러 주세요	下载失败，检查网络后再按一次
-沒有麥克風，或 Windows 不讓程式用它	No microphone, or Windows does not allow programs to use it	マイクがないか、Windows が使わせてくれません	마이크가 없거나 Windows가 사용을 막고 있어요	没有麦克风，或 Windows 不让程序用它
-沒有聽到聲音	Nothing was heard	声が聞こえませんでした	소리가 들리지 않았어요	没有听到声音
-聽不清楚，再說一次	That was not clear, please say it again	よく聞こえませんでした。もう一度どうぞ	잘 안 들렸어요. 다시 말해 주세요	听不清楚，再说一次
-語音輸入沒有準備好	Listening is not ready	音声入力の準備ができていません	음성 입력이 준비되지 않았어요	语音输入没有准备好
-在聽了，放開就送出	Listening. Let go to send	聞いています。離すと送ります	듣고 있어요. 떼면 보내요	在听了，放开就送出
-聽寫中…	Writing it down…	書き取り中…	받아쓰는 중…	听写中…
-按住說話，放開就送出	Hold to talk, let go to send	押しながら話して、離すと送ります	누른 채로 말하고, 떼면 보내요	按住说话，放开就送出
-用說的（可以不裝）	Talking to them (optional)	声で話す（なくても大丈夫）	말로 하기 (없어도 돼요)	用说的（可以不装）
-開啟語音輸入	Listen to me	音声入力を使う	음성 입력 사용	打开语音输入
-只有按著的時候才開麥克風。對話視窗裡的麥克風按鈕也可以按住說話	The microphone is only open while you hold the key. The microphone button in the talk box works the same way	押しているあいだだけマイクが入ります。会話ウィンドウのマイクボタンも同じように使えます	누르고 있을 때만 마이크가 켜져요. 대화 창의 마이크 버튼도 똑같이 쓸 수 있어요	只有按着的时候才开麦克风。对话窗口里的麦克风按钮也可以按住说话
-按住哪個鍵說話	Key to hold while talking	話すときに押すキー	말할 때 누를 키	按住哪个键说话
-放開就送出；只輕碰一下不算	Let go to send; a short tap does not count	離すと送ります。軽く触れただけなら何もしません	떼면 보내요. 살짝 누른 건 세지 않아요	放开就送出；只轻碰一下不算
-右邊的 Ctrl	Right Ctrl	右の Ctrl	오른쪽 Ctrl	右边的 Ctrl
-不用按鍵	No key	キーを使わない	키 사용 안 함	不用按键
-你說哪種話	Language you speak	あなたが話す言葉	말하는 언어	你说哪种话
-跟選單的語言一樣	Same as the menus	メニューの言語と同じ	메뉴 언어와 같게	跟菜单的语言一样
-自己判斷（比較慢）	Find out (slower)	自動で判断（遅め）	자동 판단 (느려요)	自己判断（比较慢）
-翻譯歌詞	Translating lyrics	歌詞の翻訳	가사 번역	翻译歌词
-可以另外裝的（不裝也可以）	Extras (you can do without them)	追加で入れられるもの（なくても大丈夫）	추가로 설치할 수 있는 것 (없어도 돼요)	可以另外装的（不装也可以）
-按「安裝」才會下載，裝的時候可以關掉這個視窗。之後在設定的「語音」和「小模型與偷看」頁隨時能裝、能移除。	Nothing is downloaded until you press "Install"; you may close this window meanwhile. You can add or remove them any time on the pages "Voice" and "Small AI & peeking" of the settings.	「インストール」を押すまで何もダウンロードしません。途中でこのウィンドウを閉じても大丈夫です。あとから設定の「声」と「小さなAIとのぞき見」でいつでも追加・削除できます。	"설치"를 누르기 전에는 아무것도 다운로드하지 않아요. 설치 중에 이 창을 닫아도 돼요. 나중에 설정의 "목소리"와 "작은 AI와 엿보기"에서 언제든 추가하거나 제거할 수 있어요.	按「安装」才会下载，装的时候可以关掉这个窗口。之后在设置的「语音」和「小模型与偷看」页随时能装、能移除。
-可以從 Karaoke 網站點歌	Songs from the Karaoke site	カラオケサイトから曲を選ぶ	노래방 사이트에서 노래 고르기	可以从 Karaoke 网站点歌
-右鍵 → 唱歌 → 從網站點歌。只有你搜尋和點歌的時候才會連過去	Right-click → Sing → From the site. It only connects when you search or pick a song	右クリック → 歌 → サイトから選ぶ。検索したり選んだりしたときだけつながります	오른쪽 클릭 → 노래 → 사이트에서 고르기. 검색하거나 고를 때만 연결해요	右键 → 唱歌 → 从网站点歌。只有你搜索和点歌的时候才会连过去
-打開資料夾	Open folder	フォルダーを開く	폴더 열기	打开文件夹
-歌存在哪裡	Where the songs are	曲の保存場所	노래 저장 위치	歌存在哪里
-歌存在這裡，不會自動刪掉（設定可以改）	Songs are kept here and not deleted (see the settings)	曲はここに保存され、自動では消えません（設定で変更できます）	노래는 여기에 저장되고 자동으로 지워지지 않아요 (설정에서 변경)	歌存在这里，不会自动删掉（设置可以改）
-歌暫時存在這裡，唱完就刪掉（設定可以改）	Songs are here only until they have been sung (see the settings)	曲は歌い終わるまでここに置かれ、そのあと消えます（設定で変更できます）	노래는 다 부를 때까지만 여기에 있어요 (설정에서 변경)	歌暂时存在这里，唱完就删掉（设置可以改）
-從網站抓的歌唱完就刪掉	Delete songs from the site after singing	サイトの曲は歌い終わったら消す	사이트에서 받은 노래는 부른 뒤 삭제	从网站抓的歌唱完就删掉
-平常會留著，下次不用再抓。打開後，唱完或停掉就連歌詞一起刪除，不能復原；你自己放的歌不會動	Normally they stay, so they need not be fetched again. When on, a song and its lyrics are deleted for good once it is over or stopped; songs you added yourself are never touched	ふだんは残るので、次は取り直さずに済みます。オンにすると、歌い終わるか止めたときに歌詞ごと完全に削除されます。自分で入れた曲には触りません	평소에는 남겨 두어 다시 받을 필요가 없어요. 켜면 다 부르거나 멈췄을 때 가사까지 완전히 삭제돼요. 직접 넣은 노래는 건드리지 않아요	平常会留着，下次不用再抓。打开后，唱完或停掉就连歌词一起删除，不能复原；你自己放的歌不会动
-從網站點歌…	From the site…	サイトから選ぶ…	사이트에서 고르기…	从网站点歌…
-到粉絲做的 Karaoke 網站找歌，點了就抓下來唱	Look for a song on the fans' Karaoke site; the one you pick is fetched and sung	ファンが作ったカラオケサイトで曲を探します。選ぶと取ってきて歌います	팬들이 만든 노래방 사이트에서 노래를 찾아요. 고르면 받아 와서 불러요	到粉丝做的 Karaoke 网站找歌，点了就抓下来唱
-從 Karaoke 網站點歌	Songs from the Karaoke site	カラオケサイトから曲を選ぶ	노래방 사이트에서 고르기	从 Karaoke 网站点歌
-正在找「{0}」…	Looking for "{0}"…	「{0}」を探しています…	"{0}" 찾는 중…	正在找「{0}」…
-歌和歌詞來自粉絲做的 neurokaraoke.com。只有搜尋和點歌的時候才會連過去，抓下來的歌自己聽就好，不要再散布。	Songs and lyrics come from the fans' site neurokaraoke.com. It only connects when you search or pick a song. What you pick is for yourself, please do not pass it on.	曲と歌詞はファンが作った neurokaraoke.com のものです。検索したり選んだりしたときだけつながります。取った曲は自分で楽しむだけにして、配らないでください。	노래와 가사는 팬들이 만든 neurokaraoke.com에서 와요. 검색하거나 고를 때만 연결해요. 받은 노래는 혼자 즐기고 다시 퍼뜨리지 마세요.	歌和歌词来自粉丝做的 neurokaraoke.com。只有搜索和点歌的时候才会连过去，抓下来的歌自己听就好，不要再散布。
-歌名或原唱；空著就是最新的	Title or original artist; empty shows the newest	曲名か原曲のアーティスト。空なら新しい順	제목이나 원곡 가수. 비워 두면 최신 순	歌名或原唱；空着就是最新的
-搜尋	Search	検索	검색	搜索
-更多	More	もっと見る	더 보기	更多
-唱	Sing	歌う	부르기	唱
-原唱	original by	原曲	원곡	原唱
-沒有歌詞	no lyrics	歌詞なし	가사 없음	没有歌词
-已經抓好了	already here	取得済み	이미 받음	已经抓好了
-正在問網站…	Asking the site…	サイトに聞いています…	사이트에 묻는 중…	正在问网站…
-找不到，換個寫法試試（多半是英文或日文歌名）	Nothing found. Try another spelling (most titles are English or Japanese)	見つかりません。別の書き方で試してください（英語か日本語の曲名が多いです）	못 찾았어요. 다르게 써 보세요 (대부분 영어나 일본어 제목이에요)	找不到，换个写法试试（多半是英文或日文歌名）
-最新的在最上面，網站上一共有 {0} 首	Newest first; the site has {0} songs	新しい順です。サイトには全部で {0} 曲あります	최신 순이에요. 사이트에 모두 {0}곡 있어요	最新的在最上面，网站上一共有 {0} 首
-找到 {0} 首	{0} found	{0} 曲見つかりました	{0}곡 찾았어요	找到 {0} 首
-一次抓一首，等這首好了再點	One at a time, please wait for this one	一度に一曲ずつです。この曲が終わってからどうぞ	한 번에 한 곡씩이에요. 이 곡이 끝나면 골라 주세요	一次抓一首，等这首好了再点
-正在抓「{0}」 {1}%	Fetching "{0}" {1}%	「{0}」を取得中 {1}%	"{0}" 받는 중 {1}%	正在抓「{0}」 {1}%
-聽一遍，找拍子和嘴型…	Listening through it for the beat and the mouth…	一度聴いて、拍子と口の動きを調べています…	한 번 들으면서 박자와 입 모양을 찾는 중…	听一遍，找拍子和嘴型…
-抓好了，牠們準備上台	Got it. They are getting ready	取得しました。ステージに上がります	받았어요. 무대에 올라갈 준비를 해요	抓好了，它们准备上台
-網站說沒有這首歌，或現在不給抓	The site does not have this song, or does not hand it out right now	サイトにこの曲がないか、今は取得できません	사이트에 이 노래가 없거나 지금은 받을 수 없어요	网站说没有这首歌，或现在不给抓
-連不上網站，檢查網路後再試一次	The site can not be reached. Check the network and try again	サイトにつながりません。ネットワークを確認してもう一度試してください	사이트에 연결할 수 없어요. 네트워크를 확인하고 다시 해 보세요	连不上网站，检查网络后再试一次
-日文	Japanese	日本語	일본어	日文
-韓文	Korean	韓国語	한국어	韩文
-陪我專心	Focus with me	一緒に集中	같이 집중하기	陪我专心
-{0} 分鐘	{0} minutes	{0}分	{0}분	{0} 分钟
-結束專心（還有 {0} 分鐘）	Stop focusing ({0} minutes left)	集中を終わる（あと{0}分）	집중 끝내기 ({0}분 남음)	结束专心（还有 {0} 分钟）
-不休息了，結束專心	Skip the rest, stop here	休憩はもういい、終わる	그만 쉬고 끝내기	不休息了，结束专心
-牠們安靜坐在旁邊，時間到了叫你休息	They sit quietly beside you and call you when it is time for a rest	静かにそばに座って、時間になったら休憩を知らせます	옆에 조용히 앉아 있다가 시간이 되면 쉬라고 알려 줘요	它们安静坐在旁边，时间到了叫你休息
-陪你專心	Focusing with you	一緒に集中	같이 집중하는 중	陪你专心
-{0} 分鐘，到 {1} 為止	{0} minutes, until {1}	{0}分、{1}まで	{0}분, {1}까지	{0} 分钟，到 {1} 为止
-時間到，休息一下吧	Time's up, take a rest	時間です、ひと休みしましょう	시간 다 됐어요, 좀 쉬어요	时间到，休息一下吧
-專心了 {0} 分鐘	You focused for {0} minutes	{0}分集中しました	{0}분 동안 집중했어요	专心了 {0} 分钟
-休息 {0} 分鐘	Rest {0} minutes	{0}分休憩	{0}분 쉬기	休息 {0} 分钟
-再一輪	Another round	もう1回	한 번 더	再一轮
-不用了	No thanks	いいです	괜찮아요	不用了
-休息時間結束	The rest is over	休憩は終わりです	쉬는 시간 끝	休息时间结束
-要再專心 {0} 分鐘嗎？	Another {0} minutes?	もう{0}分集中しますか？	{0}분 더 집중할까요?	要再专心 {0} 分钟吗？
-今天先這樣	That's it for today	今日はここまで	오늘은 여기까지	今天先这样
-還有 {0} 分鐘	{0} minutes left	あと{0}分	{0}분 남았어요	还有 {0} 分钟
-你最常點的	Your most requested	よくリクエストする曲	가장 자주 신청한 곡	你最常点的
-忘掉我點過什麼	Forget what I requested	リクエストの記録を消す	신청 기록 지우기	忘掉我点过什么
-要聽歌嗎？	Want to hear a song?	歌、聴きますか？	노래 들을래요?	要听歌吗？
-唱吧	Sing it	歌って	불러 줘	唱吧
-唱完了	That was the song	歌い終わりました	노래 끝	唱完了
-還想再聽一首嗎？	Want one more?	もう1曲聴きますか？	한 곡 더 들을래요?	还想再听一首吗？
-安可！	Encore!	アンコール！	앙코르!	安可！
-副歌時站起來揮螢光棒	Stand up and wave a light stick in the chorus	サビで立ってペンライトを振る	후렴에서 일어나 야광봉 흔들기	副歌时站起来挥萤光棒
-唱完問要不要安可	Ask for an encore after a song	歌のあとにアンコールを聞く	노래가 끝나면 앙코르 물어보기	唱完问要不要安可
-出現一張小卡片。關掉也可以打「安可」或「再來一首」	Shows a small card. Even when off you can type "encore" or "one more song"	小さなカードが出ます。オフでも「アンコール」「もう1曲」と打てます	작은 카드가 나와요. 꺼도 "앙코르"나 "한 곡 더"라고 입력할 수 있어요	出现一张小卡片。关掉也可以打「安可」或「再来一首」
-記住你最常點的歌	Remember the songs you request most	よくリクエストする曲を覚える	자주 신청하는 노래 기억하기	记住你最常点的歌
-點三次以上的會排成「你最常點的」，在 右鍵 → 唱歌 → 唱一份歌單。只存在這台電腦	They become the list "Your most requested" under right-click → Sing → Sing a playlist. Kept only on this PC	右クリック → 歌う → プレイリストを歌う に「よくリクエストする曲」ができます。このPCにだけ保存します	우클릭 → 노래하기 → 플레이리스트 부르기에 "가장 자주 신청한 곡"이 생겨요. 이 PC에만 저장돼요	点三次以上的会排成「你最常点的」，在 右键 → 唱歌 → 唱一份歌单。只存在这台电脑
-偶爾問你要不要再聽常點的歌	Now and then offer to sing one of them again	ときどき「また聴く？」と聞く	가끔 자주 신청한 노래를 또 들을지 물어보기	偶尔问你要不要再听常点的歌
-烏龜縮殼時可以推	Push the turtle in its shell	甲羅にこもったカメを押せる	껍데기에 숨은 거북이 밀기	乌龟缩壳时可以推
-往旁邊快速撥一下，牠會像冰壺一樣滑出去；慢慢拖就是拿起來	Flick it sideways and it slides away like a curling stone; drag slowly to pick it up	横にさっと弾くとカーリングのように滑ります。ゆっくり引くと持ち上がります	옆으로 빠르게 튕기면 컬링 스톤처럼 미끄러지고, 천천히 끌면 들어 올려요	往旁边快速拨一下，它会像冰壶一样滑出去；慢慢拖就是拿起来
-餅乾	Cookies	クッキー	쿠키	饼干
-右鍵 → 餅乾 → 給餅乾，或打「給你餅乾」。可以拿起來餵，也可以從牠們手上偷回來	Right-click → Cookies → Give a cookie, or type "have a cookie". You can pick it up and feed them, or steal it back from their hands	右クリック → クッキー → クッキーをあげる、または「クッキーどうぞ」と入力。つまんで食べさせたり、手から取り返したりできます	우클릭 → 쿠키 → 쿠키 주기, 또는 "쿠키 줄게"라고 입력. 집어서 먹이거나 손에서 다시 뺏을 수 있어요	右键 → 饼干 → 给饼干，或打「给你饼干」。可以拿起来喂，也可以从它们手上偷回来
-給餅乾	Give a cookie	クッキーをあげる	쿠키 주기	给饼干
-掉下來一塊餅乾：可以用滑鼠拿起來餵，也可以從牠們手上偷回來。拿著的時候按右鍵，會在那裡再變出一塊	A cookie falls down: pick it up with the mouse to feed them, or steal it back from their hands. While you hold it, right-click makes one more fall from there	クッキーが落ちてきます。マウスでつまんで食べさせたり、手から取り返したりできます。持ったまま右クリックすると、そこからもう一枚落ちます	쿠키가 하나 떨어져요. 마우스로 집어서 먹이거나 손에서 다시 뺏을 수 있어요. 들고 있을 때 우클릭하면 그 자리에서 하나 더 떨어져요	掉下来一块饼干：可以用鼠标拿起来喂，也可以从它们手上偷回来。拿着的时候按右键，会在那里再变出一块
-平常會留著，下次不用再抓。打開後，唱完或停掉就連歌詞一起刪除，不能復原；你自己放的歌和歌單裡的不會動	Normally they stay, so they need not be fetched again. When on, a song and its lyrics are deleted for good once it is over or stopped; songs you added yourself and those in a playlist are never touched	ふだんは残るので、次は取り直さずに済みます。オンにすると、歌い終わるか止めたときに歌詞ごと完全に削除されます。自分で入れた曲とプレイリストの曲には触りません	평소에는 남겨 두어 다시 받을 필요가 없어요. 켜면 다 부르거나 멈췄을 때 가사까지 완전히 삭제돼요. 직접 넣은 노래와 플레이리스트의 곡은 건드리지 않아요	平常会留着，下次不用再抓。打开后，唱完或停掉就连歌词一起删除，不能复原；你自己放的歌和歌单里的不会动
-「{0}」已經在桌寵裡，右鍵選單就能點，這裡不再列出	"{0}" is already here: pick it from the right-click menu. It is not listed again	「{0}」はもうペットに入っています。右クリックのメニューから選べるので、ここには出しません	"{0}"은(는) 이미 들어 있어요. 오른쪽 클릭 메뉴에서 고를 수 있어서 여기에는 다시 나오지 않아요	「{0}」已经在桌宠里，右键菜单就能点，这里不再列出
-點歌	Pick songs	曲を選ぶ	노래 고르기	点歌
-網站找歌	Find online	サイトで探す	사이트에서 찾기	网站找歌
-已經有的	On this PC	持っている曲	가지고 있는 곡	已经有的
-播放清單	Queue	再生リスト	재생 목록	播放列表
-歌單	Playlists	プレイリスト	플레이리스트	歌单
-已經在這台電腦裡的歌，點「唱」馬上唱，點「＋」放進播放清單或歌單。	Songs already on this PC. "Sing" starts one at once, "+" puts it into the queue or a playlist.	このパソコンにある曲です。「歌う」ですぐ歌い、「＋」で再生リストやプレイリストに入れます。	이 컴퓨터에 있는 곡이에요. "부르기"를 누르면 바로 부르고, "+"로 재생 목록이나 플레이리스트에 넣어요.	已经在这台电脑里的歌，点「唱」马上唱，点「＋」放进播放列表或歌单。
-照順序一首接一首唱。說「別唱了」會停在這一首，「下一首」就跳過。	They sing these one after another. "Stop singing" stops at this song, "next song" skips it.	順番に一曲ずつ歌います。「歌うのやめて」でこの曲で止まり、「次の曲」で飛ばします。	순서대로 한 곡씩 불러요. "그만 불러"라고 하면 이 곡에서 멈추고, "다음 곡"이면 넘겨요.	照顺序一首接一首唱。说「别唱了」会停在这一首，「下一首」就跳过。
-把喜歡的歌存成一份，想聽的時候整份一起唱。	Keep the songs you like together and have them all sung when you feel like it.	好きな曲をまとめておいて、聴きたいときに全部歌ってもらえます。	좋아하는 곡을 모아 두고, 듣고 싶을 때 한꺼번에 불러 달라고 할 수 있어요.	把喜欢的歌存成一份，想听的时候整份一起唱。
-打幾個字就只留下符合的	Type to show only what matches	入力すると合うものだけ残ります	입력하면 맞는 것만 남아요	打几个字就只留下符合的
-這裡還沒有歌	No songs here yet	まだ曲がありません	아직 곡이 없어요	这里还没有歌
-沒有符合的歌	No song matches	合う曲がありません	맞는 곡이 없어요	没有符合的歌
-停下來	Stop	止める	멈추기	停下来
-接著唱	Continue	続きから歌う	이어서 부르기	接着唱
-開始唱	Start	歌い始める	부르기 시작	开始唱
-下一首	Next song	次の曲	다음 곡	下一首
-打亂順序	Shuffle	シャッフル	순서 섞기	打乱顺序
-唱完從頭再來	Repeat all	最後まで歌ったら最初から	끝나면 처음부터 다시	唱完从头再来
-存成歌單…	Save as playlist…	プレイリストに保存…	플레이리스트로 저장…	存成歌单…
-歌單的名字	Name of the playlist	プレイリストの名前	플레이리스트 이름	歌单的名字
-存好了	Saved	保存しました	저장했어요	存好了
-全部拿掉	Remove all	全部外す	모두 빼기	全部拿掉
-還沒有歌。在「網站找歌」或「已經有的」點歌旁邊的「＋」，就會排到這裡。	Nothing yet. Press "+" beside a song under "Find online" or "On this PC" and it lines up here.	まだ曲がありません。「サイトで探す」か「持っている曲」で曲の横の「＋」を押すと、ここに並びます。	아직 곡이 없어요. "사이트에서 찾기"나 "가지고 있는 곡"에서 곡 옆의 "+"를 누르면 여기에 들어와요.	还没有歌。在「网站找歌」或「已经有的」点歌旁边的「＋」，就会排到这里。
-新歌單	New playlist	新しいプレイリスト	새 플레이리스트	新歌单
-新歌單…	New playlist…	新しいプレイリスト…	새 플레이리스트…	新歌单…
-還沒有歌單。按「新歌單」，或在歌旁邊點「＋」再選「新歌單…」。	No playlists yet. Press "New playlist", or press "+" beside a song and choose "New playlist…".	まだプレイリストがありません。「新しいプレイリスト」を押すか、曲の横の「＋」から「新しいプレイリスト…」を選んでください。	아직 플레이리스트가 없어요. "새 플레이리스트"를 누르거나, 곡 옆의 "+"에서 "새 플레이리스트…"를 고르세요.	还没有歌单。按「新歌单」，或在歌旁边点「＋」再选「新歌单…」。
-唱這份	Sing all	全部歌う	모두 부르기	唱这份
-返回	Back	戻る	뒤로	返回
-這份歌單還是空的。在歌旁邊點「＋」就能放進來。	This playlist is still empty. Press "+" beside a song to put it in.	このプレイリストはまだ空です。曲の横の「＋」で入れられます。	이 플레이리스트는 아직 비어 있어요. 곡 옆의 "+"를 누르면 넣을 수 있어요.	这份歌单还是空的。在歌旁边点「＋」就能放进来。
-好	OK	OK	확인	好
-加到播放清單	Add to the queue	再生リストに追加	재생 목록에 추가	加到播放列表
-「{0}」排進播放清單了	"{0}" is in the queue	「{0}」を再生リストに入れました	"{0}"을(를) 재생 목록에 넣었어요	「{0}」排进播放列表了
-放進「{0}」了	Added to "{0}"	「{0}」に入れました	"{0}"에 넣었어요	放进「{0}」了
-「{0}」裡已經有這首	"{0}" has this song already	「{0}」にはもう入っています	"{0}"에 이미 있는 곡이에요	「{0}」里已经有这首
-排進播放清單了	Added to the queue	再生リストに入れました	재생 목록에 넣었어요	排进播放列表了
-正在唱	singing now	歌っています	부르는 중	正在唱
-檔案不見了	file is gone	ファイルがありません	파일이 없어요	文件不见了
-唱到時才抓	downloaded when its turn comes	順番が来たら取得	차례가 되면 받아요	唱到时才抓
-放進播放清單或歌單	Put into the queue or a playlist	再生リストやプレイリストに入れる	재생 목록이나 플레이리스트에 넣기	放进播放列表或歌单
-往前移	Move up	上へ	위로	往前移
-往後移	Move down	下へ	아래로	往后移
-拿掉	Remove	外す	빼기	拿掉
-打開來改	Open and edit	開いて編集	열어서 고치기	打开来改
-接在播放清單後面	Add to the end of the queue	再生リストの後ろに追加	재생 목록 뒤에 추가	接在播放列表后面
-改名字…	Rename…	名前を変える…	이름 바꾸기…	改名字…
-刪掉這份歌單	Delete this playlist	このプレイリストを削除	이 플레이리스트 삭제	删掉这份歌单
-要刪掉歌單「{0}」嗎？歌本身不會刪。	Delete the playlist "{0}"? The songs themselves stay.	プレイリスト「{0}」を削除しますか？曲は消えません。	플레이리스트 "{0}"을(를) 삭제할까요? 곡 자체는 지워지지 않아요.	要删掉歌单「{0}」吗？歌本身不会删。
-刪掉	Delete	削除	삭제	删掉
-{0} 首	{0} songs	{0}曲	{0}곡	{0} 首
-播放清單和歌單…	Queue and playlists…	再生リストとプレイリスト…	재생 목록과 플레이리스트…	播放列表和歌单…
-排好幾首讓牠們一首接一首唱，或把喜歡的歌存成一份	Line up songs to be sung one after another, or keep the ones you like together	曲を並べて続けて歌わせたり、好きな曲をまとめておけます	곡을 줄 세워 이어서 부르게 하거나, 좋아하는 곡을 모아 둘 수 있어요	排好几首让它们一首接一首唱，或把喜欢的歌存成一份
-唱一份歌單	Sing a playlist	プレイリストを歌う	플레이리스트 부르기	唱一份歌单
-找不到「{0}」	"{0}" can not be found	「{0}」が見つかりません	"{0}"을(를) 찾을 수 없어요	找不到「{0}」
-會唱「{0}」的不在	Whoever sings "{0}" is not here	「{0}」を歌う子がいません	"{0}"을(를) 부르는 아이가 없어요	会唱「{0}」的不在
-從網站點歌是關掉的	Songs from the site are turned off	サイトから曲を選ぶ機能はオフです	사이트에서 노래 고르기가 꺼져 있어요	从网站点歌是关掉的
-變出一堆餅乾	Make a pile of cookies	クッキーの山を出す	쿠키 산더미 만들기	变出一堆饼干
-餅乾從空中掉下來，疊成一堆；再按一次會疊得更高。每一塊都可以拿起來	Cookies fall out of nowhere and pile up; once more makes the pile higher. You can pick up any of them	クッキーが空から降って山になります。もう一度押すともっと高くなり、どれでも手に取れます	쿠키가 하늘에서 떨어져 쌓여요. 한 번 더 누르면 더 높아지고, 하나하나 집을 수 있어요	饼干从空中掉下来，叠成一堆；再按一次会叠得更高。每一块都可以拿起来
-收掉餅乾堆	Clear the cookies away	クッキーを片付ける	쿠키 치우기	收掉饼干堆
-烏龜會跳到她們頭上	The turtle jumps on their heads	カメが頭に乗る	거북이가 머리 위로 점프	乌龟会跳到她们头上
-偶爾自己跳上去坐一下再下來。想馬上看：打「烏龜跳到 Evil 頭上」	Now and then he hops up, sits there for a while and comes down. To see it now, type "turtle, jump on Evil's head"	ときどき自分で飛び乗って、少ししたら降ります。すぐ見たいときは「カメ、Evil の頭に乗って」と入力	가끔 스스로 올라가 잠깐 앉았다 내려와요. 바로 보려면 "거북이 Evil 머리 위에 올라가"라고 입력하세요	偶尔自己跳上去坐一下再下来。想马上看：打「乌龟跳到 Evil 头上」
-跳到頭上	Jump on a head	頭に乗る	머리 위로 점프	跳到头上
-跳到離牠最近的那一個頭上坐一下	Jumps on the head of whoever is nearest and sits there for a while	いちばん近い子の頭に乗って、少し座ります	가장 가까운 아이의 머리 위에 올라가 잠깐 앉아요	跳到离它最近的那一个头上坐一下
-除了你按「安裝」、從網站點歌、自己填的 API 和 NeoTTS／Ollama 位址，全部在本機執行。	Everything runs on this PC, except what you press "Install" for, songs from the site, and an API or NeoTTS/Ollama address you enter yourself.	「インストール」を押したとき、サイトの曲、自分で入れた API や NeoTTS／Ollama のアドレス以外は、すべてこの PC で動きます。	"설치"를 누를 때, 사이트의 노래, 직접 입력한 API와 NeoTTS/Ollama 주소를 빼면 모두 이 PC에서 돌아가요.	除了你按「安装」、从网站点歌、自己填的 API 和 NeoTTS／Ollama 地址，全部在本机运行。
-怎麼叫你	What they call you	あなたの呼び方	나를 부르는 말	怎么叫你
-也可以直接跟牠們說「叫我老大」	You can also just tell them "call me boss"	「ボスって呼んで」と話しかけてもOK	"보스라고 불러 줘"라고 말해도 돼요	也可以直接跟它们说「叫我老大」
-自訂的稱呼	Your own word	自分で決めた呼び方	직접 정한 호칭	自订的称呼
-選「自訂」才會用到。沒有錄過音，裝了即時語音才念得出來；中文名字只有中文語音會念	Only used with "My own". There is no recording of it, so it needs the live voice to be spoken; the English voice only says names in English letters	「自分で決める」を選んだときだけ使います。録音がないので、読み上げにはその場の音声が必要です。英語の声が読めるのは英字の名前だけです	"직접 정하기"를 골랐을 때만 써요. 녹음이 없어서 실시간 음성이 있어야 소리가 나고, 영어 음성은 영문 이름만 읽어요	选「自订」才会用到。没有录过音，装了实时语音才念得出来；中文名字只有中文语音会念
-稱呼	What they call you	呼び方	호칭	称呼
-主人	Human (default)	ご主人さま	주인님	主人
-蜂群	Swarm	スウォーム	스웜	蜂群
-老大	Boss	ボス	보스	老大
-人類	Human	人間さん	인간님	人类
-自訂	My own	自分で決める	직접 정하기	自订
-用你自己的 API 金鑰，聊天比較聰明，不用裝小模型。金鑰要到那家公司的網站申請，通常要付費。<b>你打給牠們的字和最近幾句對話會送到那家公司。</b>螢幕截圖不會送出去。	With your own API key they chat more cleverly, and no small model is needed. You get the key on the website of that company; it usually costs money. <b>What you type to them and the last few lines are sent to that company.</b> Pictures of your screen are never sent.	自分の API キーを使うと、小型モデルなしでもっと賢く話せます。キーはその会社のサイトで取得し、たいてい有料です。<b>入力した文と直前の会話はその会社に送られます。</b>画面の画像は送りません。	내 API 키를 쓰면 소형 모델 없이도 더 똑똑하게 대화해요. 키는 그 회사 사이트에서 받고 보통 유료예요. <b>입력한 글과 최근 대화 몇 줄이 그 회사로 전송돼요.</b> 화면 캡처는 보내지 않아요.	用你自己的 API 密钥，聊天比较聪明，不用装小模型。密钥要到那家公司的网站申请，通常要付费。<b>你打给它们的字和最近几句对话会送到那家公司。</b>屏幕截图不会送出去。
-哪一家	Company	会社	회사	哪一家
-通義千問（阿里雲百煉）	Qwen (Alibaba Cloud)	Qwen（Alibaba Cloud）	Qwen (Alibaba Cloud)	通义千问（阿里云百炼）
-矽基流動 SiliconFlow	SiliconFlow	SiliconFlow	SiliconFlow	硅基流动 SiliconFlow
-Kimi（月之暗面）	Kimi (Moonshot AI)	Kimi（Moonshot AI）	Kimi (Moonshot AI)	Kimi（月之暗面）
-智譜 GLM	Zhipu GLM	Zhipu GLM	Zhipu GLM	智谱 GLM
-其他（自己填網址）	Other (enter the address)	その他（アドレスを入力）	기타 (주소 직접 입력)	其他（自己填网址）
-網址	Address	アドレス	주소	网址
-金鑰只會送到這裡	The key is only sent here	キーはここにだけ送られます	키는 여기로만 보내요	密钥只会送到这里
-清掉	Remove	消す	지우기	清掉
-API 金鑰	API key	API キー	API 키	API 密钥
-用你的 Windows 帳號加密，只存在這台電腦	Encrypted with your Windows account, kept only on this PC	Windows アカウントで暗号化し、この PC にだけ保存します	Windows 계정으로 암호화해서 이 PC에만 저장해요	用你的 Windows 帐号加密，只存在这台电脑
-按「查模型」會列出這家有哪些；便宜、快的小模型就夠了	"Find models" lists what this company has; a cheap, fast one is enough	「モデルを探す」で一覧が出ます。安くて速いもので十分です	"모델 찾기"를 누르면 목록이 나와요. 싸고 빠른 모델이면 충분해요	按「查模型」会列出这家有哪些；便宜、快的小模型就够了
-查模型	Find models	モデルを探す	모델 찾기	查模型
-試試看	Try it	試す	시험해 보기	试试看
-牠們自己開口時也用	Also when they speak by themselves	自分から話すときにも使う	스스로 말할 때도 쓰기	它们自己开口时也用
-關著的話，只有你跟牠們說話才會用到，比較省錢	When off it is only used when you talk to them, which costs less	オフなら話しかけたときだけ使うので、安く済みます	끄면 말을 걸 때만 써서 돈이 덜 들어요	关着的话，只有你跟它们说话才会用到，比较省钱
-可以把視窗標題送過去	Window titles may be sent	ウィンドウのタイトルを送ってもよい	창 제목을 보내도 됨	可以把窗口标题送过去
-這樣牠們才能用它聊你在做什麼。標題裡可能有檔名、聊天對象的名字	So that it can talk about what you are doing. Titles may contain names of files or people	今していることを話題にできます。タイトルにはファイル名や相手の名前が入ることがあります	지금 하는 일을 이야기할 수 있어요. 제목에 파일 이름이나 대화 상대 이름이 들어 있을 수 있어요	这样它们才能用它聊你在做什么。标题里可能有文件名、聊天对象的名字
-已經存好了，要換再填	Stored. Type to replace it	保存済み。変えるときだけ入力	저장됨. 바꿀 때만 입력하세요	已经存好了，要换再填
-還沒填	Not entered yet	未入力	아직 없음	还没填
-連線中……	Connecting...	接続中……	연결 중…	连接中……
-連不上，檢查一下網路和網址	No connection. Check the network and the address	つながりません。ネットワークとアドレスを確認してください	연결이 안 돼요. 네트워크와 주소를 확인하세요	连不上，检查一下网络和网址
-連不上，檢查一下網路	No connection, check the network	つながりません。ネットワークを確認してください	연결이 안 돼요. 네트워크를 확인하세요	连不上，检查一下网络
-這家沒有列出模型，自己填名稱	This company lists none, enter the name yourself	一覧がありません。名前を入力してください	목록이 없어요. 이름을 직접 입력하세요	这家没有列出模型，自己填名称
-找到了，從上面的清單選一個	Found them, pick one from the list above	見つかりました。上の一覧から選んでください	찾았어요. 위 목록에서 고르세요	找到了，从上面的清单选一个
-連上了，可是沒有回答，換一個模型試試	Connected, but there was no answer. Try another model	つながりましたが返事がありません。別のモデルを試してください	연결됐지만 대답이 없어요. 다른 모델을 써 보세요	连上了，可是没有回答，换一个模型试试
-牠們寫什麼字、說什麼話、怎麼叫你。	What they write, what they speak, and what they call you.	表示する文字、話す言葉、あなたの呼び方。	표시할 글자, 말하는 언어, 나를 부르는 말.	它们写什么字、说什么话、怎么叫你。
-按「安裝」才會下載，裝的時候可以關掉這個視窗。之後在設定的「語音」和「小模型與偷看」頁隨時能裝、能移除。不想裝小模型，也可以在那一頁填自己的 API 金鑰。	Nothing is downloaded until you press "Install"; you can close this window meanwhile. Later you can install or remove them in the settings, on the pages "Voice" and "Small AI & peeking". Instead of the small model you can also enter your own API key there.	「インストール」を押すまで何もダウンロードしません。途中でこの画面を閉じても大丈夫です。あとから設定の「声」と「小さなAIとのぞき見」でいつでも入れたり消したりできます。小型モデルの代わりに自分の API キーも使えます。	"설치"를 눌러야 내려받아요. 설치 중에 이 창을 닫아도 돼요. 나중에 설정의 "목소리"와 "작은 AI와 엿보기"에서 언제든 설치하고 지울 수 있어요. 소형 모델 대신 내 API 키를 써도 돼요.	按「安装」才会下载，装的时候可以关掉这个窗口。之后在设置的「语音」和「小模型与偷看」页随时能装、能移除。不想装小模型，也可以在那一页填自己的 API 密钥。
-有模型，牠們才會自己想話說、好好跟你聊天。沒有的話只講台詞庫裡的話，打字也只會簡單回答。	With a model they think of things to say and can really chat. Without one they use the library of lines and give only simple answers.	モデルがあると、自分で考えて話し、ちゃんと会話できます。ないときは台詞集だけで、返事も簡単になります。	모델이 있으면 스스로 생각해서 말하고 제대로 대화해요. 없으면 대사집만 쓰고 간단히만 대답해요.	有模型，它们才会自己想话说、好好跟你聊天。没有的话只讲台词库里的话，打字也只会简单回答。
-讓牠們用模型想話說	Let them use a model	モデルを使って話す	모델을 써서 말하기	让它们用模型想话说
-用哪一種	Which one	どちらを使う	어느 것을 쓸까요	用哪一种
-這台電腦的小模型	Small one on this PC	この PC の小型モデル	이 PC의 소형 모델	这台电脑的小模型
-網路上的（API）	Online (API)	ネット上の（API）	온라인 (API)	网络上的（API）
-台詞由模型產生的機率	How often the model writes the line	モデルが台詞を作る確率	모델이 대사를 만들 확률	台词由模型产生的几率
-網路上的模型	Online model	ネット上のモデル	온라인 모델	网络上的模型
-小模型	Small model	小型モデル	소형 모델	小模型
-牠們自己想的話和聊天用，在這台電腦上跑，不用連網、不用錢	For chatting and lines they make up. Runs on this PC, no internet, no cost	会話と自分で考える台詞に使います。この PC で動き、ネットもお金もいりません	대화와 스스로 만드는 대사에 써요. 이 PC에서 돌아가고 인터넷도 돈도 필요 없어요	它们自己想的话和聊天用，在这台电脑上跑，不用连网、不用钱
-即時語音	Live voice	その場の音声	실시간 음성	实时语音
-沒有預錄的話（自己想的、有你名字的）當場念出來。沒裝的話，那些只有文字；預錄的台詞照樣有聲音	Speaks what was never recorded (made-up lines, lines with your name). Without it those are text only; recorded lines still have their voice	録音のない台詞（自分で考えたもの、あなたの名前入り）をその場で読み上げます。ないとそれらは文字だけですが、録音済みの台詞は声が出ます	녹음이 없는 대사(스스로 만든 말, 내 이름이 든 말)를 바로 읽어 줘요. 없으면 그런 대사는 글자만 나오고, 녹음된 대사는 그대로 소리가 나요	没有预录的话（自己想的、有你名字的）当场念出来。没装的话，那些只有文字；预录的台词照样有声音
-選檔案	Pick file	ファイル	파일 선택	选文件
-已經用別的方法下載好了：選那個 zip 檔	Already downloaded it some other way: pick the zip file	別の方法でダウンロード済みなら、その zip を選びます	다른 방법으로 이미 받았다면 그 zip 파일을 고르세요	已经用别的方法下载好了：选那个 zip 档
-選下載好的 zip 檔	Pick the downloaded zip file	ダウンロードした zip を選ぶ	받은 zip 파일 고르기	选下载好的 zip 档
-用你自己裝的 Ollama	Uses your own Ollama	自分で入れた Ollama を使用中	직접 설치한 Ollama 사용 중	用你自己装的 Ollama
-用你自己裝的 NeoTTS	Uses your own NeoTTS	自分で入れた NeoTTS を使用中	직접 설치한 NeoTTS 사용 중	用你自己装的 NeoTTS
-這不是對的檔案，要選 {0}	Not the right file, pick {0}	違うファイルです。{0} を選んでください	다른 파일이에요. {0}을(를) 고르세요	这不是对的文件，要选 {0}
-檔案壞了，重新下載一次	The file is damaged, download it again	ファイルが壊れています。もう一度ダウンロードしてください	파일이 손상됐어요. 다시 받아 주세요	文件坏了，重新下载一次
-還沒裝即時語音	The live voice is not installed	その場の音声が入っていません	실시간 음성이 설치되지 않았어요	还没装实时语音
-還沒裝小模型，先用台詞庫	No small model installed, using the library	小型モデルがないので台詞集を使います	소형 모델이 없어서 대사집을 써요	还没装小模型，先用台词库
-{0}，先用台詞庫	{0}. Using the library for now	{0}。今は台詞集を使います	{0}. 지금은 대사집을 써요	{0}，先用台词库
-還沒填網址	No address yet	アドレスが未入力	주소가 없어요	还没填网址
-網址要用 https:// 開頭，不然金鑰會被別人看到	The address must start with https://, or others could see the key	キーを守るため、アドレスは https:// で始めてください	키가 새지 않게 주소는 https://로 시작해야 해요	网址要用 https:// 开头，不然密钥会被别人看到
-還沒填金鑰	No key yet	キーが未入力	키가 없어요	还没填密钥
-還沒選模型	No model chosen yet	モデルが未選択	모델을 고르지 않았어요	还没选模型
-額度或餘額不夠了，要到那家公司的網站儲值	No credit left. Top it up on the website of that company	残高が足りません。その会社のサイトでチャージしてください	잔액이 부족해요. 그 회사 사이트에서 충전하세요	额度或余额不够了，要到那家公司的网站储值
-金鑰不對，或已經失效	The key is wrong or no longer valid	キーが違うか、無効になっています	키가 틀렸거나 만료됐어요	密钥不对，或已经失效
-這把金鑰不能用這個模型，或你的地區不能用	This key may not use this model, or it is not offered in your region	このキーではこのモデルが使えないか、地域が対象外です	이 키로는 이 모델을 쓸 수 없거나 지역이 지원되지 않아요	这把密钥不能用这个模型，或你的地区不能用
-找不到這個模型，按「查模型」選一個	No such model. Press "Find models" and pick one	このモデルはありません。「モデルを探す」で選んでください	이 모델이 없어요. "모델 찾기"에서 고르세요	找不到这个模型，按「查模型」选一个
-問得太快了，等一下再試	Too many questions, try again in a moment	質問が多すぎます。少し待ってください	너무 자주 물었어요. 잠시 후 다시 해 보세요	问得太快了，等一下再试
-對方的伺服器現在有問題	Their server has a problem right now	相手のサーバーに問題があります	상대 서버에 문제가 있어요	对方的服务器现在有问题
-這個模型不能這樣用，換一個試試	This model does not work here, try another	このモデルは使えません。別のものを試してください	이 모델은 여기서 못 써요. 다른 걸 써 보세요	这个模型不能这样用，换一个试试
-對方不接受（代碼 {0}）	They refused (code {0})	受け付けられませんでした（コード {0}）	거절됐어요 (코드 {0})	对方不接受（代码 {0}）
-猜拳	Rock paper scissors	じゃんけん	가위바위보	猜拳
-石頭	Rock	グー	바위	石头
-剪刀	Scissors	チョキ	가위	剪刀
-布	Paper	パー	보	布
-你要出什麼？	What will you throw?	何を出す？	뭐 낼 거야?	你要出什么？
-也可以直接打字	You can also type it	文字で答えてもOK	글자로 답해도 돼요	也可以直接打字
-平手，再來一次	A tie, once more	あいこ、もう一回	비겼어요, 한 번 더	平手，再来一次
-你贏了！	You win!	あなたの勝ち！	이겼어요!	你赢了！
-你輸了	You lose	あなたの負け	졌어요	你输了
-你出{x}，{y} 出{z}	You: {x}, {y}: {z}	あなたは{x}、{y}は{z}	나: {x}, {y}: {z}	你出{x}，{y} 出{z}
-Neuro 對 Evil	Neuro against Evil	Neuro 対 Evil	Neuro 대 Evil	Neuro 对 Evil
-烏龜當裁判，舉起贏的那一邊的旗子	The turtle is the referee and lifts the flag of the winner	カメが審判で、勝ったほうの旗を上げます	거북이가 심판이고, 이긴 쪽 깃발을 들어요	乌龟当裁判，举起赢的那一边的旗子
-跟我比	Against me	わたしと勝負	나랑 하기	跟我比
-跟 Neuro 比	Play against Neuro	Neuro と勝負	Neuro랑 하기	跟 Neuro 比
-跟 Evil 比	Play against Evil	Evil と勝負	Evil이랑 하기	跟 Evil 比
-偶爾自己猜拳	Rock paper scissors now and then	たまにじゃんけんする	가끔 가위바위보 하기	偶尔自己猜拳
-Neuro 和 Evil 自己玩起來，烏龜當裁判。想馬上玩：右鍵 → 猜拳，或打「你們猜拳」「跟我猜拳」	Neuro and Evil play by themselves, the turtle is the referee. To play now: right-click → Rock paper scissors, or type "play rock paper scissors with me"	Neuro と Evil が勝手に始めて、カメが審判をします。すぐ遊ぶなら：右クリック → じゃんけん、または「じゃんけんしよう」と入力	Neuro와 Evil이 스스로 하고 거북이가 심판을 봐요. 바로 하려면: 우클릭 → 가위바위보, 또는 "가위바위보 하자"라고 입력	Neuro 和 Evil 自己玩起来，乌龟当裁判。想马上玩：右键 → 猜拳，或打「你们猜拳」「跟我猜拳」
-拍照	Take a photo	写真を撮る	사진 찍기	拍照
-牠們站在一起擺姿勢，存成一張背景透明的圖；你的桌面不會拍進去	They pose together and it is saved as a picture with a transparent background; your desktop is not in it	みんなでポーズして、背景が透明な画像として保存します。デスクトップは写りません	함께 포즈를 취하고 배경이 투명한 그림으로 저장해요. 바탕화면은 찍히지 않아요	它们站在一起摆姿势，存成一张背景透明的图；你的桌面不会拍进去
-拍好了	Photo taken	撮れました	찍었어요	拍好了
-背景是透明的，可以直接貼去別的地方	The background is transparent, paste it anywhere	背景は透明。どこにでも貼れます	배경이 투명해서 어디든 붙여넣을 수 있어요	背景是透明的，可以直接贴去别的地方
-複製	Copy	コピー	복사	复制
-孤單的舞	Lonely dance	ひとりぼっちのダンス	외로운 춤	孤单的舞
-舉著雙手左右搖。另一個會走過來看，然後一起跳	Swaying from side to side with both hands up. The other one comes to look, then they dance together	両手を上げて左右に揺れます。もうひとりが見に来て、一緒に踊ります	두 손을 들고 좌우로 흔들어요. 다른 한 명이 보러 와서 같이 춰요	举着双手左右摇。另一个会走过来看，然后一起跳
-偶爾跳孤單的舞	Lonely dance now and then	たまにひとりぼっちのダンスをする	가끔 외로운 춤 추기	偶尔跳孤单的舞
-一個人舉著雙手左右搖，另一個走過來陪她。想馬上看：右鍵 → 跳舞 → 孤單的舞，或打「跳孤單的舞」	One sways alone with both hands up until the other one joins in. To see it now: right-click → Dance → Lonely dance, or type "lonely dance"	ひとりが両手を上げて揺れていると、もうひとりが来て付き合います。すぐ見るなら：右クリック → 踊る → ひとりぼっちのダンス、または「ぼっちダンス」と入力	한 명이 두 손을 들고 흔들고 있으면 다른 한 명이 와서 같이 춰요. 바로 보려면: 우클릭 → 춤추기 → 외로운 춤, 또는 "외로운 춤"이라고 입력	一个人举着双手左右摇，另一个走过来陪她。想马上看：右键 → 跳舞 → 孤单的舞，或打「跳孤单的舞」
-下載斷了，再按一次會接著下載	The download broke off. Press again and it goes on from there	ダウンロードが途切れました。もう一度押すと続きから始まります	다운로드가 끊겼어요. 다시 누르면 이어서 받아요	下载断了，再按一次会接着下载
-要賭一塊餅乾嗎？	Bet a cookie?	クッキーを一枚賭ける？	쿠키 하나 걸래요?	要赌一块饼干吗？
-贏的人兩塊都拿走	The winner takes both	勝ったほうが二枚とももらいます	이긴 쪽이 두 개 다 가져가요	赢的人两块都拿走
-賭一塊餅乾	Bet a cookie	クッキーを一枚賭ける	쿠키 하나 걸기	赌一块饼干
-不賭	No bet	賭けない	안 걸기	不赌
-看牠們兩個賭餅乾	Watch the two bet cookies	ふたりがクッキーを賭けるのを見る	둘이 쿠키 내기하는 거 보기	看它们两个赌饼干
-牠從口袋掏出一塊，滑鼠也有一塊，贏的人兩塊都拿走。你贏的餅乾沒有人會偷吃，放到誰手上誰才會吃	One comes out of her pocket, one appears at your mouse, and the winner takes both. Nobody touches the cookies you win until you put one into somebody's hands	ポケットから一枚、マウスにも一枚。勝ったほうが二枚とももらいます。あなたが勝ったクッキーは、誰かの手に渡すまで誰も食べません	주머니에서 하나, 마우스에도 하나. 이긴 쪽이 두 개 다 가져가요. 당신이 딴 쿠키는 누군가의 손에 쥐여 주기 전까지 아무도 안 먹어요	它从口袋掏出一块，鼠标也有一块，赢的人两块都拿走。你赢的饼干没有人会偷吃，放到谁手上谁才会吃
-兩塊餅乾都是你的。放到誰手上，誰才會吃	Both cookies are yours. Only who you hand one to will eat it	クッキーは二枚ともあなたのもの。手に渡した相手だけが食べます	쿠키 두 개 다 당신 거예요. 손에 쥐여 준 쪽만 먹어요	两块饼干都是你的。放到谁手上，谁才会吃
-兩塊餅乾都歸 {x}	Both cookies go to {x}	クッキーは二枚とも {x} のもの	쿠키 두 개 다 {x} 차지	两块饼干都归 {x}
-專心	Focus	集中	집중	专心
-一起跳舞	Dance together	みんなで踊る	다 같이 춤추기	一起跳舞
-說話	Talk	話す	말하기	说话
-個性與提示詞	Personality & prompt	性格とプロンプト	성격과 프롬프트	个性与提示词
-有小模型或 API 時，牠們照這裡寫的個性跟你聊天。改完按儲存，下一句就生效。	With the small model or an API, they chat with the personality written here. Press Save; it counts from the next sentence.	小型モデルか API があるとき、ここに書いた性格で話します。保存すると次の一言から反映されます。	소형 모델이나 API가 있으면 여기 적힌 성격대로 대화해요. 저장하면 다음 말부터 적용돼요.	有小模型或 API 时，它们照这里写的个性跟你聊天。改完按保存，下一句就生效。
-Neuro 的個性	Neuro's personality	Neuro の性格	Neuro의 성격	Neuro 的个性
-Evil 的個性	Evil's personality	Evil の性格	Evil의 성격	Evil 的个性
-牠們知道的事	What they know	知っていること	알고 있는 것	它们知道的事
-一行一件：<b>關鍵字、關鍵字：內容</b>。你說的話裡有關鍵字，牠們才會想到那一件。可以寫你自己的事，例如「我的貓、布丁：主人的貓叫布丁，很怕洗澡。」	One per line: <b>keyword、keyword：what is true</b>. They think of it when a keyword is in what you say. Chinese works best. You can add things about yourself, e.g. 「我的貓、布丁：主人的貓叫布丁，很怕洗澡。」	1行に1つ：<b>キーワード、キーワード：内容</b>。あなたの言葉にキーワードがあると思い出します。中国語が一番うまくいきます。自分のことも書けます。例：「我的貓、布丁：主人的貓叫布丁，很怕洗澡。」	한 줄에 하나: <b>키워드、키워드：내용</b>. 네 말에 키워드가 있으면 떠올려요. 중국어가 가장 잘 돼요. 네 이야기도 적을 수 있어요. 예: 「我的貓、布丁：主人的貓叫布丁，很怕洗澡。」	一行一件：<b>关键字、关键字：内容</b>。你说的话里有关键字，它们才会想到那一件。可以写你自己的事，例如「我的猫、布丁：主人的猫叫布丁，很怕洗澡。」
-示範對話	Example lines	会話の見本	예시 대화	示范对话
-想要牠們怎麼回，寫幾句給牠們學最有用。一行一句：<b>你說的話 => 牠的回答</b>。原本附的示範照樣會用；把個性整個改掉的話，就只學你寫的。	A few examples teach them best. One per line: <b>what you say => what they answer</b>. The built-in examples stay in use; if you replace the personality completely, they learn only from yours.	見本を書くのが一番効きます。1行に1つ：<b>あなたの言葉 => 返事</b>。元の見本もそのまま使われます。性格を全部書き換えた場合は、あなたの見本だけを使います。	예시를 몇 줄 적어 주는 게 가장 효과적이에요. 한 줄에 하나: <b>네가 하는 말 => 대답</b>. 기본 예시도 계속 쓰이고, 성격을 완전히 바꾸면 네가 쓴 것만 배워요.	想要它们怎么回，写几句给它们学最有用。一行一句：<b>你说的话 => 它的回答</b>。原本附的示范照样会用；把个性整个改掉的话，就只学你写的。
-寫太長，小模型會變慢、也容易忘記前面。用網路上的 API 時，這些字會跟對話一起送到那家公司，不要寫密碼之類的東西。預錄的台詞不受影響。	If it is too long, the small model gets slow and forgets the beginning. With an online API this text is sent to that company together with the chat, so no passwords here. Recorded lines do not change.	長すぎると小型モデルは遅くなり、前の方を忘れます。ネットの API を使うと、この文章も会話と一緒にその会社へ送られます。パスワードなどは書かないでください。録音済みのセリフは変わりません。	너무 길면 소형 모델이 느려지고 앞부분을 잊어요. 온라인 API를 쓰면 이 글도 대화와 함께 그 회사로 보내지니 비밀번호 같은 건 쓰지 마세요. 녹음된 대사는 바뀌지 않아요.	写太长，小模型会变慢、也容易忘记前面。用网络上的 API 时，这些字会跟对话一起送到那家公司，不要写密码之类的东西。预录的台词不受影响。
-越大越像本人、也越慢：1.5b 約 1GB、3b 約 1.9GB、7b 約 4.7GB（要用顯卡）。3b、7b 要自己裝 Ollama 下載	Bigger ones are more in character, and slower: 1.5b about 1 GB, 3b about 1.9 GB, 7b about 4.7 GB (needs the graphics card). For 3b and 7b install Ollama yourself	大きいほど本人らしく、遅くなります：1.5b 約1GB、3b 約1.9GB、7b 約4.7GB（グラボが必要）。3b と 7b は自分で Ollama を入れてください	클수록 본인답지만 느려요: 1.5b 약 1GB, 3b 약 1.9GB, 7b 약 4.7GB(그래픽카드 필요). 3b, 7b는 Ollama를 직접 설치해야 해요	越大越像本人、也越慢：1.5b 约 1GB、3b 约 1.9GB、7b 约 4.7GB（要用显卡）。3b、7b 要自己装 Ollama 下载
-有新版本了	There's a new version	新しいバージョンがあるよ	새 버전이 나왔어요	有新版本了
-有新版本，但這一版太舊了，要重新下載整個桌寵	There's a new version, but this one is too old: download the whole pet again	新しいバージョンがあるけど、今のが古すぎるので、全部ダウンロードし直してね	새 버전이 있지만 지금 버전이 너무 오래돼서 전체를 다시 받아야 해요	有新版本，但这一版太旧了，要重新下载整个桌宠
-現在更新	Update now	今すぐ更新	지금 업데이트	现在更新
-之後再說	Later	あとで	나중에	之后再说
-跳過這一版	Skip this one	この版は飛ばす	이 버전 건너뛰기	跳过这一版
-更新完會自動重開，設定和記憶都會留著	Restarts by itself; settings and memories stay	終わったら自動で再起動。設定も記憶も残るよ	끝나면 저절로 다시 켜져요. 설정과 기억은 그대로예요	更新完会自动重开，设置和记忆都会留着
-正在下載更新	Downloading the update	更新をダウンロード中	업데이트 받는 중	正在下载更新
-下載好會自動重開，這段時間照樣可以玩	It restarts by itself when it's ready. Keep playing meanwhile	終わったら自動で再起動するよ。それまで普通に遊べるよ	다 받으면 저절로 다시 켜져요. 그동안 계속 놀아도 돼요	下载好会自动重开，这段时间照样可以玩
-正在換成新版本，馬上就好…	Putting in the new version, just a moment…	新しいバージョンに入れ替え中、もう少し…	새 버전으로 바꾸는 중, 금방 끝나요…	正在换成新版本，马上就好…
-更新好了	Updated	更新できたよ	업데이트 완료	更新好了
-這次沒有更新成功	The update didn't work this time	今回は更新できなかった	이번엔 업데이트하지 못했어요	这次没有更新成功
-已經換回原來的版本，照樣可以用。之後可以在設定裡再試一次	The old version is back and works as before. You can try again in the settings	前のバージョンに戻したので、そのまま使えるよ。設定からもう一度試してね	원래 버전으로 되돌렸으니 그대로 쓸 수 있어요. 설정에서 다시 해 보세요	已经换回原来的版本，照样可以用。之后可以在设置里再试一次
-沒有下載成功，等一下再試	The download didn't work. Try again later	ダウンロードできなかった。あとでもう一度	받지 못했어요. 잠시 후 다시 해 보세요	没有下载成功，等一下再试
-目前的版本	This version	今のバージョン	지금 버전	目前的版本
-檢查更新	Check for updates	更新を確認	업데이트 확인	检查更新
-有新版本時告訴我	Tell me about new versions	新しいバージョンが出たら知らせる	새 버전이 나오면 알려 주기	有新版本时告诉我
-一天看兩次有沒有新版本，不會送出你的任何資料。你按「現在更新」才會下載	Looks twice a day and sends nothing about you. Nothing is downloaded until you press "Update now"	1日2回だけ確認。あなたの情報は送らない。「今すぐ更新」を押すまで何もダウンロードしない	하루에 두 번 확인하고, 내 정보는 보내지 않아요. "지금 업데이트"를 눌러야만 받아요	一天看两次有没有新版本，不会送出你的任何数据。你按「现在更新」才会下载
-正在看有沒有新版本…	Looking for a new version…	新しいバージョンを確認中…	새 버전을 확인하는 중…	正在看有没有新版本…
-已經是最新的了	This is the newest one	これが最新だよ	이미 최신 버전이에요	已经是最新的了
-連不上，等一下再試	No connection. Try again later	つながらない。あとでもう一度	연결이 안 돼요. 잠시 후 다시 해 보세요	连不上，等一下再试
-馬上重開…	Restarting…	すぐ再起動…	곧 다시 켜져요…	马上重开…
-這一版太舊，要重新下載整個桌寵	Too old: download the whole pet again	古すぎるので全部ダウンロードし直してね	너무 오래됐어요. 전체를 다시 받아 주세요	这一版太旧，要重新下载整个桌宠
-更新	Updates	更新	업데이트	更新
-除了看有沒有新版本、你按「安裝」、從網站點歌、自己填的 API 和 NeoTTS／Ollama 位址，全部在本機執行。	Everything runs on this PC, except looking for a new version, what you press "Install" for, songs from the site, and an API or NeoTTS/Ollama address you enter yourself.	新しいバージョンの確認、「インストール」を押したとき、サイトの曲、自分で入れた API や NeoTTS／Ollama のアドレス以外は、すべてこの PC で動きます。	새 버전 확인, "설치"를 누를 때, 사이트의 노래, 직접 입력한 API와 NeoTTS/Ollama 주소를 빼면 모두 이 PC에서 돌아가요.	除了看有没有新版本、你按「安装」、从网站点歌、自己填的 API 和 NeoTTS／Ollama 地址，全部在本机运行。
+Neuro 桌寵設定	Neuro pet settings	Neuro デスクトップペット設定	Neuro 데스크톱 펫 설정	Neuro 桌宠设置	Neuro evcil hayvanı ayarları
+Neuro 桌寵	Neuro pet	Neuro ペット	Neuro 펫	Neuro 桌宠	Neuro evcil hayvanı
+設定	Settings	設定	설정	设置	Ayarlar
+設定…	Settings…	設定…	설정…	设置…	Ayarlar…
+除了你按「安裝」、從網站點歌，和自己設定的 NeoTTS／Ollama 位址，全部在本機執行。	Everything runs on this PC, except when you press "Install", pick a song from the site, or enter your own NeoTTS/Ollama address.	「インストール」を押したとき、サイトから曲を選んだとき、自分で設定した NeoTTS／Ollama のアドレス以外は、すべてこの PC で動きます。	"설치"를 누르거나 사이트에서 노래를 고르거나 직접 정한 NeoTTS/Ollama 주소를 쓸 때 말고는 모두 이 PC에서 실행돼요.	除了你按「安装」、从网站点歌，和自己设置的 NeoTTS／Ollama 地址，全部在本机运行。	"Yükle"ye bastığın, siteden şarkı seçtiğin veya kendi NeoTTS/Ollama adresini girdiğin durumlar dışında her şey bu bilgisayarda çalışır.
+還原這一頁的預設值	Reset this page	このページを初期値に戻す	이 페이지 기본값으로	还原这一页的默认值	Bu sayfayı sıfırla
+取消	Cancel	キャンセル	취소	取消	İptal
+儲存	Save	保存	저장	保存	Kaydet
+點一下挑顏色	Click to pick a color	クリックして色を選ぶ	클릭해서 색 고르기	点一下挑颜色	Renk seçmek için tıkla
+點一下切換深色／淺色桌面	Click for a dark / light desktop	クリックで背景の明暗を切り替え	클릭하면 어두운 / 밝은 배경으로	点一下切换深色／浅色桌面	Koyu / açık masaüstü arasında geçmek için tıkla
+即時預覽（點一下換背景）	Live preview (click to change the background)	プレビュー（クリックで背景を変更）	미리 보기 (클릭하면 배경 변경)	实时预览（点一下换背景）	Canlı önizleme (arka planı değiştirmek için tıkla)
+語言	Language	言語	언어	语言	Dil
+牠們寫什麼字、說什麼話，字下面要不要附上翻譯。	What they write, what they speak, and whether there is a translation under the text.	表示する文字、話す言葉、文字の下に翻訳を付けるかどうか。	어떤 언어로 쓰고 말할지, 글자 아래에 번역을 붙일지 정해요.	它们写什么字、说什么话，字下面要不要附上翻译。	Ne yazacakları, ne söyleyecekleri ve metnin altında çeviri olup olmayacağı.
+不顯示	Off	表示しない	끄기	不显示	Kapalı
+跟 Windows 一樣	Same as Windows	Windows と同じ	Windows와 같게	跟 Windows 一样	Windows ile aynı
+牠們	They	みんな	다들	它们	Onlar
+文字	Text	文字	글자	文字	Metin
+頭上出現的字	The words above their heads	頭の上に出る文字	머리 위에 나오는 글자	头上出现的字	Başlarının üzerinde görünen yazılar
+語音	Voice	声	목소리	语音	Ses
+只有英文和中文兩種	English or Chinese only	英語と中国語だけです	영어와 중국어만 있어요	只有英文和中文两种	Sadece İngilizce veya Çince
+英文	English	英語	영어	英文	İngilizce
+中文	Chinese	中国語	중국어	中文	Çince
+翻譯字幕	Translation	翻訳字幕	번역 자막	翻译字幕	Çeviri altyazısı
+在字的下面用小字附上翻譯	In small letters under the text	文字の下に小さく翻訳を付ける	글자 아래에 작게 번역을 붙여요	在字的下面用小字附上翻译	Metnin altında küçük harflerle çeviri göster
+日文和韓文：台詞庫裡的句子都翻好了。小模型臨時想的話，日文和韓文翻得不好，所以選了這兩種的時候，牠們自己開口只講台詞庫裡的話；你跟牠們說話時還是會回答，只是偶爾會怪怪的。	Japanese and Korean: every line in the library is translated. What the small AI makes up on the spot does not translate well into these two, so with them they only use library lines when they talk by themselves. They still answer you, just a little oddly at times.	日本語と韓国語：台詞集の台詞はすべて翻訳済みです。小さなAIがその場で考えた言葉は、この2つの言語にはうまく訳せないので、自分から話すときは台詞集の台詞だけを使います。話しかければ答えますが、たまに少し変な文になります。	일본어와 한국어: 대사집의 대사는 전부 번역되어 있어요. 작은 AI가 즉석에서 지어낸 말은 이 두 언어로 잘 번역되지 않아서, 스스로 말할 때는 대사집의 대사만 써요. 말을 걸면 대답은 하지만 가끔 조금 어색할 수 있어요.	日文和韩文：台词库里的句子都翻好了。小模型临时想的话，日文和韩文翻得不好，所以选了这两种的时候，它们自己开口只讲台词库里的话；你跟它们说话时还是会回答，只是偶尔会怪怪的。	Japonca ve Korece: Kütüphanedeki tüm replikler çevrildi. Küçük yapay zekanın doğaçlama ürettiği sözler bu iki dile iyi çevrilmiyor; bu yüzden bunlar seçiliyken kendi kendilerine konuşurken yalnızca kütüphane repliklerini kullanırlar. Sana yine cevap verirler, sadece bazen biraz garip olabilir.
+選單	Menus	メニュー	메뉴	菜单	Menüler
+選單和設定的語言	Language of menus and settings	メニューと設定の言語	메뉴와 설정의 언어	菜单和设置的语言	Menü ve ayarların dili
+字幕外觀	Captions	字幕	자막	字幕外观	Altyazılar
+講話時頭上出現的字。預設是跟直播一樣的字幕：白字、深色描邊、沒有底框，邊講邊一個字一個字出現。	The words above their heads. By default like captions on a stream: white with a dark outline and no box, appearing letter by letter as they speak.	話すときに頭の上に出る文字です。初期設定は配信の字幕と同じで、白文字に濃いふち取り、枠なし、話すのに合わせて1文字ずつ出ます。	말할 때 머리 위에 나오는 글자예요. 기본은 방송 자막처럼 흰 글자에 진한 테두리, 상자 없이 말하는 속도에 맞춰 한 글자씩 나와요.	讲话时头上出现的字。默认是跟直播一样的字幕：白字、深色描边、没有底框，边讲边一个字一个字出现。	Başlarının üzerinde görünen yazılar. Varsayılan olarak yayın altyazıları gibidir: beyaz, koyu kenarlıklı, kutusuz ve konuşurken harf harf belirir.
+樣式	Style	スタイル	스타일	样式	Stil
+顯示方式	Shown as	表示のしかた	표시 방식	显示方式	Gösterim şekli
+泡泡的底色、邊框都可以自己調	The colors of the bubble can be changed below	吹き出しの色や枠は下で変えられます	말풍선의 배경색과 테두리는 아래에서 바꿀 수 있어요	泡泡的底色、边框都可以自己调	Balon renkleri aşağıdan değiştirilebilir
+直播字幕	Captions	配信字幕	방송 자막	直播字幕	Yayın altyazısı
+對話泡泡	Bubble	吹き出し	말풍선	对话泡泡	Konuşma balonu
+逐字出現	Letter by letter	1文字ずつ表示	한 글자씩 표시	逐字出现	Harf harf
+跟著語音的長度一個字一個字打出來	Typed out in time with the voice	声の長さに合わせて1文字ずつ出します	목소리 길이에 맞춰 한 글자씩 나와요	跟着语音的长度一个字一个字打出来	Sesle uyumlu olarak harf harf yazılır
+離頭頂的距離	Distance from the head	頭からの距離	머리와의 거리	离头顶的距离	Baş üstünden uzaklık
+像素；負數會再往下貼近頭髮	Pixels; below 0 is closer to the hair	ピクセル。マイナスにすると髪に近づきます	픽셀. 음수면 머리카락에 더 가까워져요	像素；负数会再往下贴近头发	Piksel; 0'ın altı saça daha yakın olur
+一行最寬	Widest line	1行の最大幅	한 줄 최대 너비	一行最宽	En geniş satır
+像素；超過就換行	Pixels; longer text goes on in the next line	ピクセル。超えると改行します	픽셀. 넘으면 줄을 바꿔요	像素；超过就换行	Piksel; daha uzun metin alt satıra geçer
+字體	Fonts	フォント	글꼴	字体	Yazı tipleri
+英文字體	Latin font	英字フォント	영문 글꼴	英文字体	Latin yazı tipi
+預設 First Coffee（直播字幕那套）	Default: First Coffee (the one from the stream captions)	初期設定は First Coffee（配信の字幕と同じ）	기본: First Coffee (방송 자막에 쓰는 글꼴)	默认 First Coffee（直播字幕那套）	Varsayılan: First Coffee (yayın altyazılarındaki yazı tipi)
+中文字體	Chinese, Japanese, Korean font	日本語・中国語・韓国語フォント	한중일 글꼴	中文字体	Çince, Japonca, Korece yazı tipi
+預設源泉圓體 Heavy；兩套都在 fonts 資料夾	Default: GenSenRounded Heavy; both are in the folder "fonts"	初期設定は源泉圓體 Heavy。どちらも fonts フォルダーにあります	기본: GenSenRounded Heavy. 둘 다 fonts 폴더에 있어요	默认源泉圆体 Heavy；两套都在 fonts 文件夹	Varsayılan: GenSenRounded Heavy; ikisi de "fonts" klasöründe
+字體大小	Font size	文字の大きさ	글자 크기	字体大小	Yazı boyutu
+直播字幕的顏色	Colors of the captions	配信字幕の色	방송 자막 색	直播字幕的颜色	Altyazı renkleri
+字的顏色	Text color	文字の色	글자 색	字的颜色	Yazı rengi
+描邊顏色	Outline color	ふちの色	테두리 색	描边颜色	Kenarlık rengi
+描邊粗細	Outline width	ふちの太さ	테두리 두께	描边粗细	Kenarlık kalınlığı
+0 = 不描邊	0 = no outline	0 = ふちなし	0 = 테두리 없음	0 = 不描边	0 = kenarlık yok
+淡淡的陰影	Soft shadow	うすい影	옅은 그림자	淡淡的阴影	Hafif gölge
+在淺色桌面上比較看得清楚	Easier to read on a light desktop	明るい背景でも読みやすくなります	밝은 바탕화면에서 더 잘 보여요	在浅色桌面上比较看得清楚	Açık renkli masaüstünde daha kolay okunur
+對話泡泡的顏色	Colors of the bubble	吹き出しの色	말풍선 색	对话泡泡的颜色	Konuşma balonu renkleri
+底色	Background	背景色	배경색	底色	Arka plan
+底色不透明度	Background opacity	背景の不透明度	배경 불투명도	底色不透明度	Arka plan opaklığı
+100% = 完全不透明	100% = solid	100% = 透けない	100% = 완전 불투명	100% = 完全不透明	%100 = tamamen opak
+邊框顏色	Border color	枠の色	테두리 색	边框颜色	Çerçeve rengi
+講話	Talking	おしゃべり	말하기	讲话	Konuşma
+牠們多久講一次話、被叫閉嘴後安靜多久。	How often they talk, and how long they are quiet when told to.	どのくらいの間隔で話すか、だまってと言われたらどのくらい静かにするか。	얼마나 자주 말할지, 조용히 하라고 하면 얼마나 조용히 있을지 정해요.	它们多久讲一次话、被叫闭嘴后安静多久。	Ne sıklıkla konuşacakları ve susturulduklarında ne kadar sessiz kalacakları.
+讓牠們講話	Let them talk	しゃべらせる	말하게 하기	让它们讲话	Konuşmalarına izin ver
+自己隨機講話、回你的話	On their own, and when you talk to them	自分から話したり、返事をしたりします	스스로 말하고 대답도 해요	自己随机讲话、回你的话	Kendi başlarına ve sen onlarla konuştuğunda
+顯示字幕	Show captions	字幕を出す	자막 표시	显示字幕	Altyazıları göster
+關掉就只有聲音	Without them there is only the voice	オフにすると声だけになります	끄면 목소리만 나와요	关掉就只有声音	Kapatırsan sadece ses duyulur
+平均幾秒講一次話	Seconds between two remarks, on average	平均で何秒ごとに話すか	평균 몇 초마다 말할지	平均几秒讲一次话	İki söz arası ortalama süre (saniye)
+字幕至少顯示幾秒	Captions stay for at least … seconds	字幕を最低何秒出すか	자막 최소 표시 시간(초)	字幕至少显示几秒	Altyazıların en az ekranda kalma süresi (saniye)
+安靜	Quiet	静かに	조용히	安静	Sessizlik
+叫牠閉嘴後安靜幾秒	Quiet for … seconds after "Shush"	「だまって」のあと何秒静かにするか	'조용히 해' 뒤에 조용한 시간(초)	叫它闭嘴后安静几秒	"Sus" dendikten sonra kaç saniye sessiz kalsın
+右鍵選單的「閉嘴」，或點一下字幕	"Shush" in the right-click menu, or a click on the caption	右クリックメニューの「だまって」、または字幕をクリック	오른쪽 클릭 메뉴의 '조용히 해' 또는 자막 클릭	右键菜单的「闭嘴」，或点一下字幕	Sağ tık menüsündeki "Sus" seçeneği veya altyazıya tıklama
+說「別吵」時安靜幾分鐘	Quiet for … minutes after "be quiet"	「静かにして」のあと何分静かにするか	'조용히 있어'라고 했을 때 조용한 시간(분)	说「别吵」时安静几分钟	"Sessiz ol" deyince kaç dakika sessiz kalsın
+在「跟牠們說話」裡說「我要工作了別吵」之類的話	When you type something like "I need to work, be quiet" in "Talk to them"	「話しかける」で「仕事するから静かにして」などと書いたとき	'말 걸기'에서 "나 일해야 돼, 조용히 해" 같은 말을 했을 때	在「跟它们说话」里说「我要工作了别吵」之类的话	"Onlarla konuş" kısmına "Çalışmam lazım, sessiz ol" gibi bir şey yazdığında
+固定的台詞用預錄語音；牠們臨時想出來的話，由處理器當場念出來，不吃顯卡。	Library lines are recorded. What they make up is read aloud by the processor on the spot, without using the graphics card.	決まった台詞は録音済みの声です。その場で考えた言葉はCPUで読み上げるので、グラフィックボードは使いません。	정해진 대사는 미리 녹음된 목소리예요. 즉석에서 지어낸 말은 CPU가 바로 읽어 주고 그래픽 카드는 쓰지 않아요.	固定的台词用预录语音；它们临时想出来的话，由处理器当场念出来，不吃显卡。	Hazır replikler kayıtlıdır. Doğaçlama söyledikleri ise ekran kartı kullanılmadan işlemci tarafından anında okunur.
+開啟語音	Voice on	声を出す	목소리 켜기	打开语音	Ses açık
+音量	Volume	音量	음량	音量	Ses düzeyi
+播放預錄語音	Play the recordings	録音済みの声を使う	녹음된 목소리 재생	播放预录语音	Kayıtlı sesleri çal
+voice 資料夾裡的 {0} 段	{0} in the folder "voice"	voice フォルダーの {0} 個	voice 폴더에 {0}개	voice 文件夹里的 {0} 段	"voice" klasöründe {0} kayıt
+忙碌或遊戲模式時照樣播預錄語音	Recordings also when busy or in game mode	忙しいときやゲームモードでも録音済みの声を流す	바쁠 때나 게임 모드에서도 녹음된 목소리 재생	忙碌或游戏模式时照样播预录语音	Meşgulken veya oyun modundayken de kayıtları çal
+Tutel 的啾啾聲	Tutel's squeaks	Tutel の鳴き声	Tutel의 뀨 소리	Tutel 的啾啾声	Tutel'in cıyaklamaları
+程式合成的聲音	Made by the program	プログラムで合成した音	프로그램이 합성한 소리	程序合成的声音	Program tarafından üretilir
+臨時想的話	What they make up	その場で考えた言葉	즉석에서 지어낸 말	临时想的话	Doğaçlama söyledikleri
+怎麼念	Read aloud by	読み上げ方	읽는 방법	怎么念	Kim okusun
+用處理器念時會多用約 1.4 GB 記憶體；電腦忙、記憶體不夠或一陣子沒用到就自動關掉	The processor voice needs about 1.4 GB of memory. It stops by itself when the PC is busy, memory is short or nobody used it for a while	CPUで読むときはメモリを約1.4 GB使います。PCが忙しいとき、メモリが足りないとき、しばらく使わないときは自動で終了します	CPU로 읽을 때는 메모리를 약 1.4 GB 더 써요. PC가 바쁘거나 메모리가 모자라거나 한동안 안 쓰면 저절로 꺼져요	用处理器念时会多用约 1.4 GB 内存；电脑忙、内存不够或一阵子没用到就自动关掉	İşlemci sesi yaklaşık 1,4 GB bellek kullanır. Bilgisayar meşgulken, bellek azaldığında veya bir süre kullanılmadığında kendiliğinden durur
+用處理器念	The processor	CPUで読む	CPU로 읽기	用处理器念	İşlemci
+用 NeoTTS 念（要自己開著，吃顯卡）	NeoTTS (you start it; uses the graphics card)	NeoTTS（自分で起動、GPU使用）	NeoTTS (직접 켜야 함, GPU 사용)	用 NeoTTS 念（要自己开着，吃显卡）	NeoTTS (sen başlatırsın; ekran kartını kullanır)
+不念，只顯示文字	Nobody, text only	読まない（文字だけ）	읽지 않고 글자만	不念，只显示文字	Hiçbiri, sadece metin
+目前狀態：<b>{0}</b>。還不能念的時候，牠們會改說錄好的台詞。	Right now: <b>{0}</b>. While it is not ready they use recorded lines.	今の状態：<b>{0}</b>。まだ読めないあいだは録音済みの台詞を話します。	지금 상태: <b>{0}</b>. 아직 읽을 수 없을 때는 녹음된 대사를 말해요.	目前状态：<b>{0}</b>。还不能念的时候，它们会改说录好的台词。	Şu an: <b>{0}</b>. Hazır değilken kayıtlı replikleri kullanırlar.
+幾分鐘沒用到就關掉	Stops after … minutes without use	何分使わなければ終了するか	몇 분 안 쓰면 끌지	几分钟没用到就关掉	Kullanılmadan geçince durma süresi (dakika)
+NeoTTS 程式	The program NeoTTS	NeoTTS	NeoTTS 프로그램	NeoTTS 程序	NeoTTS programı
+NeoTTS 位址	NeoTTS address	NeoTTS のアドレス	NeoTTS 주소	NeoTTS 地址	NeoTTS adresi
+預設 http://127.0.0.1:18600	Default: http://127.0.0.1:18600	初期値は http://127.0.0.1:18600	기본값 http://127.0.0.1:18600	默认 http://127.0.0.1:18600	Varsayılan: http://127.0.0.1:18600
+Neuro 的音色名稱	Name of Neuro's voice	Neuro の声の名前	Neuro 목소리 이름	Neuro 的音色名称	Neuro'nun ses adı
+Evil 的音色名稱	Name of Evil's voice	Evil の声の名前	Evil 목소리 이름	Evil 的音色名称	Evil'in ses adı
+自動啟動 NeoTTS 的指令	Command that starts NeoTTS	NeoTTS を起動するコマンド	NeoTTS를 켜는 명령	自动启动 NeoTTS 的指令	NeoTTS başlatma komutu
+留空＝不自動開，只在你自己開著時使用	Empty = never started, only used while you have it open	空欄＝自動では起動せず、開いているときだけ使います	비워 두면 자동으로 켜지 않고, 직접 켜 둔 동안만 써요	留空＝不自动开，只在你自己开着时使用	Boş = otomatik başlatılmaz, yalnızca sen açtığında kullanılır
+NeoTTS 資料夾	NeoTTS folder	NeoTTS のフォルダー	NeoTTS 폴더	NeoTTS 文件夹	NeoTTS klasörü
+用處理器念的時候，聲音檔案也是從這裡讀	The processor voice reads its files from here too	CPUで読むときも、声のファイルはここから読みます	CPU로 읽을 때도 목소리 파일은 여기서 읽어요	用处理器念的时候，声音文件也是从这里读	İşlemci sesi de dosyalarını buradan okur
+小模型與偷看	Small AI & peeking	小さなAIとのぞき見	작은 AI와 엿보기	小模型与偷看	Küçük yapay zeka ve göz atma
+本機小模型（Ollama）會讓牠們說出台詞庫以外的話，也比較聽得懂你打的字。	A small AI on this PC (Ollama) lets them say things that are not in the library, and understand better what you type.	このPCで動く小さなAI（Ollama）があると、台詞集にない言葉も話し、入力した文もよく分かるようになります。	이 PC에서 도는 작은 AI(Ollama)가 있으면 대사집에 없는 말도 하고, 입력한 말도 더 잘 알아들어요.	本机小模型（Ollama）会让它们说出台词库以外的话，也比较听得懂你打的字。	Bu bilgisayardaki küçük yapay zeka (Ollama), kütüphanede olmayan şeyler söylemelerini ve yazdıklarını daha iyi anlamalarını sağlar.
+使用本機小模型	Use the small AI	小さなAIを使う	작은 AI 사용	使用本机小模型	Küçük yapay zekayı kullan
+已經附在桌寵的資料夾裡，不用另外安裝	It came with the pet, nothing to install	ペットのフォルダに入っているので、インストールは不要です	펫 폴더에 들어 있어서 따로 설치하지 않아도 돼요	已经附在桌宠的文件夹里，不用另外安装	Evcil hayvanla birlikte gelir, kurulum gerekmez
+附的這份只會用 CPU；要用顯卡請自己安裝 Ollama，再改下面的位址	The one that came with the pet only uses the processor; for the graphics card install Ollama yourself and change the address below	付属のものはCPUだけで動きます。GPUを使うには自分でOllamaを入れて、下のアドレスを変えてください	함께 들어 있는 것은 CPU만 써요. 그래픽카드를 쓰려면 Ollama를 직접 설치하고 아래 주소를 바꾸세요	附的这份只会用 CPU；要用显卡请自己安装 Ollama，再改下面的地址	Birlikte gelen sürüm yalnızca işlemciyi kullanır; ekran kartı için Ollama'yı kendin kurup aşağıdaki adresi değiştir
+用處理器念的聲音檔案已經附在桌寵的資料夾裡，這裡不用填	The files for speaking with the processor came with the pet, nothing to fill in here	CPUで話すためのファイルはペットのフォルダに入っています。ここは入力不要です	CPU로 말할 때 쓰는 파일은 펫 폴더에 들어 있어요. 여기는 비워 둬도 돼요	用处理器念的声音文件已经附在桌宠的文件夹里，这里不用填	İşlemciyle konuşma dosyaları evcil hayvanla birlikte gelir, buraya bir şey yazmana gerek yok
+沒裝 Ollama 時會自動改用台詞庫	Without Ollama they use the library	Ollama がなければ台詞集を使います	Ollama가 없으면 대사집을 써요	没装 Ollama 时会自动改用台词库	Ollama yoksa hazır replik kütüphanesi kullanılır
+模型	Model	モデル	모델	模型	Model
+1.5b 約 1GB；3b 比較聰明但比較慢	1.5b is about 1 GB; 3b is smarter but slower	1.5b は約1GB。3b のほうが賢いですが遅くなります	1.5b는 약 1GB, 3b는 더 똑똑하지만 느려요	1.5b 约 1GB；3b 比较聪明但比较慢	1.5b yaklaşık 1 GB; 3b daha zeki ama daha yavaş
+小模型用顯卡	Small AI on the graphics card	小さなAIをGPUで動かす	작은 AI를 GPU로 실행	小模型用显卡	Küçük yapay zeka ekran kartını kullansın
+預設關閉＝只用 CPU，不佔顯存	Off = processor only, no video memory used	オフ＝CPUだけで動き、VRAMを使いません	끄면 CPU만 쓰고 비디오 메모리는 안 써요	默认关闭＝只用 CPU，不占显存	Kapalı = yalnızca işlemci, ekran kartı belleği kullanılmaz
+台詞由小模型產生的機率	Chance of a made-up line	AIが台詞を作る確率	AI가 대사를 지어낼 확률	台词由小模型产生的几率	Doğaçlama replik olasılığı
+Ollama 位址	Ollama address	Ollama のアドレス	Ollama 주소	Ollama 地址	Ollama adresi
+閒置多久卸載模型	Unload the model after	使わないモデルを終了するまで	안 쓰면 모델을 내릴 때까지	闲置多久卸载模型	Modeli bellekten çıkarma süresi
+例如 3m	For example 3m (3 minutes)	例：3m（3分）	예: 3m (3분)	例如 3m	Örneğin 3m (3 dakika)
+偷看視窗標題	Peeking at window titles	ウィンドウのタイトルをのぞく	창 제목 엿보기	偷看窗口标题	Pencere başlıklarına göz atma
+偷看目前視窗的標題	Peek at the title of the current window	今のウィンドウのタイトルを見る	지금 창의 제목 보기	偷看目前窗口的标题	Geçerli pencerenin başlığına göz at
+只讀視窗標題文字，不記錄鍵盤；除非你打開上面的「可以把視窗標題送過去」，不會上傳。關掉的話「我在幹嘛」也不看	Reads only the title. Nothing you type is recorded, and nothing is uploaded unless you turn on "Window titles may be sent" (online model). When off, "What am I doing?" does not look either	タイトルの文字だけを読みます。キー入力は記録しません。「ウィンドウのタイトルを送ってもよい」をオンにしない限り、送信もしません。オフにすると「私、何してる？」でも見ません	제목 글자만 읽어요. 키 입력은 기록하지 않고, "창 제목을 보내도 됨"을 켜지 않으면 업로드도 안 해요. 끄면 '내가 뭐 하고 있게?'라고 해도 보지 않아요	只读窗口标题文字，不记录键盘；除非你打开上面的「可以把窗口标题送过去」，不会上传。关掉的话「我在干嘛」也不看	Yalnızca başlığı okur. Yazdıkların kaydedilmez ve "Pencere başlıkları gönderilebilir" (çevrimiçi model) açılmadıkça hiçbir şey yüklenmez. Kapalıysa "Ne yapıyorum?" da bakmaz
+切換程式時馬上有反應	React when you switch programs	アプリを切り替えたらすぐ反応	프로그램을 바꾸면 바로 반응	切换程序时马上有反应	Program değiştirince tepki ver
+打開或切到另一種程式，停留幾秒就會有一隻吐槽；同一種 15 分鐘內只講一次	A few seconds after you open another kind of program one of them comments on it; only once in 15 minutes for each kind	別の種類のアプリを開いて数秒たつと、だれかがひとこと言います。同じ種類は15分に1回だけです	다른 종류의 프로그램을 열고 몇 초 지나면 한 명이 한마디 해요. 같은 종류는 15분에 한 번만요	打开或切到另一种程序，停留几秒就会有一只吐槽；同一种 15 分钟内只讲一次	Başka tür bir programı açtıktan birkaç saniye sonra biri yorum yapar; her tür için 15 dakikada yalnızca bir kez
+平常聊到視窗的機率	Chance to talk about your window	ウィンドウの話をする確率	창 이야기를 할 확률	平常聊到窗口的几率	Penceren hakkında konuşma olasılığı
+0～1；同一個程式待越久，會聊得越少	0 to 1; the longer you stay in one program, the less they talk about it	0～1。同じアプリを長く使うほど話題にしなくなります	0~1. 한 프로그램을 오래 쓸수록 덜 이야기해요	0～1；同一个程序待越久，会聊得越少	0 ile 1 arası; bir programda ne kadar uzun kalırsan o kadar az konuşurlar
+不讀的標題關鍵字	Never read titles with	読まないタイトルのキーワード	읽지 않을 제목 키워드	不读的标题关键字	Bu ifadeleri içeren başlıkları asla okuma
+一行一個。無痕視窗、網路銀行、密碼管理程式本來就不讀。畫面上有這些視窗時，問「我在幹嘛」也不會截圖	One per line. Private windows, online banking and password managers are never read anyway. While such a window is visible, "What am I doing?" takes no screenshot	1行に1つ。シークレットウィンドウ、ネットバンキング、パスワード管理ソフトはもともと読みません。画面にあるあいだは「私、何してる？」でもスクリーンショットを撮りません	한 줄에 하나씩. 시크릿 창, 인터넷 뱅킹, 비밀번호 관리 프로그램은 원래 읽지 않아요. 이런 창이 화면에 있으면 '내가 뭐 하고 있게?'라고 해도 스크린샷을 찍지 않아요	一行一个。无痕窗口、网络银行、密码管理程序本来就不读。画面上有这些窗口时，问「我在干嘛」也不会截屏	Satır başına bir tane. Gizli pencereler, çevrimiçi bankacılık ve şifre yöneticileri zaten asla okunmaz. Böyle bir pencere görünürken "Ne yapıyorum?" ekran görüntüsü almaz
+問「我在幹嘛？」時看螢幕	Looking at the screen for "What am I doing?"	「私、何してる？」で画面を見る	'내가 뭐 하고 있게?' 때 화면 보기	问「我在干嘛？」时看屏幕	"Ne yapıyorum?" için ekrana bakma
+允許截圖給看圖模型看	Let the picture AI see a screenshot	画像AIにスクリーンショットを見せる	그림 AI에게 스크린샷 보여 주기	允许截屏给看图模型看	Görsel yapay zekanın ekran görüntüsü almasına izin ver
+只在你問的時候截一張目前螢幕，只送到本機 Ollama，不存檔、不上傳	One picture of the current screen, only when you ask. It goes to Ollama on this PC only and is neither saved nor uploaded	聞かれたときだけ今の画面を1枚撮り、このPCの Ollama にだけ渡します。保存も送信もしません	물어볼 때만 지금 화면을 한 장 찍어 이 PC의 Ollama에만 보내요. 저장도 업로드도 안 해요	只在你问的时候截一张目前屏幕，只送到本机 Ollama，不保存、不上传	Yalnızca sorduğunda geçerli ekranın tek bir görüntüsü alınır. Sadece bu bilgisayardaki Ollama'ya gider; kaydedilmez ve yüklenmez
+看圖模型	Picture AI	画像AI	그림 AI	看图模型	Görsel yapay zeka
+qwen3-vl:2b 約 1.9GB；沒裝時改看視窗標題來猜	qwen3-vl:2b is about 1.9 GB; without it they guess from the window titles	qwen3-vl:2b は約1.9GB。なければウィンドウのタイトルから当てます	qwen3-vl:2b는 약 1.9GB. 없으면 창 제목을 보고 맞혀요	qwen3-vl:2b 约 1.9GB；没装时改看窗口标题来猜	qwen3-vl:2b yaklaşık 1,9 GB; yoksa pencere başlıklarından tahmin ederler
+看圖模型用顯卡	Picture AI on the graphics card	画像AIをGPUで動かす	그림 AI를 GPU로 실행	看图模型用显卡	Görsel yapay zeka ekran kartını kullansın
+用顯卡幾秒就看好，不用的話約半分鐘；電腦忙或遊戲模式時不會看圖	A few seconds with the graphics card, about half a minute without; not used while the PC is busy or in game mode	グラボなら数秒、なしだと30秒ほど。PC が忙しいときやゲームモードでは見ません	그래픽카드로는 몇 초, 없으면 30초쯤 걸려요. PC가 바쁘거나 게임 모드일 때는 보지 않아요	用显卡几秒就看好，不用的话约半分钟；电脑忙或游戏模式时不会看图	Ekran kartıyla birkaç saniye, yoksa yaklaşık yarım dakika sürer; bilgisayar meşgulken veya oyun modundayken kullanılmaz
+效能與遊戲	PC load & games	負荷とゲーム	성능과 게임	性能与游戏	Bilgisayar yükü ve oyunlar
+電腦很忙時，牠們不用小模型、不即時合成語音（預錄語音照樣播）。	While the PC is busy they use neither the small AI nor the live voice (recordings still play).	PCが忙しいときは、小さなAIもその場の読み上げも使いません（録音済みの声は流れます）。	PC가 바쁠 때는 작은 AI도 즉석 목소리도 쓰지 않아요(녹음된 목소리는 나와요).	电脑很忙时，它们不用小模型、不实时合成语音（预录语音照样播）。	Bilgisayar meşgulken ne küçük yapay zekayı ne de canlı sesi kullanırlar (kayıtlar yine çalar).
+目前狀態：<b>{0}</b>	Right now: <b>{0}</b>	今の状態：<b>{0}</b>	지금 상태: <b>{0}</b>	目前状态：<b>{0}</b>	Şu an: <b>{0}</b>
+忙碌中（{0}）	busy ({0})	忙しい（{0}）	바쁨 ({0})	忙碌中（{0}）	meşgul ({0})
+不忙	not busy	忙しくない	안 바쁨	不忙	meşgul değil
+{0}；安靜模式中	{0}; quiet mode	{0}、静かにしている最中	{0}, 조용한 상태	{0}；安静模式中	{0}; sessiz mod
+遊戲模式	Game mode	ゲームモード	게임 모드	游戏模式	Oyun modu
+手動關掉小模型和即時語音，直到你再關掉遊戲模式	Turns off the small AI and the live voice until you switch game mode off again	小さなAIとその場の読み上げを止めます。ゲームモードをオフにするまで続きます	게임 모드를 끌 때까지 작은 AI와 즉석 목소리를 꺼 둬요	手动关掉小模型和实时语音，直到你再关掉游戏模式	Oyun modunu tekrar kapatana kadar küçük yapay zekayı ve canlı sesi kapatır
+自動偵測電腦很忙	Notice when the PC is busy	PCが忙しいのを自動で検知	PC가 바쁜지 자동으로 감지	自动检测电脑很忙	Bilgisayarın meşgul olduğunu algıla
+關掉的話，下面的條件全部不生效	When off, none of the rules below count	オフにすると下の条件はすべて無効になります	끄면 아래 조건이 전부 적용되지 않아요	关掉的话，下面的条件全部不生效	Kapalıysa aşağıdaki kuralların hiçbiri geçerli olmaz
+小模型暫停／恢復時跳出提示	Notice when the small AI pauses / is back	AIの停止・再開を知らせる	작은 AI가 멈추거나 돌아오면 알림	小模型暂停／恢复时跳出提示	Küçük yapay zeka duraklayınca / dönünce bildir
+右下角的小卡片，5 秒後自己消失，點一下也會關掉	A small card in the corner for 5 seconds; a click closes it	右下に小さなカードが5秒出ます。クリックでも閉じます	오른쪽 아래에 작은 카드가 5초 동안 나와요. 클릭해도 닫혀요	右下角的小卡片，5 秒后自己消失，点一下也会关掉	Köşede 5 saniye görünen küçük bir kart; tıklayınca kapanır
+哪些情況要關掉小模型	When to pause the small AI	小さなAIを止める条件	작은 AI를 멈출 조건	哪些情况要关掉小模型	Küçük yapay zekanın duraklatılacağı durumlar
+CPU 使用率太高	Processor (CPU) under load	CPU使用率が高いとき	CPU 사용률이 높을 때	CPU 使用率太高	İşlemci (CPU) yük altında
+取平均值，短暫衝高不算，牠們自己想話、念話也不算	On average: short peaks do not count, nor does their own thinking and speaking	平均値で見ます。一瞬の上昇や、AIと読み上げ自身の負荷は数えません	평균값으로 봐요. 잠깐 치솟는 것과 AI·목소리 자신의 사용량은 빼고 세요	取平均值，短暂冲高不算，它们自己想话、念话也不算	Ortalamaya göre: kısa sıçramalar ile kendi düşünme ve konuşmaları sayılmaz
+　超過幾 %	above … %	何％を超えたら	몇 %를 넘으면	　超过几 %	%… üzerindeyse
+顯示卡使用率太高	Graphics card under load	GPU使用率が高いとき	GPU 사용률이 높을 때	显卡使用率太高	Ekran kartı yük altında
+每 10 秒讀一次；顯示卡在休息時（例如動態桌布）不算	Read every 10 seconds; an idling card (a moving wallpaper, say) does not count	10秒ごとに確認。省電力で動いているとき（動く壁紙など）は数えません	10초마다 확인해요. GPU가 쉬는 상태(움직이는 배경화면 등)는 세지 않아요	每 10 秒读一次；显卡在休息时（例如动态壁纸）不算	10 saniyede bir okunur; boşta duran kart (örneğin hareketli duvar kağıdı) sayılmaz
+最上層是全螢幕程式	A full-screen program is in front	全画面のアプリが前面にあるとき	전체 화면 프로그램이 맨 앞일 때	最上层是全屏程序	Önde tam ekran bir program var
+全螢幕遊戲、全螢幕看影片等	Games, films and so on	全画面のゲームや動画など	전체 화면 게임이나 영상 등	全屏游戏、全屏看视频等	Oyunlar, filmler vb.
+這些連接埠有程式在用	A program uses one of these ports	これらのポートが使われているとき	이 포트를 쓰는 프로그램이 있을 때	这些端口有程序在用	Bir program bu bağlantı noktalarından birini kullanıyor
+　連接埠	Ports	ポート	포트	　端口	Bağlantı noktaları
+8188 是 ComfyUI；多個用逗號分隔	8188 is ComfyUI; separate several with commas	8188 は ComfyUI。複数はコンマで区切ります	8188은 ComfyUI. 여러 개는 쉼표로 구분해요	8188 是 ComfyUI；多个用逗号分隔	8188 ComfyUI içindir; birden fazlasını virgülle ayır
+這些程式在跑時要關掉小模型	Programs that pause the small AI	動いていたらAIを止めるアプリ	실행 중이면 작은 AI를 멈출 프로그램	这些程序在跑时要关掉小模型	Küçük yapay zekayı duraklatan programlar
+使用程式清單	Use the list	リストを使う	목록 사용	使用程序清单	Listeyi kullan
+關掉的話，整份清單都不生效	When off, the whole list is ignored	オフにするとリスト全体が無効になります	끄면 목록 전체가 적용되지 않아요	关掉的话，整份清单都不生效	Kapalıysa tüm liste yok sayılır
+每個程式可以單獨開關；預設全部照清單。下面可以加入你自己的遊戲（填執行檔名稱，例如 Palworld-Win64-Shipping.exe）。	Every program has its own switch. Add your own games below (the name of the program file, such as Palworld-Win64-Shipping.exe).	アプリごとにオン・オフできます。下に自分のゲームを追加できます（実行ファイル名。例：Palworld-Win64-Shipping.exe）。	프로그램마다 따로 켜고 끌 수 있어요. 아래에 내 게임을 추가할 수 있어요(실행 파일 이름, 예: Palworld-Win64-Shipping.exe).	每个程序可以单独开关；默认全部照清单。下面可以加入你自己的游戏（填程序文件名，例如 Palworld-Win64-Shipping.exe）。	Her programın kendi anahtarı vardır. Kendi oyunlarını aşağıya ekleyebilirsin (program dosyasının adı, örneğin Palworld-Win64-Shipping.exe).
+崩壞：星穹鐵道	Honkai: Star Rail	崩壊：スターレイル	붕괴: 스타레일	崩坏：星穹铁道	Honkai: Star Rail
+原神	Genshin Impact	原神	원신	原神	Genshin Impact
+絕區零	Zenless Zone Zero	ゼンレスゾーンゼロ	젠레스 존 제로	绝区零	Zenless Zone Zero
+英雄聯盟	League of Legends	リーグ・オブ・レジェンド	리그 오브 레전드	英雄联盟	League of Legends
+加入	Add	追加	추가	加入	Ekle
+刪除	Remove	削除	삭제	删除	Kaldır
+心情與行為	Mood & behavior	気分と行動	기분과 행동	心情与行为	Ruh hali ve davranış
+心情、無聊、好感度會影響牠們做什麼、說什麼。	Mood, boredom and affection change what they do and say.	気分、退屈、好感度で、することや言うことが変わります。	기분, 심심함, 호감도에 따라 하는 행동과 말이 달라져요.	心情、无聊、好感度会影响它们做什么、说什么。	Ruh hali, can sıkıntısı ve sevgi yaptıklarını ve söylediklerini değiştirir.
+心情、無聊、好感度系統	Mood, boredom and affection	気分・退屈・好感度	기분·심심함·호감도	心情、无聊、好感度系统	Ruh hali, can sıkıntısı ve sevgi
+幾分鐘沒理牠就跑來找滑鼠	Comes to the mouse after … lonely minutes	何分かまわないとマウスに来るか	몇 분 안 놀아 주면 마우스로 올지	几分钟没理它就跑来找鼠标	Yalnız kalınca fareye gelme süresi (dakika)
+Neuro 和 Evil 每小時大約吵幾次架	Squabbles of Neuro and Evil per hour	Neuro と Evil の1時間あたりのけんか	Neuro와 Evil의 시간당 말다툼 횟수	Neuro 和 Evil 每小时大约吵几次架	Neuro ve Evil'in saatte ortalama atışma sayısı
+互動	Interaction	ふれあい	상호작용	交互	Etkileşim
+點牠會有反應	They react to clicks	クリックに反応する	클릭하면 반응	点它会有反应	Tıklamalara tepki verirler
+按頭＝摸頭（什麼姿勢都可以），點身體＝戳一下（連戳會生氣），點兩下＝打開說話視窗；抓著牠、一直盯著牠也會有反應	Press on the head = pat (in any pose), click on the body = poke (too many make her angry), double click = talk window. Holding her or staring at her does something too	頭を押す＝なでる（どんな姿勢でも）、体をクリック＝つつく（続けると怒ります）、ダブルクリック＝会話ウィンドウ。つかんだままや、じっと見つめても反応します	머리를 누르면 쓰다듬기(어떤 자세든), 몸을 클릭하면 콕 찌르기(계속하면 화내요), 더블클릭하면 대화 창. 잡고 있거나 계속 쳐다봐도 반응해요	按头＝摸头（什么姿势都可以），点身体＝戳一下（连戳会生气），点两下＝打开说话窗口；抓着它、一直盯着它也会有反应	Başına bas = okşa (her pozda), gövdesine tıkla = dürt (fazlası kızdırır), çift tıkla = konuşma penceresi. Tutmak veya gözünü dikip bakmak da tepki verir
+牠們會互相接話	They answer each other	おたがいに会話する	서로 말을 받아 주기	它们会互相接话	Birbirlerine cevap verirler
+一隻講完，另一隻有時會回嘴或附和；Neuro 和 Evil 也會自己聊起天來	When one has spoken, the other sometimes replies; Neuro and Evil also chat with each other	ひとりが話すと、もうひとりがときどき返事をします。Neuro と Evil だけでおしゃべりもします	한 명이 말하면 다른 한 명이 가끔 대꾸해요. Neuro와 Evil 둘이서 수다도 떨어요	一只讲完，另一只有时会回嘴或附和；Neuro 和 Evil 也会自己聊起天来	Biri konuşunca diğeri bazen karşılık verir; Neuro ve Evil kendi aralarında da sohbet eder
+接話的機率	Chance of a reply	返事をする確率	대꾸할 확률	接话的几率	Cevap verme olasılığı
+0～1；越高也越常自己聊起來	0 to 1; higher also means more chats between them	0～1。高いほどふたりのおしゃべりも増えます	0~1. 높을수록 둘이 수다도 더 자주 떨어요	0～1；越高也越常自己聊起来	0 ile 1 arası; yüksekse aralarındaki sohbetler de artar
+0～1	0 to 1	0～1	0~1	0～1	0 ile 1 arası
+坐在全螢幕的網頁和遊戲裡	Sit inside full-screen pages and games	全画面のページやゲームの中に座る	전체 화면 웹페이지와 게임 안에 앉기	坐在全屏的网页和游戏里	Tam ekran sayfa ve oyunların içinde otur
+找畫面裡的圖片、按鈕、框框來坐。只找顏色的邊緣，看完就丟：不認內容、不存檔、不上傳	They sit on pictures, buttons and boxes. Only edges of color are looked for: nothing is recognized, saved or uploaded	画像、ボタン、枠を見つけて座ります。色の境目を探すだけで、内容は認識せず、保存も送信もしません	그림, 버튼, 상자를 찾아 앉아요. 색의 경계만 찾고, 내용은 알아보지 않으며 저장도 업로드도 안 해요	找画面里的图片、按钮、框框来坐。只找颜色的边缘，看完就丢：不认内容、不保存、不上传	Resim, düğme ve kutuların üzerine otururlar. Yalnızca renk kenarları aranır: hiçbir şey tanınmaz, kaydedilmez veya yüklenmez
+打招呼	Greetings	あいさつ	인사	打招呼	Selamlaşma
+離開一陣子回來會說歡迎回來（鍵盤滑鼠都沒動才算離開）、早上說早安、半夜叫你去睡	Welcome back after a while away (no keyboard or mouse), good morning, and off to bed at night	しばらく離れて戻ると「おかえり」（キーボードもマウスも動かないとき）、朝は「おはよう」、夜中は「もう寝て」と言います	한동안 자리를 비웠다 오면(키보드·마우스가 안 움직인 경우) 어서 와, 아침엔 좋은 아침, 한밤중엔 자러 가라고 해요	离开一阵子回来会说欢迎回来（键盘鼠标都没动才算离开）、早上说早安、半夜叫你去睡	Bir süre yok olduktan sonra hoş geldin (klavye ve fare kullanılmadıysa), günaydın ve gece yatma vakti uyarısı
+離開幾分鐘算「回來」	Away for at least … minutes	何分離れたら「おかえり」か	몇 분 비우면 '어서 와'인지	离开几分钟算「回来」	"Geri döndü" sayılması için en az yokluk (dakika)
+生氣	Anger	怒る	화내기	生气	Kızgınlık
+短時間被甩幾次就生氣	Angry after … throws in a short time	短い間に何回投げられたら怒るか	짧은 시간에 몇 번 던져지면 화낼지	短时间被甩几次就生气	Kısa sürede kaç kez fırlatılınca kızsın
+生氣時會躲開滑鼠、不想抱抱	She then avoids the mouse and wants no hugs	怒るとマウスをよけて、ハグもいやがります	화나면 마우스를 피하고 안기기도 싫어해요	生气时会躲开鼠标、不想抱抱	Kızdığında fareden kaçar ve sarılmak istemez
+「短時間」是幾秒	"A short time" in seconds	「短い間」は何秒か	'짧은 시간'은 몇 초	「短时间」是几秒	"Kısa süre" (saniye)
+生氣多久（秒）	Angry for … seconds	怒っている時間（秒）	화내는 시간(초)	生气多久（秒）	Kızgın kalma süresi (saniye)
+摸摸牠會比較快消氣	Patting her helps	なでると早く機嫌が直ります	쓰다듬어 주면 빨리 풀려요	摸摸它会比较快消气	Okşamak yardımcı olur
+{0}：心情 {1}、無聊 {2}、好感 {3}	{0}: mood {1}, boredom {2}, affection {3}	{0}：気分 {1}、退屈 {2}、好感 {3}	{0}: 기분 {1}, 심심함 {2}, 호감 {3}	{0}：心情 {1}、无聊 {2}、好感 {3}	{0}: ruh hali {1}, can sıkıntısı {2}, sevgi {3}
+{0}：心情 {1}、無聊 {2}、好感 {3}（生氣中）	{0}: mood {1}, boredom {2}, affection {3} (angry)	{0}：気分 {1}、退屈 {2}、好感 {3}（怒っています）	{0}: 기분 {1}, 심심함 {2}, 호감 {3} (화남)	{0}：心情 {1}、无聊 {2}、好感 {3}（生气中）	{0}: ruh hali {1}, can sıkıntısı {2}, sevgi {3} (kızgın)
+現在的狀態	Right now	今の様子	지금 상태	现在的状态	Şu anki durum
+桌寵基本	Basics	基本	기본	桌宠基本	Temel ayarlar
+大小、畫質、能做哪些動作。原本工作列「設定」裡的東西都在這裡。	Size, quality and what they may do.	大きさ、画質、できる動作。	크기, 화질, 할 수 있는 동작.	大小、画质、能做哪些动作。原本任务栏「设置」里的东西都在这里。	Boyut, kalite ve neler yapabilecekleri.
+外觀	Looks	見た目	모습	外观	Görünüm
+大小（倍）	Size (times)	大きさ（倍）	크기(배)	大小（倍）	Boyut (kat)
+原始大小是 1；改了會重新載入牠們	1 is the original size; they are loaded again after a change	1 が元の大きさ。変えると読み込み直します	1이 원래 크기예요. 바꾸면 다시 불러와요	原始大小是 1；改了会重新加载它们	1 özgün boyuttur; değişiklikten sonra yeniden yüklenirler
+放大時的畫質	When enlarged	拡大したときの画質	확대했을 때 화질	放大时的画质	Büyütüldüğünde
+像素：銳利的點陣風；平滑：柔和	Pixels: sharp dots; smooth: soft	ドット：くっきり。なめらか：やわらかい	픽셀: 또렷한 도트. 부드럽게: 매끈함	像素：锐利的点阵风；平滑：柔和	Piksel: keskin noktalar; yumuşak: pürüzsüz
+像素	Pixels	ドット	픽셀	像素	Piksel
+平滑	Smooth	なめらか	부드럽게	平滑	Yumuşak
+流暢動作	Smooth movement	なめらかな動き	부드러운 움직임	流畅动作	Akıcı hareket
+移動時每秒畫 60 次（原本 25 次），圖都是原圖；CPU 很忙或有全螢幕程式時自動減半	Drawn 60 times a second while moving (originally 25), always the original pictures; half of that when the processor is busy or a program fills the screen	動くとき毎秒60回描きます（元は25回）。絵は元のままです。CPUが忙しいときや全画面アプリがあるときは半分にします	움직일 때 초당 60번 그려요(원래 25번). 그림은 원본 그대로예요. CPU가 바쁘거나 전체 화면 프로그램이 있으면 절반으로 줄여요	移动时每秒画 60 次（原本 25 次），图都是原图；CPU 很忙或有全屏程序时自动减半	Hareket ederken saniyede 60 kez çizilir (normalde 25), her zaman özgün görsellerle; işlemci meşgulken veya tam ekran program varken yarısına düşer
+補幀	In-between frames	中割り	중간 프레임	补帧	Ara kareler
+動作之間多畫幾張圖。關掉就只用原本的圖，跟以前一樣；右鍵選單也可以開關	More drawings between the poses. When off only the original pictures are used, as before; also in the right-click menu	動きの間に絵を足します。オフにすると元の絵だけになります。右クリックメニューでも切り替えられます	동작 사이에 그림을 더 넣어요. 끄면 예전처럼 원래 그림만 써요. 오른쪽 클릭 메뉴에서도 바꿀 수 있어요	动作之间多画几张图。关掉就只用原本的图，跟以前一样；右键菜单也可以开关	Pozlar arasına daha fazla çizim ekler. Kapalıysa eskisi gibi yalnızca özgün görseller kullanılır; sağ tık menüsünde de bulunur
+補幀用在哪裡	In-between frames for	中割りを使う動き	중간 프레임을 쓸 동작	补帧用在哪里	Ara kareler nerede kullanılsın
+全部動作：爬、坐、抱、掙扎這些也有重新畫的中間圖，原本的圖都還在	Everything: climbing, sitting, hugging and struggling have drawings of their own too; the original pictures are all still there	すべての動き：登る、座る、抱きつく、もがく動きにも中割りがあります。元の絵はすべて残っています	모든 동작: 오르기, 앉기, 안기, 버둥거리기에도 새로 그린 중간 그림이 있어요. 원래 그림은 모두 그대로예요	全部动作：爬、坐、抱、挣扎这些也有重新画的中间图，原本的图都还在	Tümü: tırmanma, oturma, sarılma ve çırpınma için de kendi çizimleri vardır; özgün görsellerin hepsi durur
+全部動作	Everything	すべての動き	모든 동작	全部动作	Tümü
+只有走路跑步	Walking and running	歩く・走るだけ	걷기와 달리기만	只有走路跑步	Sadece yürüme ve koşma
+活潑程度	Liveliness	元気さ	활발함	活泼程度	Hareketlilik
+越活潑越常換動作	The livelier, the more often they do something else	元気なほど動きがよく変わります	활발할수록 동작이 자주 바뀌어요	越活泼越常换动作	Ne kadar hareketliyse o kadar sık başka bir şey yapar
+普通	Normal	ふつう	보통	普通	Normal
+活潑	Lively	元気	활발	活泼	Hareketli
+允許的動作	What they may do	してもよい動き	허용할 동작	允许的动作	Yapabilecekleri
+丟來丟去	Throwing	投げる	던지기	丢来丢去	Fırlatma
+丟視窗，也包含 Neuro 甩 Evil、丟 Tutel	Throwing windows, Neuro hurling Evil, throwing Tutel	ウィンドウを投げる、Neuro が Evil を振り回す、Tutel を投げる	창 던지기, Neuro가 Evil 던지기, Tutel 던지기	丢窗口，也包含 Neuro 甩 Evil、丢 Tutel	Pencereleri fırlatma, Neuro'nun Evil'i fırlatması, Tutel fırlatma
+分裂／複製	Cloning	分裂・複製	분열·복제	分裂／复制	Klonlama
+會自己多出一隻，而且一直留著	Now and then there is one more, and she stays	ときどきひとり増えて、そのまま残ります	가끔 한 명이 늘어나고 계속 남아요	会自己多出一只，而且一直留着	Ara sıra bir tane daha çıkar ve kalır
+暫時分身	Temporary clones	一時的な分身	임시 분신	暂时分身	Geçici klonlar
+分出來的過一段時間會自己消失。開著的話，就算上面的「分裂／複製」關著也會分身，而且分出來的都是暫時的	Clones vanish after a while. With this on they clone themselves even when "Cloning" above is off, and all of those are temporary	分身はしばらくすると消えます。オンにすると、上の「分裂・複製」がオフでも分身し、すべて一時的なものになります	분신이 시간이 지나면 저절로 사라져요. 켜면 위의 '분열·복제'가 꺼져 있어도 분신하고, 전부 임시예요	分出来的过一段时间会自己消失。开着的话，就算上面的「分裂／复制」关着也会分身，而且分出来的都是暂时的	Klonlar bir süre sonra kaybolur. Bu açıkken yukarıdaki "Klonlama" kapalı olsa bile klonlanırlar ve hepsi geçici olur
+分身幾秒後消失	A clone vanishes after … seconds	分身が何秒で消えるか	분신이 사라지기까지(초)	分身几秒后消失	Klonun kaybolma süresi (saniye)
+抓著牠、正在抱抱或開著選單時不會消失	Not while you hold her, during a hug or while her menu is open	つかんでいるとき、ハグの最中、メニューを開いているときは消えません	잡고 있거나, 안고 있거나, 메뉴가 열려 있으면 사라지지 않아요	抓着它、正在抱抱或开着菜单时不会消失	Onu tutarken, sarılırken veya menüsü açıkken kaybolmaz
+最多同時幾隻分身	Clones at the same time, at most	同時に出せる分身の数	동시에 있을 수 있는 분신 수	最多同时几只分身	Aynı anda en fazla klon sayısı
+分身自己不會再分身	Clones do not clone themselves	分身はもう分身しません	분신은 다시 분신하지 않아요	分身自己不会再分身	Klonlar kendilerini klonlamaz
+變身	Transforming	変身	변신	变身	Dönüşüm
+例如變身成魔女	Into a witch, for example	たとえば魔女に	예를 들어 마녀로	例如变身成魔女	Örneğin cadıya dönüşme
+被丟出去會撞到東西	Bump into things when thrown	投げられると物にぶつかる	던져지면 물건에 부딪히기	被丢出去会撞到东西	Fırlatılınca bir şeylere çarpar
+可以跑到別的螢幕	May go to other screens	別のモニターにも行く	다른 모니터로도 가기	可以跑到别的屏幕	Diğer ekranlara geçebilir
+音效	Sound effects	効果音	효과음	音效	Ses efektleri
+動作音效，不影響說話語音	Sounds of their actions; their voices are not affected	動きの効果音です。話す声には関係ありません	동작 효과음이에요. 말하는 목소리와는 상관없어요	动作音效，不影响说话语音	Hareket sesleri; konuşma seslerini etkilemez
+其他	More	その他	기타	其他	Diğer
+滑鼠穿透	Click-through	クリックを通す	클릭 통과	鼠标穿透	Tıklama geçişi
+開了以後點不到牠們（右鍵選單也叫不出來，要從工作列圖示關掉）	You can no longer click them (no right-click menu either; switch it off at the icon in the taskbar)	オンにするとクリックできなくなります（右クリックメニューも出ません。タスクバーのアイコンからオフにします）	켜면 클릭할 수 없어요(오른쪽 클릭 메뉴도 안 나와요. 작업 표시줄 아이콘에서 끄세요)	开了以后点不到它们（右键菜单也叫不出来，要从任务栏图标关掉）	Artık onlara tıklayamazsın (sağ tık menüsü de açılmaz; görev çubuğu simgesinden kapat)
+記住牠們的位置	Remember where they were	位置を覚える	위치 기억하기	记住它们的位置	Nerede olduklarını hatırla
+下次開啟時回到原本的地方	They start there the next time	次に起動したとき同じ場所に出ます	다음에 켜면 원래 있던 곳에서 시작해요	下次打开时回到原本的地方	Bir dahaki sefere orada başlarlar
+特效用分身	Clones for effects	エフェクト用の分身	효과용 분신	特效用分身	Efekt klonları
+給有特效動畫的角色用，Neuro、Evil、Tutel 都用不到	For characters with effect animations; Neuro, Evil and Tutel do not need it	エフェクトのあるキャラクター用です。Neuro、Evil、Tutel では使いません	효과 애니메이션이 있는 캐릭터용이에요. Neuro, Evil, Tutel은 안 써요	给有特效动画的角色用，Neuro、Evil、Tutel 都用不到	Efekt animasyonu olan karakterler içindir; Neuro, Evil ve Tutel'in buna ihtiyacı yok
+每次啟動都先選角色	Choose the characters at every start	起動のたびにキャラクターを選ぶ	켤 때마다 캐릭터 고르기	每次启动都先选角色	Her başlangıçta karakterleri seç
+選擇角色…	Choose…	選ぶ…	고르기…	选择角色…	Seç…
+要出現哪些角色	Which characters appear	出すキャラクター	나올 캐릭터	要出现哪些角色	Hangi karakterler görünsün
+Neuro、Evil、Tutel…（會先儲存這裡的設定）	Neuro, Evil, Tutel… (saves these settings first)	Neuro、Evil、Tutel…（先にここの設定を保存します）	Neuro, Evil, Tutel… (먼저 이 설정을 저장해요)	Neuro、Evil、Tutel…（会先保存这里的设置）	Neuro, Evil, Tutel… (önce bu ayarları kaydeder)
+開啟…	Open…	開く…	열기…	打开…	Aç…
+原版進階設定	Original advanced settings	元の詳細設定	원래의 고급 설정	原版高级设置	Özgün gelişmiş ayarlar
+可互動視窗清單、環境等較少用的選項（會先儲存這裡的設定）	Interactive windows, environment and other rare options (saves these settings first)	対象ウィンドウ、環境など、あまり使わない項目（先にここの設定を保存します）	상호작용할 창 목록, 환경 등 잘 안 쓰는 옵션 (먼저 이 설정을 저장해요)	可交互窗口清单、环境等较少用的选项（会先保存这里的设置）	Etkileşimli pencereler, ortam ve diğer nadir seçenekler (önce bu ayarları kaydeder)
+關閉選單（也可以點選單外面，或按 Esc）	Close the menu (or click outside it, or press Esc)	メニューを閉じる（外をクリック、または Esc でも）	메뉴 닫기 (밖을 클릭하거나 Esc를 눌러도 돼요)	关闭菜单（也可以点菜单外面，或按 Esc）	Menüyü kapat (dışına tıkla veya Esc'ye bas)
+心情：被摸會變好、被甩太多會變差｜好感：常跟牠說話、摸牠會上升｜無聊：太久沒理牠會跑來找滑鼠	Mood: better when petted, worse when thrown a lot | Affection: grows when you talk to her and pet her | Boredom: alone for too long, she comes to your mouse	気分：なでると良くなり、何度も投げると悪くなる｜好感：話しかけたりなでたりすると上がる｜退屈：長くかまわないとマウスに来る	기분: 쓰다듬으면 좋아지고 자꾸 던지면 나빠져요 | 호감: 말을 걸고 쓰다듬으면 올라가요 | 심심함: 오래 안 놀아 주면 마우스로 찾아와요	心情：被摸会变好、被甩太多会变差｜好感：常跟它说话、摸它会上升｜无聊：太久没理它会跑来找鼠标	Ruh hali: okşayınca düzelir, çok fırlatınca bozulur | Sevgi: konuşup okşadıkça artar | Can sıkıntısı: çok yalnız kalınca farene gelir
+心情	Mood	気分	기분	心情	Ruh hali
+好感	Affection	好感	호감	好感	Sevgi
+無聊	Boredom	退屈	심심함	无聊	Can sıkıntısı
+生氣中	Angry	怒っています	화났어요	生气中	Kızgın
+有點難過	A bit sad	少し悲しい	조금 슬퍼요	有点难过	Biraz üzgün
+心情很好	In a great mood	ごきげん	기분 최고	心情很好	Çok neşeli
+暫時分身，{0} 秒後消失	Temporary clone, gone in {0} s	一時的な分身、あと{0}秒	임시 분신, {0}초 뒤 사라짐	暂时分身，{0} 秒后消失	Geçici klon, {0} sn sonra kaybolacak
+暫時分身，關掉選單就會消失	Temporary clone, gone when this menu closes	一時的な分身、メニューを閉じると消えます	임시 분신, 메뉴를 닫으면 사라져요	暂时分身，关掉菜单就会消失	Geçici klon, bu menü kapanınca kaybolacak
+點外面或按 Esc 關閉	Click outside or press Esc to close	外をクリックか Esc で閉じる	밖을 클릭하거나 Esc로 닫기	点外面或按 Esc 关闭	Kapatmak için dışına tıkla veya Esc'ye bas
+對話	Talk	会話	대화	对话	Konuş
+對話與語音	Talk and voice	会話と声	대화와 목소리	对话与语音	Konuşma ve ses
+跟牠們說話…	Talk to them…	話しかける…	말 걸기…	跟它们说话…	Onlarla konuş…
+跟 {0} 說話…	Talk to {0}…	{0} に話しかける…	{0}에게 말 걸기…	跟 {0} 说话…	{0} ile konuş…
+打字給牠，例如「我在幹嘛？」「陪我聊天」；視窗裡也可以改成對大家說	Write to her, "What am I doing?" or "Chat with me" for example; in the window you can also talk to everyone	「私、何してる？」「おしゃべりしよう」などと書いてみてください。ウィンドウの中で全員あてにもできます	"내가 뭐 하고 있게?", "나랑 얘기하자"처럼 써 보세요. 창에서 모두에게 말할 수도 있어요	打字给它，例如「我在干嘛？」「陪我聊天」；窗口里也可以改成对大家说	Ona yaz, örneğin "Ne yapıyorum?" veya "Benimle sohbet et"; pencerede herkese de konuşabilirsin
+閉嘴	Shush	だまって	조용히 해	闭嘴	Sus
+馬上停止講話和語音，之後安靜一下子（點一下字幕也可以）	Stops all talk at once and keeps them quiet for a moment (a click on the caption does the same)	すぐに話すのをやめて、しばらく静かにします（字幕をクリックしても同じ）	바로 말을 멈추고 잠깐 조용히 있어요 (자막을 클릭해도 돼요)	马上停止讲话和语音，之后安静一下子（点一下字幕也可以）	Tüm konuşmaları hemen durdurur ve bir süre sessiz kalmalarını sağlar (altyazıya tıklamak da aynı şeyi yapar)
+遊戲模式（關掉小模型和即時語音）	Game mode (no small AI, no live voice)	ゲームモード（AIと読み上げを止める）	게임 모드 (작은 AI와 즉석 목소리 끄기)	游戏模式（关掉小模型和实时语音）	Oyun modu (küçük yapay zekâ ve canlı ses kapalı)
+補幀（動作之間多畫的圖）	In-between frames (more drawings)	中割り（動きの間の絵）	중간 프레임 (동작 사이 그림)	补帧（动作之间多画的图）	Ara kareler (daha fazla çizim)
+關掉就只用原本的圖，跟以前一樣；設定的「桌寵基本」裡可以改成只有走路和跑步補幀	When off only the original pictures are used, as before. In Settings, "Basics", you can have them for walking and running only	オフにすると元の絵だけになります。設定の「基本」で、歩く・走るだけにもできます	끄면 예전처럼 원래 그림만 써요. 설정의 '기본'에서 걷기와 달리기만으로 바꿀 수도 있어요	关掉就只用原本的图，跟以前一样；设置的「桌宠基本」里可以改成只有走路和跑步补帧	Kapalıyken eskisi gibi sadece orijinal çizimler kullanılır. Ayarlar > "Temel ayarlar" bölümünden sadece yürüme ve koşma için açabilirsin
+安靜 {0} 分鐘	quiet for {0} minutes	{0}分静かにする	{0}분 동안 조용히	安静 {0} 分钟	{0} dakika sessiz
+可以講話了	may talk again	話してよい	다시 말해도 됨	可以讲话了	tekrar konuşabilir
+過來找滑鼠	come to the mouse	マウスのところへ来る	마우스로 오기	过来找鼠标	fareye gelsin
+去玩	go and play	遊びに行く	놀러 가기	去玩	oynamaya gitsin
+去玩（跟 {0}）	go and play (with {0})	遊びに行く（{0} と）	놀러 가기 ({0}와/과)	去玩（跟 {0}）	oynamaya gitsin ({0} ile)
+抱抱	hug	ハグ	안기	抱抱	sarılsın
+丟 Tutel	throw Tutel	Tutel を投げる	Tutel 던지기	丢 Tutel	Tutel'i fırlatsın
+坐下	sit down	座る	앉기	坐下	otursun
+跳舞	dance	踊る	춤추기	跳舞	dans etsin
+睡覺	sleep	寝る	자기	睡觉	uyusun
+變回來	change back	元に戻る	원래대로	变回来	eski hâline dönsün
+聊天	chat	おしゃべり	수다	聊天	sohbet etsin
+兩個人聊天	the two of them talk	ふたりでおしゃべり	둘이서 수다	两个人聊天	ikisi sohbet etsin
+偷看你在幹嘛	peek at what you are doing	何をしているかのぞく	뭐 하는지 엿보기	偷看你在干嘛	ne yaptığına göz atsın
+說說自己在幹嘛	tell what she is doing	自分が何をしているか話す	자기가 뭐 하는지 말하기	说说自己在干嘛	ne yaptığını söylesin
+變出分身	make a clone	分身を出す	분신 만들기	变出分身	klon çıkarsın
+收回分身	clones gone	分身を消す	분신 없애기	收回分身	klonları kaldırsın
+聽不懂，亂做一通	no idea, does something random	分からないので適当にやる	못 알아듣고 아무거나 하기	听不懂，乱做一通	anlamadı, rastgele bir şey yapıyor
+大家	Everyone	みんな	모두	大家	Herkes
+{0}：{1}（小模型）	{0}: {1} (small AI)	{0}：{1}（AI）	{0}: {1} (작은 AI)	{0}：{1}（小模型）	{0}: {1} (küçük yapay zekâ)
+{0}：{1}（關鍵字）	{0}: {1} (keyword)	{0}：{1}（キーワード）	{0}: {1} (키워드)	{0}：{1}（关键字）	{0}: {1} (anahtar kelime)
+跟牠們說話	Talk to them	話しかける	말 걸기	跟它们说话	Onlarla konuş
+跟 {0} 說話	Talk to {0}	{0} に話しかける	{0}에게 말 걸기	跟 {0} 说话	{0} ile konuş
+問「我在幹嘛？」牠會偷看一下你的螢幕	Ask "What am I doing?" and they peek at your screen	「私、何してる？」と聞くと画面をのぞきます	'내가 뭐 하고 있게?'라고 물으면 화면을 엿봐요	问「我在干嘛？」它会偷看一下你的屏幕	"Ne yapıyorum?" diye sor, ekranına bir göz atsınlar
+跟誰說：	To:	だれに：	누구에게:	跟谁说：	Kime:
+選好要跟誰說，然後打字。例如：我要工作了別吵、去跟 Evil 玩、你們兩個聊聊天。	Choose who you talk to, then write. For example: I need to work, be quiet. / Go play with Evil. / You two, talk to each other.	相手を選んで書いてください。例：仕事するから静かにして、Evil と遊んで、ふたりで話して。	누구에게 말할지 고르고 써 보세요. 예: 나 일해야 돼 조용히 해, Evil이랑 놀아, 둘이 얘기 좀 해.	选好要跟谁说，然后打字。例如：我要工作了别吵、去跟 Evil 玩、你们两个聊聊天。	Kiminle konuşacağını seç, sonra yaz. Örneğin: Çalışmam gerek, sessiz ol. / Git Evil ile oyna. / İkiniz sohbet edin.
+我在幹嘛？	What am I doing?	私、何してる？	내가 뭐 하고 있게?	我在干嘛？	Ne yapıyorum?
+陪我聊聊天	Chat with me	おしゃべりしよう	나랑 얘기하자	陪我聊聊天	Benimle sohbet et
+安靜 30 分鐘	Be quiet for 30 minutes	30分静かにして	30분만 조용히 해 줘	安静 30 分钟	30 dakika sessiz ol
+過來	Come here	こっち来て	이리 와	过来	Buraya gel
+說	Send	送る	보내기	说	Gönder
+{0}正在偷看你的螢幕……	{0}: peeking at your screen…	{0}：画面をのぞいています…	{0}: 화면을 엿보는 중…	{0}正在偷看你的屏幕……	{0}: ekranına göz atıyor…
+{0}在想……	{0}: thinking…	{0}：考えています…	{0}: 생각하는 중…	{0}在想……	{0}: düşünüyor…
+{0}想好了，正在準備聲音……	{0}: getting the voice ready…	{0}：声を準備しています…	{0}: 목소리를 준비하는 중…	{0}想好了，正在准备声音……	{0}: sesini hazırlıyor…
+聲音還在準備，好了就跟文字一起出來（剛打開時要半分鐘左右）	The voice is getting ready; text and voice come together (about half a minute after the start)	声を準備中です。できたら文字と一緒に出ます（起動直後は30秒ほど）	목소리를 준비하는 중이에요. 다 되면 글자와 함께 나와요 (켠 직후엔 30초쯤)	声音还在准备，好了就跟文字一起出来（刚打开时要半分钟左右）	Ses hazırlanıyor; yazı ve ses birlikte gelecek (açılışta yarım dakika kadar sürer)
+牠們理解成：{0}	They understood: {0}	こう理解しました：{0}	이렇게 알아들었어요: {0}	它们理解成：{0}	Anladıkları: {0}
+看了螢幕截圖（只傳給本機的看圖模型，不會上傳）	Looked at a screenshot (only given to the picture AI on this PC, never uploaded)	スクリーンショットを見ました（このPCの画像AIに渡すだけで、送信はしません）	스크린샷을 봤어요 (이 PC의 그림 AI에만 보내고 업로드하지 않아요)	看了屏幕截图（只传给本机的看图模型，不会上传）	Ekran görüntüsüne bakıldı (sadece bu bilgisayardaki görsel yapay zekâya verilir, asla yüklenmez)
+看了視窗標題（還沒裝看圖模型，所以沒有截圖）	Looked at the window titles (no picture AI installed, so no screenshot)	ウィンドウのタイトルを見ました（画像AIがないのでスクリーンショットはなし）	창 제목을 봤어요 (그림 AI가 없어서 스크린샷은 안 찍었어요)	看了窗口标题（还没装看图模型，所以没有截屏）	Pencere başlıklarına bakıldı (görsel yapay zekâ kurulu olmadığı için ekran görüntüsü alınmadı)
+偷看已關閉：設定 →「小模型與偷看」	Peeking is off: Settings → "Small AI & peeking"	のぞき見はオフです：設定 →「小さなAIとのぞき見」	엿보기가 꺼져 있어요: 설정 → '작은 AI와 엿보기'	偷看已关闭：设置 →「小模型与偷看」	Göz atma kapalı: Ayarlar → "Küçük yapay zekâ ve göz atma"
+畫面上有「不讀的標題關鍵字」，所以沒截圖	A window with a "never read" title is visible, so no screenshot	「読まないタイトル」のウィンドウがあるので、スクリーンショットは撮りませんでした	'읽지 않을 제목' 창이 보여서 스크린샷을 찍지 않았어요	画面上有「不读的标题关键字」，所以没截屏	"Okunmayacak" başlık anahtar kelimesine sahip bir pencere görünürde, bu yüzden ekran görüntüsü alınmadı
+對大家說	Talk to everyone	みんなに話す	모두에게 말하기	对大家说	Herkese konuş
+只對 {0} 說	Only to {0}	{0} だけに話す	{0}에게만 말하기	只对 {0} 说	Sadece {0} ile konuş
+直接說「{0}」	Say "{0}"	「{0}」と言う	"{0}"라고 말하기	直接说「{0}」	Şunu söyle: "{0}"
+遊戲模式開著，這句只有文字	Game mode is on: this one has no voice	ゲームモード中なので、文字だけです	게임 모드라서 이번엔 글자만 나와요	游戏模式开着，这句只有文字	Oyun modu açık: bu replikte ses yok
+這句沒有聲音：{0}	No voice for this one: {0}	今回は声がありません：{0}	이번엔 목소리가 없어요: {0}	这句没有声音：{0}	Bu replikte ses yok: {0}
+這句的聲音沒做好，先只有文字	The voice for this one did not work out, text only	今回は声を作れなかったので、文字だけです	이번엔 목소리를 못 만들어서 글자만 나와요	这句的声音没做好，先只有文字	Bu repliğin sesi oluşturulamadı, şimdilik sadece yazı
+找不到 {0} 裡的聲音檔案	no voice files in {0}	{0} に声のファイルがありません	{0}에 목소리 파일이 없어요	找不到 {0} 里的声音文件	{0} klasöründe ses dosyası bulunamadı
+記憶體不夠（剩 {0} MB）	not enough memory ({0} MB left)	メモリが足りません（残り {0} MB）	메모리가 모자라요 ({0} MB 남음)	内存不够（剩 {0} MB）	yetersiz bellek ({0} MB kaldı)
+沒辦法啟動：{0}	could not be started: {0}	起動できません：{0}	켤 수 없어요: {0}	没办法启动：{0}	başlatılamadı: {0}
+沒有準備好，原因在 tts/server.log	did not get ready, see tts/server.log	準備できませんでした。原因は tts/server.log にあります	준비하지 못했어요. 이유는 tts/server.log에 있어요	没有准备好，原因在 tts/server.log	hazır hâle gelemedi, tts/server.log dosyasına bak
+記憶體不夠，先關掉了	switched off for now, memory is short	メモリが足りないので、いったん終了しました	메모리가 모자라서 일단 껐어요	内存不够，先关掉了	bellek azaldı, şimdilik kapatıldı
+語音關著	the voice is off	声はオフです	목소리가 꺼져 있어요	语音关着	ses kapalı
+臨時想的話只顯示文字	made-up lines are text only	その場で考えた言葉は文字だけです	지어낸 말은 글자만 나와요	临时想的话只显示文字	uydurulan replikler sadece yazılı
+NeoTTS 開著，可以用	NeoTTS is open and can be used	NeoTTS が開いていて使えます	NeoTTS가 켜져 있어서 쓸 수 있어요	NeoTTS 开着，可以用	NeoTTS açık ve kullanılabilir
+NeoTTS 沒開，所以牠們只說錄好的台詞	NeoTTS is not open, so they only use recorded lines	NeoTTS が開いていないので、録音済みの台詞だけ話します	NeoTTS가 꺼져 있어서 녹음된 대사만 말해요	NeoTTS 没开，所以它们只说录好的台词	NeoTTS açık değil, bu yüzden sadece kayıtlı replikler kullanılıyor
+準備好了	ready	準備できています	준비됐어요	准备好了	hazır
+關著	off	オフ	꺼져 있어요	关着	kapalı
+正在準備	getting ready	準備中	준비하는 중	正在准备	hazırlanıyor
+記憶體不夠，先用台詞庫	not enough free memory, using the library for now	空きメモリが足りないので、今は台詞集を使います	메모리가 부족해서 지금은 대사집을 써요	内存不够，先用台词库	boş bellek yetersiz, şimdilik replik kütüphanesi kullanılıyor
+沒有準備好，原因在 ai/server.log	not ready, the reason is in ai/server.log	準備できませんでした。理由は ai/server.log にあります	준비되지 않았어요. 이유는 ai/server.log에 있어요	没有准备好，原因在 ai/server.log	hazır değil, nedeni ai/server.log dosyasında
+找不到 Ollama 或這個模型，先用台詞庫	Ollama or this model was not found, using the library	Ollamaかこのモデルが見つからないので、台詞集を使います	Ollama나 이 모델을 찾을 수 없어서 대사집을 써요	找不到 Ollama 或这个模型，先用台词库	Ollama veya bu model bulunamadı, replik kütüphanesi kullanılıyor
+正在準備（十幾秒，剛打開時半分鐘左右）	getting ready (some 15 seconds, half a minute after the start)	準備中（十数秒、起動直後は30秒ほど）	준비하는 중 (십몇 초, 켠 직후엔 30초쯤)	正在准备（十几秒，刚打开时半分钟左右）	hazırlanıyor (15 saniye kadar, ilk açılışta yarım dakika sürer)
+還沒開，牠們要用時會自己開	not started yet, it starts when needed	まだ起動していません。必要になると自動で起動します	아직 안 켜졌어요. 필요하면 저절로 켜져요	还没开，它们要用时会自己开	henüz başlatılmadı, gerektiğinde kendi açılır
+設定裡的「分裂／複製」和「暫時分身」都關著	"Cloning" and "Temporary clones" are both off in the settings	設定の「分裂・複製」と「一時的な分身」がどちらもオフです	설정의 '분열·복제'와 '임시 분신'이 둘 다 꺼져 있어요	设置里的「分裂／复制」和「暂时分身」都关着	Ayarlarda "Klonlama" ve "Geçici klonlar" ikisi de kapalı
+分身不能再分身	A clone cannot clone itself	分身はもう分身できません	분신은 다시 분신할 수 없어요	分身不能再分身	Bir klon kendini klonlayamaz
+已經有 {0} 隻暫時分身了（上限可以在設定裡改）	There are {0} temporary clones already (the limit is in the settings)	一時的な分身がもう {0} 体います（上限は設定で変えられます）	임시 분신이 벌써 {0}명 있어요 (한도는 설정에서 바꿀 수 있어요)	已经有 {0} 只暂时分身了（上限可以在设置里改）	Zaten {0} geçici klon var (sınır ayarlardan değiştirilebilir)
+要有一個開著的視窗在角色上方的{0}	Needs an open window above her, on the {0}	キャラクターの上の{0}に開いたウィンドウが必要です	캐릭터 위 {0}에 열린 창이 있어야 해요	要有一个开着的窗口在角色上方的{0}	Üstünde, {0} tarafta açık bir pencere olmalı
+右側	right	右側	오른쪽	右侧	sağ
+左側	left	左側	왼쪽	左侧	sol
+要站在螢幕底部、某個視窗的正下方	Must stand at the bottom of the screen, right under a window	画面の一番下、ウィンドウの真下に立っている必要があります	화면 맨 아래, 창 바로 밑에 서 있어야 해요	要站在屏幕底部、某个窗口的正下方	Ekranın alt kenarında, bir pencerenin tam altında durmalı
+角色已經有 50 隻，不能再增加	There are 50 of them already, no more	もう50体いるので、これ以上増やせません	벌써 50명이라 더 늘릴 수 없어요	角色已经有 50 只，不能再增加	Zaten 50 karakter var, daha fazla eklenemez
+要先站在地面或視窗上	Must stand on the ground or on a window first	先に地面かウィンドウの上に立つ必要があります	먼저 바닥이나 창 위에 서 있어야 해요	要先站在地面或窗口上	Önce zeminde veya bir pencerenin üstünde durmalı
+要站在螢幕最底部	Must stand at the very bottom of the screen	画面の一番下に立っている必要があります	화면 맨 아래에 서 있어야 해요	要站在屏幕最底部	Ekranın en altında durmalı
+要先爬到螢幕邊的牆上	Must be on the wall at the edge of the screen first	先に画面の端の壁に登る必要があります	먼저 화면 가장자리 벽에 올라가 있어야 해요	要先爬到屏幕边的墙上	Önce ekran kenarındaki duvara tırmanmalı
+要先爬到天花板上	Must be on the ceiling first	先に天井に登る必要があります	먼저 천장에 올라가 있어야 해요	要先爬到天花板上	Önce tavana tırmanmalı
+需要位置剛好的視窗	Needs a window in the right place	ちょうどいい位置のウィンドウが必要です	딱 맞는 자리에 창이 있어야 해요	需要位置刚好的窗口	Doğru konumda bir pencere gerekiyor
+目前的位置不符合條件	Not possible from here	今の場所ではできません	지금 자리에서는 할 수 없어요	目前的位置不符合条件	Buradan mümkün değil
+需要 Evil 站在同一層地面上（沒被拖著、沒在互動）	Evil must stand on the same ground (not dragged, not busy with somebody)	Evil が同じ地面に立っている必要があります（つかまれていない、ほかの相手と遊んでいない）	Evil이 같은 바닥에 서 있어야 해요 (끌려가거나 다른 상호작용 중이 아닐 때)	需要 Evil 站在同一层地面上（没被拖着、没在交互）	Evil aynı zeminde durmalı (sürüklenmiyor ve başka biriyle meşgul değil)
+需要 Neuro 站在同一層地面上（沒被拖著、沒在互動）	Neuro must stand on the same ground (not dragged, not busy with somebody)	Neuro が同じ地面に立っている必要があります（つかまれていない、ほかの相手と遊んでいない）	Neuro가 같은 바닥에 서 있어야 해요 (끌려가거나 다른 상호작용 중이 아닐 때)	需要 Neuro 站在同一层地面上（没被拖着、没在交互）	Neuro aynı zeminde durmalı (sürüklenmiyor ve başka biriyle meşgul değil)
+需要 Tuteling 站在同一層地面上	Tutel must stand on the same ground	Tutel が同じ地面に立っている必要があります	Tutel이 같은 바닥에 서 있어야 해요	需要 Tuteling 站在同一层地面上	Tutel aynı zeminde durmalı
+畫面上要有 {0}	{0} must be on the screen	画面に {0} がいる必要があります	화면에 {0}이(가) 있어야 해요	画面上要有 {0}	Ekranda {0} olmalı
+畫面上要有 Neuro 或 Evil	Neuro or Evil must be on the screen	画面に Neuro か Evil がいる必要があります	화면에 Neuro나 Evil이 있어야 해요	画面上要有 Neuro 或 Evil	Ekranda Neuro veya Evil olmalı
+設定裡的「變身」已關閉	"Transforming" is off in the settings	設定の「変身」がオフです	설정의 '변신'이 꺼져 있어요	设置里的「变身」已关闭	Ayarlarda "Dönüşüm" kapalı
+找不到魔女形態（img\Weuron）	The witch form is missing (img\Weuron)	魔女の姿が見つかりません（img\Weuron）	마녀 모습을 찾을 수 없어요 (img\Weuron)	找不到魔女形态（img\Weuron）	Cadı formu bulunamadı (img\Weuron)
+設定裡的「丟擲視窗」已關閉	"Throwing" is off in the settings	設定の「投げる」がオフです	설정의 '던지기'가 꺼져 있어요	设置里的「抛出窗口」已关闭	Ayarlarda "Pencere fırlatma" kapalı
+暫時分身（會自己消失）	Temporary clones (they vanish by themselves)	一時的な分身（自然に消えます）	임시 분신 (저절로 사라져요)	暂时分身（会自己消失）	Geçici klonlar (kendiliklerinden kaybolurlar)
+全部關閉（結束桌寵）	Close all (quit the pet)	すべて閉じる（終了）	모두 닫기 (펫 끝내기)	全部关闭（结束桌宠）	Tümünü kapat (uygulamadan çık)
+動作	Actions	動作	동작	动作	Hareketler
+叫牠做…	Tell her to…	してほしいこと…	시키기…	叫它做…	Ona yaptır…
+關閉	Close	閉じる	닫기	关闭	Kapat
+小模型回來了	The small AI is back	小さなAIが戻ってきました	작은 AI가 돌아왔어요	小模型回来了	Küçük yapay zekâ geri döndü
+電腦不忙了，牠們又會自己想新台詞。	The PC has time again, so they make up new lines.	PCに余裕ができたので、また新しい台詞を考えます。	PC가 한가해져서 다시 새 대사를 지어내요.	电脑不忙了，它们又会自己想新台词。	Bilgisayar rahatladı, artık kendi yeni repliklerini uyduracaklar.
+小模型先休息一下	The small AI takes a break	小さなAIはひと休み	작은 AI는 잠깐 쉬어요	小模型先休息一下	Küçük yapay zekâ kısa bir mola verdi
+{0}。牠們改講台詞庫，預錄語音照常播放。	{0}. They use the library meanwhile; recordings still play.	{0}。そのあいだは台詞集を使います。録音済みの声は流れます。	{0}. 그동안은 대사집을 써요. 녹음된 목소리는 나와요.	{0}。它们改讲台词库，预录语音照常播放。	{0}. Bu sırada replik kütüphanesini kullanıyorlar; kayıtlı sesler normal çalmaya devam ediyor.
+你在設定裡關掉了小模型	You switched it off in the settings	設定でオフにしました	설정에서 껐어요	你在设置里关掉了小模型	Küçük yapay zekâyı ayarlardan kapattın
+遊戲模式開著	Game mode is on	ゲームモード中です	게임 모드예요	游戏模式开着	Oyun modu açık
+電腦有點忙	The PC is busy	PCが忙しいようです	PC가 조금 바빠요	电脑有点忙	Bilgisayar biraz meşgul
+CPU 使用率 {0}	Processor at {0}	CPU使用率 {0}	CPU 사용률 {0}	CPU 使用率 {0}	CPU kullanımı {0}
+顯示卡使用率 {0}	Graphics card at {0}	GPU使用率 {0}	GPU 사용률 {0}	显卡使用率 {0}	Ekran kartı kullanımı {0}
+偵測到全螢幕程式	A program fills the screen	全画面のアプリがあります	전체 화면 프로그램이 있어요	检测到全屏程序	Tam ekran çalışan bir program algılandı
+全螢幕程式	full-screen program	全画面のアプリ	전체 화면 프로그램	全屏程序	tam ekran program
+ComfyUI 正在執行	ComfyUI is running	ComfyUI が動いています	ComfyUI가 실행 중이에요	ComfyUI 正在运行	ComfyUI çalışıyor
+連接埠 {0} 有程式在用	Port {0} is in use	ポート {0} が使われています	포트 {0}을(를) 쓰는 프로그램이 있어요	端口 {0} 有程序在用	{0} bağlantı noktası kullanımda
+偵測到 {0} 正在執行	{0} is running	{0} が動いています	{0} 실행 중이에요	检测到 {0} 正在运行	{0} çalışıyor
+Neuro 桌寵：{0}	Neuro pet: {0}	Neuro ペット：{0}	Neuro 펫: {0}	Neuro 桌宠：{0}	Neuro evcil hayvanı: {0}
+提醒與記憶	Reminders & memory	お知らせと記憶	알림과 기억	提醒与记忆	Hatırlatıcılar ve hafıza
+到時間叫你、記住你的事。都只存在你的電腦裡。	They call you when it's time and remember things about you. All of it stays on your computer.	時間になったら呼び、あなたのことを覚えます。すべてこのパソコンの中だけに保存されます。	시간이 되면 부르고, 당신에 대한 것을 기억해요. 모두 이 컴퓨터에만 저장돼요.	到时间叫你、记住你的事。都只存在你的电脑里。	Zamanı gelince seni çağırırlar ve seninle ilgili şeyleri hatırlarlar. Hepsi sadece bilgisayarında kalır.
+提醒	Reminders	お知らせ	알림	提醒	Hatırlatıcılar
+幫我記時間	Remind me	時間になったら知らせる	시간 되면 알려 주기	帮我记时间	Bana hatırlat
+在說話視窗打「30 分鐘後叫我收衣服」「明天早上七點叫我起床」「每小時提醒我喝水」。桌寵開著才叫得到你	In the talk window, type "remind me to bring in the laundry in 30 minutes", "wake me up at 7 tomorrow" or "remind me to drink water every hour". Works only while the pet is open	話す窓に「30分後に洗濯物を取り込むって教えて」「明日の朝7時に起こして」「1時間ごとに水を飲むって教えて」と入力します。ペットを開いている間だけ働きます	말하기 창에 "30분 뒤에 빨래 걷으라고 알려 줘", "내일 아침 7시에 깨워 줘", "1시간마다 물 마시라고 알려 줘"라고 쓰세요. 펫이 켜져 있을 때만 알려 줘요	在说话窗口打「30 分钟后叫我收衣服」「明天早上七点叫我起床」「每小时提醒我喝水」。桌宠开着才叫得到你	Konuşma penceresinde "30 dakika sonra çamaşırları toplamamı hatırlat", "yarın sabah 7'de beni uyandır" veya "her saat su içmemi hatırlat" yaz. Sadece uygulama açıkken çalışır
+叫我之前先叮一聲	Ring a small bell first	先にベルを鳴らす	먼저 종소리 울리기	叫我之前先叮一声	Önce küçük bir zil çal
+記得你	About you	あなたのこと	당신에 대해	记得你	Hakkında
+記住我說的事	Remember what I tell them	話したことを覚える	내가 한 말 기억하기	记住我说的事	Söylediklerimi hatırla
+名字、生日、喜歡和不喜歡的東西，還有叫牠們記住的事。打字說就好：「叫我小明」「我喜歡拉麵」「記住鑰匙在抽屜裡」	Name, birthday, what you like and don't like, and what you tell them to remember. Just type it: "call me Sam", "I like ramen", "remember the key is in the drawer"	名前、誕生日、好きなものと苦手なもの、覚えてと頼んだこと。入力するだけです：「サムって呼んで」「ラーメンが好き」「鍵は引き出しにあるって覚えておいて」	이름, 생일, 좋아하는 것과 싫어하는 것, 기억해 달라고 한 것. 그냥 쓰면 돼요: "샘이라고 불러", "라면 좋아해", "열쇠는 서랍에 있다고 기억해 줘"	名字、生日、喜欢和不喜欢的东西，还有叫它们记住的事。打字说就好：「叫我小明」「我喜欢拉面」「记住钥匙在抽屉里」	Adın, doğum günün, sevdiklerin, sevmediklerin ve hatırlamalarını istediklerin. Yazman yeterli: "bana Can de", "ramen severim", "anahtar çekmecede diye hatırla"
+只存在這台電腦的 conf\memory.txt。別把密碼告訴牠們：會被念出來。	Kept only in conf\memory.txt on this computer. Don't tell them passwords: they would say them out loud.	このパソコンの conf\memory.txt だけに保存します。パスワードは教えないでください。声に出して読んでしまいます。	이 컴퓨터의 conf\memory.txt에만 저장해요. 비밀번호는 말하지 마세요. 소리 내어 읽어 버려요.	只存在这台电脑的 conf\memory.txt。别把密码告诉它们：会被念出来。	Sadece bu bilgisayardaki conf\memory.txt dosyasında saklanır. Şifrelerini onlara söyleme: sesli okuyabilirler.
+全部忘掉	Forget everything	ぜんぶ忘れる	전부 잊기	全部忘掉	Her şeyi unut
+真的要全部忘掉？再按一次	Really forget everything? Press again	本当に全部忘れる？もう一度押す	정말 전부 잊을까요? 한 번 더 누르세요	真的要全部忘掉？再按一次	Her şey gerçekten unutulsun mu? Tekrar bas
+叫你起床	Wake you up	起こす	깨우기	叫你起床	Seni uyandır
+叫你一聲	Call you	声をかける	부르기	叫你一声	Seni çağır
+現在沒有要提醒的事。	No reminders right now.	今はお知らせがありません。	지금은 알림이 없어요.	现在没有要提醒的事。	Şu an hatırlatıcı yok.
+還沒有記住什麼。	Nothing remembered yet.	まだ何も覚えていません。	아직 기억한 것이 없어요.	还没有记住什么。	Henüz hatırlanan bir şey yok.
+過一會兒叫我	Call me in a while	あとで呼んで	잠시 후에 불러 줘	过一会儿叫我	Birazdan beni çağır
+1 小時後	In 1 hour	1 時間後	1시간 후	1 小时后	1 saat sonra
+{0} 分鐘後	In {0} minutes	{0} 分後	{0}분 후	{0} 分钟后	{0} dakika sonra
+自己打字…	Type it myself…	自分で入力…	직접 입력…	自己打字…	Kendim yazayım…
+看全部…	Show all…	全部見る…	모두 보기…	看全部…	Tümünü göster…
+例如「30 分鐘後叫我收衣服」「明天早上七點叫我起床」「每小時提醒我喝水」	For example "remind me to bring in the laundry in 30 minutes", "wake me up at 7 tomorrow", "remind me to drink water every hour"	例：「30分後に洗濯物を取り込むって教えて」「明日の朝7時に起こして」「1時間ごとに水を飲むって教えて」	예: "30분 뒤에 빨래 걷으라고 알려 줘", "내일 아침 7시에 깨워 줘", "1시간마다 물 마시라고 알려 줘"	例如「30 分钟后叫我收衣服」「明天早上七点叫我起床」「每小时提醒我喝水」	Örneğin "30 dakika sonra çamaşırları toplamamı hatırlat", "yarın sabah 7'de beni uyandır", "her saat su içmemi hatırlat"
+30 分鐘後叫我	In 30 minutes remind me to	30分後に	30분 뒤에	30 分钟后叫我	30 dakika sonra şunu hatırlat:
+記住你的事	remember things about you	あなたのことを覚える	당신에 대해 기억하기	记住你的事	seninle ilgili şeyleri hatırla
+也可以叫牠們提醒你或記住你的事：30 分鐘後叫我收衣服、明天早上七點叫我起床、叫我小明、我喜歡拉麵。	They can also remind you and remember things about you: remind me to bring in the laundry in 30 minutes, wake me up at 7 tomorrow, call me Sam, I like ramen.	お知らせを頼んだり、あなたのことを覚えてもらったりもできます：30分後に洗濯物を取り込むって教えて、明日の朝7時に起こして、サムって呼んで、ラーメンが好き。	알림을 부탁하거나 당신에 대해 기억하게 할 수도 있어요: 30분 뒤에 빨래 걷으라고 알려 줘, 내일 아침 7시에 깨워 줘, 샘이라고 불러, 라면 좋아해.	也可以叫它们提醒你或记住你的事：30 分钟后叫我收衣服、明天早上七点叫我起床、叫我小明、我喜欢拉面。	Sana bir şey hatırlatmalarını veya seni hatırlamalarını da isteyebilirsin: 30 dakika sonra çamaşırları toplamamı hatırlat, yarın sabah 7'de beni uyandır, bana Can de, ramen severim.
+記下了	Noted	メモしました	적어 뒀어요	记下了	Not edildi
+取消了	Cancelled	取り消しました	취소했어요	取消了	İptal edildi
+時間到了	It's time	時間です	시간이 됐어요	时间到了	Zamanı geldi
+你叫我這時候叫你	You asked me to call you now	今呼ぶように頼まれていました	지금 불러 달라고 했어요	你叫我这时候叫你	Şimdi seni çağırmamı istemiştin
+原本是	It was due	予定	원래 시간	原本是	Ayarlanan zaman
+時間過了，你剛剛不在	It was time while you were away	いない間に時間になりました	자리를 비운 사이에 시간이 됐어요	时间过了，你刚刚不在	Sen yokken zamanı geldi
+知道了	Got it	わかった	알겠어	知道了	Anladım
+不用再叫了	Stop reminding me	もう知らせない	이제 그만 알려 줘	不用再叫了	Artık hatırlatma
+5 分鐘後再叫我	Again in 5 minutes	5 分後にもう一度	5분 뒤에 다시	5 分钟后再叫我	5 dakika sonra tekrar hatırlat
+名字	Name	名前	이름	名字	Ad
+生日	Birthday	誕生日	생일	生日	Doğum günü
+喜歡	Likes	好き	좋아함	喜欢	Sevdikleri
+不喜歡	Doesn't like	苦手	싫어함	不喜欢	Sevmedikleri
+記住的事	To remember	覚えること	기억할 것	记住的事	Hatırlanacaklar
+記住了	I'll remember	覚えました	기억했어요	记住了	Unutmayacağım
+已經記得	I knew that	もう覚えています	이미 알고 있어요	已经记得	Bunu zaten biliyordum
+忘掉了	Forgotten	忘れました	잊었어요	忘掉了	Unutuldu
+全部忘掉了，檔案也刪了。	Everything is forgotten, and the file is gone too.	すべて忘れました。ファイルも消しました。	전부 잊었어요. 파일도 지웠어요.	全部忘掉了，文件也删了。	Her şey unutuldu, dosya da silindi.
+聽到音樂會跳舞	Dance when there is music	音楽を聞くと踊る	음악이 들리면 춤추기	听到音乐会跳舞	Müzik çalarken dans et
+電腦在放音樂時，有空的會跟著節拍跳。只看聲音多大，不錄音、不存檔、不上傳	When the PC plays music, whoever is free dances to the beat. It only looks at how loud the sound is: nothing is recorded, saved or uploaded	パソコンで音楽が流れると、手の空いている子がリズムに合わせて踊ります。見るのは音の大きさだけで、録音も保存もアップロードもしません	PC에서 음악이 나오면 한가한 아이가 박자에 맞춰 춤춰요. 소리 크기만 보고, 녹음·저장·업로드는 하지 않아요	电脑在放音乐时，有空的会跟着节拍跳。只看声音多大，不录音、不保存、不上传	Bilgisayarda müzik çalarken müsait olanlar ritme uyup dans eder. Sadece ses yüksekliğine bakar: kayıt yapılmaz, saklanmaz, yüklenmez
+唱歌	Sing	歌う	노래하기	唱歌	Şarkı söyle
+別唱了	Stop singing	歌うのをやめて	그만 부르기	别唱了	Söylemeyi bırak
+換一首	Another song	別の曲	다른 노래	换一首	Başka şarkı
+隨便一首	Any song	おまかせで一曲	아무 노래나	随便一首	Rastgele şarkı
+也可以打字，例如「唱歌」「唱 Closer」「別唱了」	You can also type it, for example "sing", "sing Closer" or "stop singing"	「歌って」「Closerを歌って」「歌うのをやめて」のように入力してもOK	"노래해 줘", "Closer 불러 줘", "노래 그만"처럼 입력해도 돼요	也可以打字，例如「唱歌」「唱 Closer」「别唱了」	Yazarak da söyleyebilirsin, örneğin "şarkı söyle", "Closer söyle" veya "söylemeyi bırak"
+唱歌的音量	Singing volume	歌の音量	노래 음량	唱歌的音量	Şarkı sesi düzeyi
+牠們唱歌時歌有多大聲；歌放在 songs 資料夾裡，現在有 {0} 首	How loud the songs are when they sing. The songs are in the folder "songs"; there are {0} now	歌うときの曲の大きさ。曲は songs フォルダーにあり、今は {0} 曲	노래할 때 노래 소리의 크기. 노래는 songs 폴더에 있고, 지금 {0}곡이에요	它们唱歌时歌有多大声；歌放在 songs 文件夹里，现在有 {0} 首	Şarkı söylerken müziğin yüksekliği; şarkılar "songs" klasöründe bulunur, şu an {0} şarkı var
+唱歌時有舞台燈光	Stage lights while they sing	歌うときにステージライト	노래할 때 무대 조명	唱歌时有舞台灯光	Şarkı söylerken sahne ışıkları
+聚光燈從螢幕上方照下來，照拍子左右輪流閃：Neuro 粉色，Evil 紅色。不會擋到滑鼠	Spotlights shine down from the top of the screen and flash by turns on the beat: pink for Neuro, red for Evil. They never block the mouse	画面の上からスポットライトが照らし、拍に合わせて左右交互に光ります。Neuroはピンク、Evilは赤。マウスの邪魔にはなりません	화면 위에서 스포트라이트가 비추며 박자에 맞춰 좌우로 번갈아 반짝여요. Neuro는 분홍, Evil은 빨강. 마우스를 막지 않아요	聚光灯从屏幕上方照下来，照拍子左右轮流闪：Neuro 粉色，Evil 红色。不会挡到鼠标	Spot ışıkları ekranın üstünden aşağı vurur ve ritme göre sırayla yanıp söner: Neuro pembe, Evil kırmızı. Fareyi asla engellemez
+燈光跟著節奏搖晃	Lights swing to the beat	ライトをリズムに合わせて動かす	조명을 박자에 맞춰 움직이기	灯光跟着节奏摇晃	Işıklar ritme göre sallansın
+輪到的那盞甩過來對準她、彈一下	The lamp whose turn it is swings over to her with a little bounce	順番が来たライトが彼女のほうを向いて、ぴょんと弾みます	차례가 된 조명이 그쪽으로 휙 돌며 살짝 튀어요	轮到的那盏甩过来对准她、弹一下	Sıra hangi ışıktaysa hafifçe zıplayarak ona döner
+唱歌時顯示歌詞	Show the lyrics while they sing	歌うときに歌詞を表示	노래할 때 가사 표시	唱歌时显示歌词	Şarkı söylerken sözleri göster
+歌的旁邊有同名的 .lrc 檔才有；顏色照唱的人	Needs a .lrc file with the same name beside the song; the colour shows who sings	曲と同じ名前の .lrc ファイルが必要です。色は歌っている人の色になります	노래와 이름이 같은 .lrc 파일이 있어야 해요. 색은 부르는 사람의 색이에요	歌的旁边有同名的 .lrc 档才有；颜色照唱的人	Şarkının yanında aynı adlı bir .lrc dosyası olması gerekir; renk kimin söylediğini gösterir
+歌詞下面附上翻譯	Translation under the lyrics	歌詞の下に翻訳を付ける	가사 아래에 번역 표시	歌词下面附上翻译	Sözlerin altında çeviri göster
+翻成「語言」頁選的翻譯字幕	In the subtitle language chosen on the Language page	「言語」ページで選んだ字幕の言語になります	「언어」 페이지에서 고른 자막 언어로 나와요	翻成「语言」页选的翻译字幕	Dil sayfasında seçilen altyazı dilinde
+在哪裡唱	Where they sing	どこで歌うか	어디서 부를지	在哪里唱	Nerede şarkı söylesinler
+站在網頁或視窗上時，先一起跳下來再唱	If they are standing on a page or a window, they all jump down first	ページやウィンドウの上にいるときは、先にみんなで飛び降りてから歌います	페이지나 창 위에 있으면 먼저 다 같이 뛰어내린 뒤에 불러요	站在网页或窗口上时，先一起跳下来再唱	Bir sayfa veya pencere üstünde duruyorlarsa önce birlikte aşağı atlarlar
+螢幕最底層	Bottom of the screen	画面のいちばん下	화면 맨 아래	屏幕最底层	Ekranın en altı
+畫面下半部就好	Anywhere in the lower half	画面の下半分ならどこでも	화면 아래쪽 절반이면 어디든	画面下半部就好	Alt yarıda herhangi bir yer
+留在原地	Right where they are	その場で	있던 자리에서	留在原地	Oldukları yerde kalsınlar
+唱歌時跟著節拍搖擺	Sway to the beat while singing	歌うときにリズムに合わせて揺れる	노래할 때 박자에 맞춰 흔들기	唱歌时跟着节拍摇摆	Şarkı söylerken ritme göre sallan
+關掉就站著唱，只有嘴巴動	Off: she stands still and only her mouth moves	オフにすると立ったまま、口だけ動きます	끄면 가만히 서서 입만 움직여요	关掉就站着唱，只有嘴巴动	Kapalıyken sabit durur, sadece ağzı hareket eder
+沒唱的坐在旁邊跟著搖頭	The others sit beside her and nod along	歌わない子は隣に座って首を振る	안 부르는 애들은 옆에 앉아 고개 흔들기	没唱的坐在旁边跟着摇头	Söylemeyenler yanında oturup kafa sallasın
+烏龜跳到頭上一起唱	The turtle sings along on her head	カメが頭に乗って一緒に歌う	거북이가 머리 위에 올라가 함께 노래	乌龟跳到头上一起唱	Kaplumbağa başına zıplayıp eşlik etsin
+跟 Vedal 合唱的歌	In songs sung with Vedal	Vedalと歌う曲で	Vedal과 함께 부르는 노래에서	跟 Vedal 合唱的歌	Vedal ile düet şarkılarda
+描邊照說話的人換顏色	Outline in the speaker's colour	縁取りを話す人の色にする	테두리를 말하는 사람의 색으로	描边照说话的人换颜色	Dış çizgi konuşanın renginde olsun
+Neuro 粉色、Evil 紅色、Vedal（烏龜）綠色；對話泡泡換的是邊框	Neuro pink, Evil red, Vedal (the turtle) green; with speech bubbles it is the border	Neuroはピンク、Evilは赤、Vedal（カメ）は緑。吹き出しでは枠の色が変わります	Neuro는 분홍, Evil은 빨강, Vedal(거북이)은 초록. 말풍선에서는 테두리 색이 바뀌어요	Neuro 粉色、Evil 红色、Vedal（乌龟）绿色；对话泡泡换的是边框	Neuro pembe, Evil kırmızı, Vedal (kaplumbağa) yeşil; konuşma balonlarında kenarlık değişir
+Neuro 的顏色	Neuro's colour	Neuroの色	Neuro의 색	Neuro 的颜色	Neuro'nun rengi
+Evil 的顏色	Evil's colour	Evilの色	Evil의 색	Evil 的颜色	Evil'in rengi
+Vedal（烏龜）的顏色	Vedal's (the turtle's) colour	Vedal（カメ）の色	Vedal(거북이)의 색	Vedal（乌龟）的颜色	Vedal'ın (kaplumbağa) rengi
+沒有照人換顏色的時候	When the speaker's colours are off	話す人の色を使わないとき	말하는 사람의 색을 쓰지 않을 때	没有照人换颜色的时候	Konuşan renkleri kapalıyken
+摸頭時冒愛心	Hearts while petting	なでるとハートが出る	쓰다듬으면 하트가 나와요	摸头时冒爱心	Başını okşarken kalp çıksın
+摸得越勤，愛心越多	The more you stroke, the more hearts	たくさんなでるほど、ハートが増えます	많이 쓰다듬을수록 하트가 많아져요	摸得越勤，爱心越多	Ne kadar çok okşarsan o kadar çok kalp
+語音輸入	Talking to them	音声入力	음성 입력	语音输入	Sesli konuşma
+按住 F8 就能用說的，不用打字。聲音只在這台電腦上變成文字，不存檔、不上傳	Hold F8 and speak instead of typing. Your voice is turned into text on this PC only; nothing is saved or uploaded	F8 を押しているあいだ、打たずに話せます。声はこの PC の中だけで文字になり、保存も送信もしません	F8을 누르고 있으면 타자 대신 말로 할 수 있어요. 목소리는 이 PC 안에서만 글자로 바뀌고, 저장하거나 올리지 않아요	按住 F8 就能用说的，不用打字。声音只在这台电脑上变成文字，不保存、不上传	Yazmak yerine F8 tuşunu basılı tutup konuş. Sesin sadece bu bilgisayarda yazıya çevrilir; kaydedilmez, yüklenmez
+看圖	Seeing the screen	画面を見る	화면 보기	看图	Ekranı görme
+問「我在幹嘛？」時真的看一眼螢幕。截圖只給這台電腦上的模型看，不存檔、不上傳	When you ask "What am I doing?" they really take a look at the screen. The picture only goes to the model on this PC; it is not saved or uploaded	「私なにしてる？」と聞くと本当に画面をちらっと見ます。画像はこの PC のモデルだけが見て、保存も送信もしません	"나 뭐 하고 있어?"라고 물으면 정말로 화면을 봐요. 그림은 이 PC의 모델만 보고, 저장하거나 올리지 않아요	问「我在干嘛？」时真的看一眼屏幕。截屏只给这台电脑上的模型看，不保存、不上传	"Ne yapıyorum?" diye sorduğunda ekrana gerçekten göz atarlar. Görüntü sadece bu bilgisayardaki modele gider; kaydedilmez, yüklenmez
+歌詞翻譯	Translating lyrics	歌詞の翻訳	가사 번역	歌词翻译	Şarkı sözü çevirisi
+從網站點的歌也附上歌詞翻譯。平常聊天不會用到它	Songs fetched from the site get translated lyrics, too. It is not used for chatting	サイトから取った曲にも歌詞の翻訳がつきます。ふだんのおしゃべりには使いません	사이트에서 받은 노래에도 가사 번역이 붙어요. 평소 대화에는 쓰지 않아요	从网站点的歌也附上歌词翻译。平常聊天不会用到它	Siteden alınan şarkılara da çevrilmiş sözler eklenir. Normal sohbette kullanılmaz
+安裝	Install	インストール	설치	安装	Yükle
+移除	Remove	削除	제거	移除	Kaldır
+真的移除？	Really remove?	本当に削除？	정말 제거할까요?	真的移除？	Gerçekten kaldırılsın mı?
+下載中 {0}%	Downloading {0}%	ダウンロード中 {0}%	다운로드 중 {0}%	下载中 {0}%	İndiriliyor %{0}
+已經裝好了	Installed	インストール済み	설치됨	已经装好了	Kuruldu
+還沒裝，{0}	Not installed, {0}	未インストール、{0}	설치 안 됨, {0}	还没装，{0}	Kurulu değil, {0}
+約 {0} MB	about {0} MB	約 {0} MB	약 {0} MB	约 {0} MB	yaklaşık {0} MB
+約 {0} GB	about {0} GB	約 {0} GB	약 {0} GB	约 {0} GB	yaklaşık {0} GB
+要先有小模型（ai 資料夾）或自己裝的 Ollama	Needs the small model first (folder "ai") or your own Ollama	先に小さいモデル（ai フォルダー）か自分で入れた Ollama が必要です	먼저 작은 모델(ai 폴더)이나 직접 설치한 Ollama가 필요해요	要先有小模型（ai 文件夹）或自己装的 Ollama	Önce küçük model ("ai" klasörü) veya kendi kurduğun Ollama gerekli
+硬碟空間不夠	Not enough space on the disk	ディスクの空きが足りません	디스크 공간이 부족해요	硬盘空间不够	Diskte yeterli alan yok
+下載失敗，檢查網路後再按一次	The download failed. Check the network and press again	ダウンロードできませんでした。ネットワークを確認してもう一度押してください	다운로드에 실패했어요. 네트워크를 확인하고 다시 눌러 주세요	下载失败，检查网络后再按一次	İndirme başarısız oldu. İnterneti kontrol edip tekrar bas
+沒有麥克風，或 Windows 不讓程式用它	No microphone, or Windows does not allow programs to use it	マイクがないか、Windows が使わせてくれません	마이크가 없거나 Windows가 사용을 막고 있어요	没有麦克风，或 Windows 不让程序用它	Mikrofon yok veya Windows programların kullanmasına izin vermiyor
+沒有聽到聲音	Nothing was heard	声が聞こえませんでした	소리가 들리지 않았어요	没有听到声音	Ses duyulmadı
+聽不清楚，再說一次	That was not clear, please say it again	よく聞こえませんでした。もう一度どうぞ	잘 안 들렸어요. 다시 말해 주세요	听不清楚，再说一次	Anlaşılamadı, lütfen tekrar söyle
+語音輸入沒有準備好	Listening is not ready	音声入力の準備ができていません	음성 입력이 준비되지 않았어요	语音输入没有准备好	Sesli giriş hazır değil
+在聽了，放開就送出	Listening. Let go to send	聞いています。離すと送ります	듣고 있어요. 떼면 보내요	在听了，放开就送出	Dinliyorum. Göndermek için bırak
+聽寫中…	Writing it down…	書き取り中…	받아쓰는 중…	听写中…	Yazıya çevriliyor…
+按住說話，放開就送出	Hold to talk, let go to send	押しながら話して、離すと送ります	누른 채로 말하고, 떼면 보내요	按住说话，放开就送出	Konuşmak için basılı tut, göndermek için bırak
+用說的（可以不裝）	Talking to them (optional)	声で話す（なくても大丈夫）	말로 하기 (없어도 돼요)	用说的（可以不装）	Sesli konuşma (isteğe bağlı)
+開啟語音輸入	Listen to me	音声入力を使う	음성 입력 사용	打开语音输入	Beni dinle
+只有按著的時候才開麥克風。對話視窗裡的麥克風按鈕也可以按住說話	The microphone is only open while you hold the key. The microphone button in the talk box works the same way	押しているあいだだけマイクが入ります。会話ウィンドウのマイクボタンも同じように使えます	누르고 있을 때만 마이크가 켜져요. 대화 창의 마이크 버튼도 똑같이 쓸 수 있어요	只有按着的时候才开麦克风。对话窗口里的麦克风按钮也可以按住说话	Mikrofon sadece tuşu basılı tutarken açılır. Konuşma kutusundaki mikrofon düğmesi de aynı şekilde çalışır
+按住哪個鍵說話	Key to hold while talking	話すときに押すキー	말할 때 누를 키	按住哪个键说话	Konuşurken basılı tutulacak tuş
+放開就送出；只輕碰一下不算	Let go to send; a short tap does not count	離すと送ります。軽く触れただけなら何もしません	떼면 보내요. 살짝 누른 건 세지 않아요	放开就送出；只轻碰一下不算	Göndermek için bırak; kısa bir dokunuş sayılmaz
+右邊的 Ctrl	Right Ctrl	右の Ctrl	오른쪽 Ctrl	右边的 Ctrl	Sağ Ctrl
+不用按鍵	No key	キーを使わない	키 사용 안 함	不用按键	Tuş yok
+你說哪種話	Language you speak	あなたが話す言葉	말하는 언어	你说哪种话	Konuştuğun dil
+跟選單的語言一樣	Same as the menus	メニューの言語と同じ	메뉴 언어와 같게	跟菜单的语言一样	Menü diliyle aynı
+自己判斷（比較慢）	Find out (slower)	自動で判断（遅め）	자동 판단 (느려요)	自己判断（比较慢）	Otomatik algıla (daha yavaş)
+翻譯歌詞	Translating lyrics	歌詞の翻訳	가사 번역	翻译歌词	Şarkı sözlerini çevir
+可以另外裝的（不裝也可以）	Extras (you can do without them)	追加で入れられるもの（なくても大丈夫）	추가로 설치할 수 있는 것 (없어도 돼요)	可以另外装的（不装也可以）	Ek özellikler (kurmak zorunda değilsin)
+按「安裝」才會下載，裝的時候可以關掉這個視窗。之後在設定的「語音」和「小模型與偷看」頁隨時能裝、能移除。	Nothing is downloaded until you press "Install"; you may close this window meanwhile. You can add or remove them any time on the pages "Voice" and "Small AI & peeking" of the settings.	「インストール」を押すまで何もダウンロードしません。途中でこのウィンドウを閉じても大丈夫です。あとから設定の「声」と「小さなAIとのぞき見」でいつでも追加・削除できます。	"설치"를 누르기 전에는 아무것도 다운로드하지 않아요. 설치 중에 이 창을 닫아도 돼요. 나중에 설정의 "목소리"와 "작은 AI와 엿보기"에서 언제든 추가하거나 제거할 수 있어요.	按「安装」才会下载，装的时候可以关掉这个窗口。之后在设置的「语音」和「小模型与偷看」页随时能装、能移除。	"Yükle"ye basmadan hiçbir şey indirilmez; bu sırada pencereyi kapatabilirsin. Sonra Ayarlar'ın "Ses" ve "Küçük yapay zekâ ve göz atma" sayfalarından istediğin zaman ekleyip kaldırabilirsin.
+可以從 Karaoke 網站點歌	Songs from the Karaoke site	カラオケサイトから曲を選ぶ	노래방 사이트에서 노래 고르기	可以从 Karaoke 网站点歌	Karaoke sitesinden şarkı seçilebilir
+右鍵 → 唱歌 → 從網站點歌。只有你搜尋和點歌的時候才會連過去	Right-click → Sing → From the site. It only connects when you search or pick a song	右クリック → 歌 → サイトから選ぶ。検索したり選んだりしたときだけつながります	오른쪽 클릭 → 노래 → 사이트에서 고르기. 검색하거나 고를 때만 연결해요	右键 → 唱歌 → 从网站点歌。只有你搜索和点歌的时候才会连过去	Sağ tık → Şarkı söyle → Siteden. Sadece arama yaptığında veya şarkı seçtiğinde bağlanır
+打開資料夾	Open folder	フォルダーを開く	폴더 열기	打开文件夹	Klasörü aç
+歌存在哪裡	Where the songs are	曲の保存場所	노래 저장 위치	歌存在哪里	Şarkılar nerede
+歌存在這裡，不會自動刪掉（設定可以改）	Songs are kept here and not deleted (see the settings)	曲はここに保存され、自動では消えません（設定で変更できます）	노래는 여기에 저장되고 자동으로 지워지지 않아요 (설정에서 변경)	歌存在这里，不会自动删掉（设置可以改）	Şarkılar burada saklanır ve silinmez (ayarlara bak)
+歌暫時存在這裡，唱完就刪掉（設定可以改）	Songs are here only until they have been sung (see the settings)	曲は歌い終わるまでここに置かれ、そのあと消えます（設定で変更できます）	노래는 다 부를 때까지만 여기에 있어요 (설정에서 변경)	歌暂时存在这里，唱完就删掉（设置可以改）	Şarkılar sadece söylenene kadar burada tutulur (ayarlara bak)
+從網站抓的歌唱完就刪掉	Delete songs from the site after singing	サイトの曲は歌い終わったら消す	사이트에서 받은 노래는 부른 뒤 삭제	从网站抓的歌唱完就删掉	Siteden alınan şarkıları söyledikten sonra sil
+平常會留著，下次不用再抓。打開後，唱完或停掉就連歌詞一起刪除，不能復原；你自己放的歌不會動	Normally they stay, so they need not be fetched again. When on, a song and its lyrics are deleted for good once it is over or stopped; songs you added yourself are never touched	ふだんは残るので、次は取り直さずに済みます。オンにすると、歌い終わるか止めたときに歌詞ごと完全に削除されます。自分で入れた曲には触りません	평소에는 남겨 두어 다시 받을 필요가 없어요. 켜면 다 부르거나 멈췄을 때 가사까지 완전히 삭제돼요. 직접 넣은 노래는 건드리지 않아요	平常会留着，下次不用再抓。打开后，唱完或停掉就连歌词一起删除，不能复原；你自己放的歌不会动	Normalde kalırlar, tekrar indirmek gerekmez. Açıldığında, şarkı bitince veya durdurulunca sözleriyle birlikte kalıcı olarak silinir; kendi eklediğin şarkılara asla dokunulmaz
+從網站點歌…	From the site…	サイトから選ぶ…	사이트에서 고르기…	从网站点歌…	Siteden…
+到粉絲做的 Karaoke 網站找歌，點了就抓下來唱	Look for a song on the fans' Karaoke site; the one you pick is fetched and sung	ファンが作ったカラオケサイトで曲を探します。選ぶと取ってきて歌います	팬들이 만든 노래방 사이트에서 노래를 찾아요. 고르면 받아 와서 불러요	到粉丝做的 Karaoke 网站找歌，点了就抓下来唱	Hayranların yaptığı Karaoke sitesinde şarkı ara; seçtiğin şarkı indirilir ve söylenir
+從 Karaoke 網站點歌	Songs from the Karaoke site	カラオケサイトから曲を選ぶ	노래방 사이트에서 고르기	从 Karaoke 网站点歌	Karaoke sitesinden şarkılar
+正在找「{0}」…	Looking for "{0}"…	「{0}」を探しています…	"{0}" 찾는 중…	正在找「{0}」…	"{0}" aranıyor…
+歌和歌詞來自粉絲做的 neurokaraoke.com。只有搜尋和點歌的時候才會連過去，抓下來的歌自己聽就好，不要再散布。	Songs and lyrics come from the fans' site neurokaraoke.com. It only connects when you search or pick a song. What you pick is for yourself, please do not pass it on.	曲と歌詞はファンが作った neurokaraoke.com のものです。検索したり選んだりしたときだけつながります。取った曲は自分で楽しむだけにして、配らないでください。	노래와 가사는 팬들이 만든 neurokaraoke.com에서 와요. 검색하거나 고를 때만 연결해요. 받은 노래는 혼자 즐기고 다시 퍼뜨리지 마세요.	歌和歌词来自粉丝做的 neurokaraoke.com。只有搜索和点歌的时候才会连过去，抓下来的歌自己听就好，不要再散布。	Şarkılar ve sözler hayran sitesi neurokaraoke.com üzerinden gelir. Sadece arama yaptığında veya şarkı seçtiğinde bağlanır. Seçtiğin şarkılar sadece kendin içindir, lütfen dağıtma.
+歌名或原唱；空著就是最新的	Title or original artist; empty shows the newest	曲名か原曲のアーティスト。空なら新しい順	제목이나 원곡 가수. 비워 두면 최신 순	歌名或原唱；空着就是最新的	Şarkı adı veya orijinal sanatçı; boş bırakırsan en yeniler gelir
+搜尋	Search	検索	검색	搜索	Ara
+更多	More	もっと見る	더 보기	更多	Daha fazla
+唱	Sing	歌う	부르기	唱	Söyle
+原唱	original by	原曲	원곡	原唱	orijinal:
+沒有歌詞	no lyrics	歌詞なし	가사 없음	没有歌词	söz yok
+已經抓好了	already here	取得済み	이미 받음	已经抓好了	zaten var
+正在問網站…	Asking the site…	サイトに聞いています…	사이트에 묻는 중…	正在问网站…	Siteye soruluyor…
+找不到，換個寫法試試（多半是英文或日文歌名）	Nothing found. Try another spelling (most titles are English or Japanese)	見つかりません。別の書き方で試してください（英語か日本語の曲名が多いです）	못 찾았어요. 다르게 써 보세요 (대부분 영어나 일본어 제목이에요)	找不到，换个写法试试（多半是英文或日文歌名）	Hiçbir şey bulunamadı. Farklı bir yazım dene (çoğu başlık İngilizce veya Japoncadır)
+最新的在最上面，網站上一共有 {0} 首	Newest first; the site has {0} songs	新しい順です。サイトには全部で {0} 曲あります	최신 순이에요. 사이트에 모두 {0}곡 있어요	最新的在最上面，网站上一共有 {0} 首	En yeniler üstte; sitede toplam {0} şarkı var
+找到 {0} 首	{0} found	{0} 曲見つかりました	{0}곡 찾았어요	找到 {0} 首	{0} bulundu
+一次抓一首，等這首好了再點	One at a time, please wait for this one	一度に一曲ずつです。この曲が終わってからどうぞ	한 번에 한 곡씩이에요. 이 곡이 끝나면 골라 주세요	一次抓一首，等这首好了再点	Her seferinde tek şarkı, lütfen önce bunun bitmesini bekle
+正在抓「{0}」 {1}%	Fetching "{0}" {1}%	「{0}」を取得中 {1}%	"{0}" 받는 중 {1}%	正在抓「{0}」 {1}%	"{0}" indiriliyor %{1}
+聽一遍，找拍子和嘴型…	Listening through it for the beat and the mouth…	一度聴いて、拍子と口の動きを調べています…	한 번 들으면서 박자와 입 모양을 찾는 중…	听一遍，找拍子和嘴型…	Ritim ve ağız hareketleri için dinleniyor…
+抓好了，牠們準備上台	Got it. They are getting ready	取得しました。ステージに上がります	받았어요. 무대에 올라갈 준비를 해요	抓好了，它们准备上台	Hazır, sahneye çıkmaya hazırlanıyorlar
+網站說沒有這首歌，或現在不給抓	The site does not have this song, or does not hand it out right now	サイトにこの曲がないか、今は取得できません	사이트에 이 노래가 없거나 지금은 받을 수 없어요	网站说没有这首歌，或现在不给抓	Sitede bu şarkı yok ya da şu an indirilemiyor
+連不上網站，檢查網路後再試一次	The site can not be reached. Check the network and try again	サイトにつながりません。ネットワークを確認してもう一度試してください	사이트에 연결할 수 없어요. 네트워크를 확인하고 다시 해 보세요	连不上网站，检查网络后再试一次	Siteye ulaşılamıyor. İnternet bağlantını kontrol edip tekrar dene
+日文	Japanese	日本語	일본어	日文	Japonca
+韓文	Korean	韓国語	한국어	韩文	Korece
+陪我專心	Focus with me	一緒に集中	같이 집중하기	陪我专心	Benimle odaklan
+{0} 分鐘	{0} minutes	{0}分	{0}분	{0} 分钟	{0} dakika
+結束專心（還有 {0} 分鐘）	Stop focusing ({0} minutes left)	集中を終わる（あと{0}分）	집중 끝내기 ({0}분 남음)	结束专心（还有 {0} 分钟）	Odaklanmayı durdur ({0} dakika kaldı)
+不休息了，結束專心	Skip the rest, stop here	休憩はもういい、終わる	그만 쉬고 끝내기	不休息了，结束专心	Molayı atla, burada bitir
+牠們安靜坐在旁邊，時間到了叫你休息	They sit quietly beside you and call you when it is time for a rest	静かにそばに座って、時間になったら休憩を知らせます	옆에 조용히 앉아 있다가 시간이 되면 쉬라고 알려 줘요	它们安静坐在旁边，时间到了叫你休息	Yanında sessizce otururlar, mola vakti gelince sana seslenirler
+陪你專心	Focusing with you	一緒に集中	같이 집중하는 중	陪你专心	Seninle odaklanıyor
+{0} 分鐘，到 {1} 為止	{0} minutes, until {1}	{0}分、{1}まで	{0}분, {1}까지	{0} 分钟，到 {1} 为止	{0} dakika, {1} saatine kadar
+時間到，休息一下吧	Time's up, take a rest	時間です、ひと休みしましょう	시간 다 됐어요, 좀 쉬어요	时间到，休息一下吧	Süre doldu, biraz dinlen
+專心了 {0} 分鐘	You focused for {0} minutes	{0}分集中しました	{0}분 동안 집중했어요	专心了 {0} 分钟	{0} dakika odaklandın
+休息 {0} 分鐘	Rest {0} minutes	{0}分休憩	{0}분 쉬기	休息 {0} 分钟	{0} dakika mola
+再一輪	Another round	もう1回	한 번 더	再一轮	Bir tur daha
+不用了	No thanks	いいです	괜찮아요	不用了	Teşekkürler, gerek yok
+休息時間結束	The rest is over	休憩は終わりです	쉬는 시간 끝	休息时间结束	Mola bitti
+要再專心 {0} 分鐘嗎？	Another {0} minutes?	もう{0}分集中しますか？	{0}분 더 집중할까요?	要再专心 {0} 分钟吗？	Bir {0} dakika daha mı?
+今天先這樣	That's it for today	今日はここまで	오늘은 여기까지	今天先这样	Bugünlük bu kadar
+還有 {0} 分鐘	{0} minutes left	あと{0}分	{0}분 남았어요	还有 {0} 分钟	{0} dakika kaldı
+你最常點的	Your most requested	よくリクエストする曲	가장 자주 신청한 곡	你最常点的	En çok istediklerin
+忘掉我點過什麼	Forget what I requested	リクエストの記録を消す	신청 기록 지우기	忘掉我点过什么	İstediklerimi unut
+要聽歌嗎？	Want to hear a song?	歌、聴きますか？	노래 들을래요?	要听歌吗？	Şarkı dinlemek ister misin?
+唱吧	Sing it	歌って	불러 줘	唱吧	Söyle
+唱完了	That was the song	歌い終わりました	노래 끝	唱完了	Şarkı bitti
+還想再聽一首嗎？	Want one more?	もう1曲聴きますか？	한 곡 더 들을래요?	还想再听一首吗？	Bir tane daha ister misin?
+安可！	Encore!	アンコール！	앙코르!	安可！	Bis!
+副歌時站起來揮螢光棒	Stand up and wave a light stick in the chorus	サビで立ってペンライトを振る	후렴에서 일어나 야광봉 흔들기	副歌时站起来挥萤光棒	Nakaratta ayağa kalkıp ışık çubuğu salla
+唱完問要不要安可	Ask for an encore after a song	歌のあとにアンコールを聞く	노래가 끝나면 앙코르 물어보기	唱完问要不要安可	Şarkı bitince bis isteyip istemediğini sor
+出現一張小卡片。關掉也可以打「安可」或「再來一首」	Shows a small card. Even when off you can type "encore" or "one more song"	小さなカードが出ます。オフでも「アンコール」「もう1曲」と打てます	작은 카드가 나와요. 꺼도 "앙코르"나 "한 곡 더"라고 입력할 수 있어요	出现一张小卡片。关掉也可以打「安可」或「再来一首」	Küçük bir kart gösterir. Kapalıyken de "bis" veya "bir şarkı daha" yazabilirsin
+記住你最常點的歌	Remember the songs you request most	よくリクエストする曲を覚える	자주 신청하는 노래 기억하기	记住你最常点的歌	En çok istediğin şarkıları hatırla
+點三次以上的會排成「你最常點的」，在 右鍵 → 唱歌 → 唱一份歌單。只存在這台電腦	They become the list "Your most requested" under right-click → Sing → Sing a playlist. Kept only on this PC	右クリック → 歌う → プレイリストを歌う に「よくリクエストする曲」ができます。このPCにだけ保存します	우클릭 → 노래하기 → 플레이리스트 부르기에 "가장 자주 신청한 곡"이 생겨요. 이 PC에만 저장돼요	点三次以上的会排成「你最常点的」，在 右键 → 唱歌 → 唱一份歌单。只存在这台电脑	Üçten fazla istenenler Sağ tık → Şarkı söyle → Çalma listesi söyle altında "En çok istediklerin" listesine eklenir. Sadece bu bilgisayarda saklanır
+偶爾問你要不要再聽常點的歌	Now and then offer to sing one of them again	ときどき「また聴く？」と聞く	가끔 자주 신청한 노래를 또 들을지 물어보기	偶尔问你要不要再听常点的歌	Arada bir sık istediklerinden birini söylemeyi teklif et
+烏龜縮殼時可以推	Push the turtle in its shell	甲羅にこもったカメを押せる	껍데기에 숨은 거북이 밀기	乌龟缩壳时可以推	Kabuğuna çekilen kaplumbağayı itebilme
+往旁邊快速撥一下，牠會像冰壺一樣滑出去；慢慢拖就是拿起來	Flick it sideways and it slides away like a curling stone; drag slowly to pick it up	横にさっと弾くとカーリングのように滑ります。ゆっくり引くと持ち上がります	옆으로 빠르게 튕기면 컬링 스톤처럼 미끄러지고, 천천히 끌면 들어 올려요	往旁边快速拨一下，它会像冰壶一样滑出去；慢慢拖就是拿起来	Yana doğru hızlıca fırlatırsan körling taşı gibi kayar; yavaşça sürüklersen eline alırsın
+餅乾	Cookies	クッキー	쿠키	饼干	Kurabiye
+右鍵 → 餅乾 → 給餅乾，或打「給你餅乾」。可以拿起來餵，也可以從牠們手上偷回來	Right-click → Cookies → Give a cookie, or type "have a cookie". You can pick it up and feed them, or steal it back from their hands	右クリック → クッキー → クッキーをあげる、または「クッキーどうぞ」と入力。つまんで食べさせたり、手から取り返したりできます	우클릭 → 쿠키 → 쿠키 주기, 또는 "쿠키 줄게"라고 입력. 집어서 먹이거나 손에서 다시 뺏을 수 있어요	右键 → 饼干 → 给饼干，或打「给你饼干」。可以拿起来喂，也可以从它们手上偷回来	Sağ tık → Kurabiye → Kurabiye ver ya da "al sana kurabiye" yaz. Eline alıp onları besleyebilir veya ellerinden geri çalabilirsin
+給餅乾	Give a cookie	クッキーをあげる	쿠키 주기	给饼干	Kurabiye ver
+掉下來一塊餅乾：可以用滑鼠拿起來餵，也可以從牠們手上偷回來。拿著的時候按右鍵，會在那裡再變出一塊	A cookie falls down: pick it up with the mouse to feed them, or steal it back from their hands. While you hold it, right-click makes one more fall from there	クッキーが落ちてきます。マウスでつまんで食べさせたり、手から取り返したりできます。持ったまま右クリックすると、そこからもう一枚落ちます	쿠키가 하나 떨어져요. 마우스로 집어서 먹이거나 손에서 다시 뺏을 수 있어요. 들고 있을 때 우클릭하면 그 자리에서 하나 더 떨어져요	掉下来一块饼干：可以用鼠标拿起来喂，也可以从它们手上偷回来。拿着的时候按右键，会在那里再变出一块	Yukarıdan bir kurabiye düşer: fareyle alıp besleyebilir ya da ellerinden geri çalabilirsin. Elinde tutarken sağ tıklarsan oradan bir tane daha düşer
+平常會留著，下次不用再抓。打開後，唱完或停掉就連歌詞一起刪除，不能復原；你自己放的歌和歌單裡的不會動	Normally they stay, so they need not be fetched again. When on, a song and its lyrics are deleted for good once it is over or stopped; songs you added yourself and those in a playlist are never touched	ふだんは残るので、次は取り直さずに済みます。オンにすると、歌い終わるか止めたときに歌詞ごと完全に削除されます。自分で入れた曲とプレイリストの曲には触りません	평소에는 남겨 두어 다시 받을 필요가 없어요. 켜면 다 부르거나 멈췄을 때 가사까지 완전히 삭제돼요. 직접 넣은 노래와 플레이리스트의 곡은 건드리지 않아요	平常会留着，下次不用再抓。打开后，唱完或停掉就连歌词一起删除，不能复原；你自己放的歌和歌单里的不会动	Normalde tekrar indirmek gerekmesin diye saklanır. Açarsan şarkı bitince ya da durdurulunca sözleriyle birlikte kalıcı olarak silinir; kendi eklediğin ve çalma listesindeki şarkılara dokunulmaz
+「{0}」已經在桌寵裡，右鍵選單就能點，這裡不再列出	"{0}" is already here: pick it from the right-click menu. It is not listed again	「{0}」はもうペットに入っています。右クリックのメニューから選べるので、ここには出しません	"{0}"은(는) 이미 들어 있어요. 오른쪽 클릭 메뉴에서 고를 수 있어서 여기에는 다시 나오지 않아요	「{0}」已经在桌宠里，右键菜单就能点，这里不再列出	"{0}" zaten burada: sağ tık menüsünden seçebilirsin. Burada tekrar listelenmez
+點歌	Pick songs	曲を選ぶ	노래 고르기	点歌	Şarkı seç
+網站找歌	Find online	サイトで探す	사이트에서 찾기	网站找歌	İnternette ara
+已經有的	On this PC	持っている曲	가지고 있는 곡	已经有的	Bu bilgisayarda
+播放清單	Queue	再生リスト	재생 목록	播放列表	Sıra
+歌單	Playlists	プレイリスト	플레이리스트	歌单	Çalma listeleri
+已經在這台電腦裡的歌，點「唱」馬上唱，點「＋」放進播放清單或歌單。	Songs already on this PC. "Sing" starts one at once, "+" puts it into the queue or a playlist.	このパソコンにある曲です。「歌う」ですぐ歌い、「＋」で再生リストやプレイリストに入れます。	이 컴퓨터에 있는 곡이에요. "부르기"를 누르면 바로 부르고, "+"로 재생 목록이나 플레이리스트에 넣어요.	已经在这台电脑里的歌，点「唱」马上唱，点「＋」放进播放列表或歌单。	Bu bilgisayardaki şarkılar. "Söyle" hemen başlatır, "+" sıraya veya bir çalma listesine ekler.
+照順序一首接一首唱。說「別唱了」會停在這一首，「下一首」就跳過。	They sing these one after another. "Stop singing" stops at this song, "next song" skips it.	順番に一曲ずつ歌います。「歌うのやめて」でこの曲で止まり、「次の曲」で飛ばします。	순서대로 한 곡씩 불러요. "그만 불러"라고 하면 이 곡에서 멈추고, "다음 곡"이면 넘겨요.	照顺序一首接一首唱。说「别唱了」会停在这一首，「下一首」就跳过。	Bunları sırayla söylerler. "Şarkı söylemeyi bırak" bu şarkıda durur, "sonraki şarkı" atlar.
+把喜歡的歌存成一份，想聽的時候整份一起唱。	Keep the songs you like together and have them all sung when you feel like it.	好きな曲をまとめておいて、聴きたいときに全部歌ってもらえます。	좋아하는 곡을 모아 두고, 듣고 싶을 때 한꺼번에 불러 달라고 할 수 있어요.	把喜欢的歌存成一份，想听的时候整份一起唱。	Sevdiğin şarkıları bir arada tut, istediğin zaman hepsini birden söylet.
+打幾個字就只留下符合的	Type to show only what matches	入力すると合うものだけ残ります	입력하면 맞는 것만 남아요	打几个字就只留下符合的	Sadece eşleşenleri görmek için yaz
+這裡還沒有歌	No songs here yet	まだ曲がありません	아직 곡이 없어요	这里还没有歌	Burada henüz şarkı yok
+沒有符合的歌	No song matches	合う曲がありません	맞는 곡이 없어요	没有符合的歌	Eşleşen şarkı yok
+停下來	Stop	止める	멈추기	停下来	Durdur
+接著唱	Continue	続きから歌う	이어서 부르기	接着唱	Devam et
+開始唱	Start	歌い始める	부르기 시작	开始唱	Başlat
+下一首	Next song	次の曲	다음 곡	下一首	Sonraki şarkı
+打亂順序	Shuffle	シャッフル	순서 섞기	打乱顺序	Karıştır
+唱完從頭再來	Repeat all	最後まで歌ったら最初から	끝나면 처음부터 다시	唱完从头再来	Hepsini tekrarla
+存成歌單…	Save as playlist…	プレイリストに保存…	플레이리스트로 저장…	存成歌单…	Çalma listesi olarak kaydet…
+歌單的名字	Name of the playlist	プレイリストの名前	플레이리스트 이름	歌单的名字	Çalma listesinin adı
+存好了	Saved	保存しました	저장했어요	存好了	Kaydedildi
+全部拿掉	Remove all	全部外す	모두 빼기	全部拿掉	Hepsini kaldır
+還沒有歌。在「網站找歌」或「已經有的」點歌旁邊的「＋」，就會排到這裡。	Nothing yet. Press "+" beside a song under "Find online" or "On this PC" and it lines up here.	まだ曲がありません。「サイトで探す」か「持っている曲」で曲の横の「＋」を押すと、ここに並びます。	아직 곡이 없어요. "사이트에서 찾기"나 "가지고 있는 곡"에서 곡 옆의 "+"를 누르면 여기에 들어와요.	还没有歌。在「网站找歌」或「已经有的」点歌旁边的「＋」，就会排到这里。	Henüz bir şey yok. "İnternette ara" veya "Bu bilgisayarda" sekmesinde bir şarkının yanındaki "+" düğmesine basınca buraya eklenir.
+新歌單	New playlist	新しいプレイリスト	새 플레이리스트	新歌单	Yeni çalma listesi
+新歌單…	New playlist…	新しいプレイリスト…	새 플레이리스트…	新歌单…	Yeni çalma listesi…
+還沒有歌單。按「新歌單」，或在歌旁邊點「＋」再選「新歌單…」。	No playlists yet. Press "New playlist", or press "+" beside a song and choose "New playlist…".	まだプレイリストがありません。「新しいプレイリスト」を押すか、曲の横の「＋」から「新しいプレイリスト…」を選んでください。	아직 플레이리스트가 없어요. "새 플레이리스트"를 누르거나, 곡 옆의 "+"에서 "새 플레이리스트…"를 고르세요.	还没有歌单。按「新歌单」，或在歌旁边点「＋」再选「新歌单…」。	Henüz çalma listesi yok. "Yeni çalma listesi"ne tıkla ya da bir şarkının yanındaki "+" düğmesinden "Yeni çalma listesi…" seç.
+唱這份	Sing all	全部歌う	모두 부르기	唱这份	Hepsini söyle
+返回	Back	戻る	뒤로	返回	Geri
+這份歌單還是空的。在歌旁邊點「＋」就能放進來。	This playlist is still empty. Press "+" beside a song to put it in.	このプレイリストはまだ空です。曲の横の「＋」で入れられます。	이 플레이리스트는 아직 비어 있어요. 곡 옆의 "+"를 누르면 넣을 수 있어요.	这份歌单还是空的。在歌旁边点「＋」就能放进来。	Bu çalma listesi hâlâ boş. Eklemek için bir şarkının yanındaki "+" düğmesine bas.
+好	OK	OK	확인	好	Tamam
+加到播放清單	Add to the queue	再生リストに追加	재생 목록에 추가	加到播放列表	Sıraya ekle
+「{0}」排進播放清單了	"{0}" is in the queue	「{0}」を再生リストに入れました	"{0}"을(를) 재생 목록에 넣었어요	「{0}」排进播放列表了	"{0}" sıraya eklendi
+放進「{0}」了	Added to "{0}"	「{0}」に入れました	"{0}"에 넣었어요	放进「{0}」了	"{0}" listesine eklendi
+「{0}」裡已經有這首	"{0}" has this song already	「{0}」にはもう入っています	"{0}"에 이미 있는 곡이에요	「{0}」里已经有这首	"{0}" listesinde bu şarkı zaten var
+排進播放清單了	Added to the queue	再生リストに入れました	재생 목록에 넣었어요	排进播放列表了	Sıraya eklendi
+正在唱	singing now	歌っています	부르는 중	正在唱	şimdi söyleniyor
+檔案不見了	file is gone	ファイルがありません	파일이 없어요	文件不见了	dosya bulunamıyor
+唱到時才抓	downloaded when its turn comes	順番が来たら取得	차례가 되면 받아요	唱到时才抓	sırası gelince indirilir
+放進播放清單或歌單	Put into the queue or a playlist	再生リストやプレイリストに入れる	재생 목록이나 플레이리스트에 넣기	放进播放列表或歌单	Sıraya veya çalma listesine ekle
+往前移	Move up	上へ	위로	往前移	Yukarı taşı
+往後移	Move down	下へ	아래로	往后移	Aşağı taşı
+拿掉	Remove	外す	빼기	拿掉	Kaldır
+打開來改	Open and edit	開いて編集	열어서 고치기	打开来改	Aç ve düzenle
+接在播放清單後面	Add to the end of the queue	再生リストの後ろに追加	재생 목록 뒤에 추가	接在播放列表后面	Sıranın sonuna ekle
+改名字…	Rename…	名前を変える…	이름 바꾸기…	改名字…	Yeniden adlandır…
+刪掉這份歌單	Delete this playlist	このプレイリストを削除	이 플레이리스트 삭제	删掉这份歌单	Bu çalma listesini sil
+要刪掉歌單「{0}」嗎？歌本身不會刪。	Delete the playlist "{0}"? The songs themselves stay.	プレイリスト「{0}」を削除しますか？曲は消えません。	플레이리스트 "{0}"을(를) 삭제할까요? 곡 자체는 지워지지 않아요.	要删掉歌单「{0}」吗？歌本身不会删。	"{0}" çalma listesi silinsin mi? Şarkıların kendisi silinmez.
+刪掉	Delete	削除	삭제	删掉	Sil
+{0} 首	{0} songs	{0}曲	{0}곡	{0} 首	{0} şarkı
+播放清單和歌單…	Queue and playlists…	再生リストとプレイリスト…	재생 목록과 플레이리스트…	播放列表和歌单…	Sıra ve çalma listeleri…
+排好幾首讓牠們一首接一首唱，或把喜歡的歌存成一份	Line up songs to be sung one after another, or keep the ones you like together	曲を並べて続けて歌わせたり、好きな曲をまとめておけます	곡을 줄 세워 이어서 부르게 하거나, 좋아하는 곡을 모아 둘 수 있어요	排好几首让它们一首接一首唱，或把喜欢的歌存成一份	Şarkıları arka arkaya söylemesi için sırala veya sevdiklerini bir arada tut
+唱一份歌單	Sing a playlist	プレイリストを歌う	플레이리스트 부르기	唱一份歌单	Çalma listesi söyle
+找不到「{0}」	"{0}" can not be found	「{0}」が見つかりません	"{0}"을(를) 찾을 수 없어요	找不到「{0}」	"{0}" bulunamıyor
+會唱「{0}」的不在	Whoever sings "{0}" is not here	「{0}」を歌う子がいません	"{0}"을(를) 부르는 아이가 없어요	会唱「{0}」的不在	"{0}" şarkısını söyleyen kişi burada değil
+從網站點歌是關掉的	Songs from the site are turned off	サイトから曲を選ぶ機能はオフです	사이트에서 노래 고르기가 꺼져 있어요	从网站点歌是关掉的	Siteden şarkı isteme kapalı
+變出一堆餅乾	Make a pile of cookies	クッキーの山を出す	쿠키 산더미 만들기	变出一堆饼干	Kurabiye yığını yap
+餅乾從空中掉下來，疊成一堆；再按一次會疊得更高。每一塊都可以拿起來	Cookies fall out of nowhere and pile up; once more makes the pile higher. You can pick up any of them	クッキーが空から降って山になります。もう一度押すともっと高くなり、どれでも手に取れます	쿠키가 하늘에서 떨어져 쌓여요. 한 번 더 누르면 더 높아지고, 하나하나 집을 수 있어요	饼干从空中掉下来，叠成一堆；再按一次会叠得更高。每一块都可以拿起来	Yukarıdan kurabiyeler yağar ve yığın oluşturur; tekrar basarsan yığın yükselir. Her birini eline alabilirsin
+收掉餅乾堆	Clear the cookies away	クッキーを片付ける	쿠키 치우기	收掉饼干堆	Kurabiyeleri temizle
+烏龜會跳到她們頭上	The turtle jumps on their heads	カメが頭に乗る	거북이가 머리 위로 점프	乌龟会跳到她们头上	Kaplumbağa kafalarına zıplar
+偶爾自己跳上去坐一下再下來。想馬上看：打「烏龜跳到 Evil 頭上」	Now and then he hops up, sits there for a while and comes down. To see it now, type "turtle, jump on Evil's head"	ときどき自分で飛び乗って、少ししたら降ります。すぐ見たいときは「カメ、Evil の頭に乗って」と入力	가끔 스스로 올라가 잠깐 앉았다 내려와요. 바로 보려면 "거북이 Evil 머리 위에 올라가"라고 입력하세요	偶尔自己跳上去坐一下再下来。想马上看：打「乌龟跳到 Evil 头上」	Arada bir kafalarına zıplayıp biraz oturur ve iner. Hemen görmek için "kaplumbağa, Evil'ın kafasına zıpla" yaz
+跳到頭上	Jump on a head	頭に乗る	머리 위로 점프	跳到头上	Kafaya zıpla
+跳到離牠最近的那一個頭上坐一下	Jumps on the head of whoever is nearest and sits there for a while	いちばん近い子の頭に乗って、少し座ります	가장 가까운 아이의 머리 위에 올라가 잠깐 앉아요	跳到离它最近的那一个头上坐一下	En yakınındakinin kafasına zıplayıp bir süre orada oturur
+除了你按「安裝」、從網站點歌、自己填的 API 和 NeoTTS／Ollama 位址，全部在本機執行。	Everything runs on this PC, except what you press "Install" for, songs from the site, and an API or NeoTTS/Ollama address you enter yourself.	「インストール」を押したとき、サイトの曲、自分で入れた API や NeoTTS／Ollama のアドレス以外は、すべてこの PC で動きます。	"설치"를 누를 때, 사이트의 노래, 직접 입력한 API와 NeoTTS/Ollama 주소를 빼면 모두 이 PC에서 돌아가요.	除了你按「安装」、从网站点歌、自己填的 API 和 NeoTTS／Ollama 地址，全部在本机运行。	"Yükle" dediklerin, siteden alınan şarkılar ve kendi girdiğin API veya NeoTTS/Ollama adresleri dışında her şey bu bilgisayarda çalışır.
+怎麼叫你	What they call you	あなたの呼び方	나를 부르는 말	怎么叫你	Sana nasıl seslensinler
+也可以直接跟牠們說「叫我老大」	You can also just tell them "call me boss"	「ボスって呼んで」と話しかけてもOK	"보스라고 불러 줘"라고 말해도 돼요	也可以直接跟它们说「叫我老大」	İstersen doğrudan "bana patron de" de yazabilirsin
+自訂的稱呼	Your own word	自分で決めた呼び方	직접 정한 호칭	自订的称呼	Kendi hitabın
+選「自訂」才會用到。沒有錄過音，裝了即時語音才念得出來；中文名字只有中文語音會念	Only used with "My own". There is no recording of it, so it needs the live voice to be spoken; the English voice only says names in English letters	「自分で決める」を選んだときだけ使います。録音がないので、読み上げにはその場の音声が必要です。英語の声が読めるのは英字の名前だけです	"직접 정하기"를 골랐을 때만 써요. 녹음이 없어서 실시간 음성이 있어야 소리가 나고, 영어 음성은 영문 이름만 읽어요	选「自订」才会用到。没有录过音，装了实时语音才念得出来；中文名字只有中文语音会念	Yalnızca "Özel" seçildiğinde kullanılır. Bunun için ses kaydı yoktur, seslendirilmesi için canlı ses gerekir; İngilizce ses yalnızca İngilizce harflerle yazılmış isimleri okur
+稱呼	What they call you	呼び方	호칭	称呼	Sana nasıl seslensinler
+主人	Human (default)	ご主人さま	주인님	主人	İnsan (varsayılan)
+蜂群	Swarm	スウォーム	스웜	蜂群	Swarm (Sürü)
+老大	Boss	ボス	보스	老大	Patron
+人類	Human	人間さん	인간님	人类	İnsan
+自訂	My own	自分で決める	직접 정하기	自订	Özel
+用你自己的 API 金鑰，聊天比較聰明，不用裝小模型。金鑰要到那家公司的網站申請，通常要付費。<b>你打給牠們的字和最近幾句對話會送到那家公司。</b>螢幕截圖不會送出去。	With your own API key they chat more cleverly, and no small model is needed. You get the key on the website of that company; it usually costs money. <b>What you type to them and the last few lines are sent to that company.</b> Pictures of your screen are never sent.	自分の API キーを使うと、小型モデルなしでもっと賢く話せます。キーはその会社のサイトで取得し、たいてい有料です。<b>入力した文と直前の会話はその会社に送られます。</b>画面の画像は送りません。	내 API 키를 쓰면 소형 모델 없이도 더 똑똑하게 대화해요. 키는 그 회사 사이트에서 받고 보통 유료예요. <b>입력한 글과 최근 대화 몇 줄이 그 회사로 전송돼요.</b> 화면 캡처는 보내지 않아요.	用你自己的 API 密钥，聊天比较聪明，不用装小模型。密钥要到那家公司的网站申请，通常要付费。<b>你打给它们的字和最近几句对话会送到那家公司。</b>屏幕截图不会送出去。	Kendi API anahtarınla daha akıllı sohbet ederler ve küçük modele gerek kalmaz. Anahtarı ilgili şirketin sitesinden alırsın; genellikle ücretlidir. <b>Onlara yazdıkların ve son birkaç satır o şirkete gönderilir.</b> Ekran görüntülerin asla gönderilmez.
+哪一家	Company	会社	회사	哪一家	Sağlayıcı
+通義千問（阿里雲百煉）	Qwen (Alibaba Cloud)	Qwen（Alibaba Cloud）	Qwen (Alibaba Cloud)	通义千问（阿里云百炼）	Qwen (Alibaba Cloud)
+矽基流動 SiliconFlow	SiliconFlow	SiliconFlow	SiliconFlow	硅基流动 SiliconFlow	SiliconFlow
+Kimi（月之暗面）	Kimi (Moonshot AI)	Kimi（Moonshot AI）	Kimi (Moonshot AI)	Kimi（月之暗面）	Kimi (Moonshot AI)
+智譜 GLM	Zhipu GLM	Zhipu GLM	Zhipu GLM	智谱 GLM	Zhipu GLM
+其他（自己填網址）	Other (enter the address)	その他（アドレスを入力）	기타 (주소 직접 입력)	其他（自己填网址）	Diğer (adresi kendin gir)
+網址	Address	アドレス	주소	网址	Adres
+金鑰只會送到這裡	The key is only sent here	キーはここにだけ送られます	키는 여기로만 보내요	密钥只会送到这里	Anahtar yalnızca buraya gönderilir
+清掉	Remove	消す	지우기	清掉	Kaldır
+API 金鑰	API key	API キー	API 키	API 密钥	API anahtarı
+用你的 Windows 帳號加密，只存在這台電腦	Encrypted with your Windows account, kept only on this PC	Windows アカウントで暗号化し、この PC にだけ保存します	Windows 계정으로 암호화해서 이 PC에만 저장해요	用你的 Windows 帐号加密，只存在这台电脑	Windows hesabınla şifrelenir, yalnızca bu bilgisayarda saklanır
+按「查模型」會列出這家有哪些；便宜、快的小模型就夠了	"Find models" lists what this company has; a cheap, fast one is enough	「モデルを探す」で一覧が出ます。安くて速いもので十分です	"모델 찾기"를 누르면 목록이 나와요. 싸고 빠른 모델이면 충분해요	按「查模型」会列出这家有哪些；便宜、快的小模型就够了	"Modelleri bul" bu sağlayıcıdaki modelleri listeler; ucuz ve hızlı küçük bir model yeterlidir
+查模型	Find models	モデルを探す	모델 찾기	查模型	Modelleri bul
+試試看	Try it	試す	시험해 보기	试试看	Dene
+牠們自己開口時也用	Also when they speak by themselves	自分から話すときにも使う	스스로 말할 때도 쓰기	它们自己开口时也用	Kendi kendilerine konuşurken de kullan
+關著的話，只有你跟牠們說話才會用到，比較省錢	When off it is only used when you talk to them, which costs less	オフなら話しかけたときだけ使うので、安く済みます	끄면 말을 걸 때만 써서 돈이 덜 들어요	关着的话，只有你跟它们说话才会用到，比较省钱	Kapalıyken yalnızca sen onlarla konuştuğunda kullanılır, daha az maliyet çıkar
+可以把視窗標題送過去	Window titles may be sent	ウィンドウのタイトルを送ってもよい	창 제목을 보내도 됨	可以把窗口标题送过去	Pencere başlıkları gönderilebilir
+這樣牠們才能用它聊你在做什麼。標題裡可能有檔名、聊天對象的名字	So that it can talk about what you are doing. Titles may contain names of files or people	今していることを話題にできます。タイトルにはファイル名や相手の名前が入ることがあります	지금 하는 일을 이야기할 수 있어요. 제목에 파일 이름이나 대화 상대 이름이 들어 있을 수 있어요	这样它们才能用它聊你在做什么。标题里可能有文件名、聊天对象的名字	Böylece ne yaptığın hakkında sohbet edebilirler. Başlıklarda dosya veya kişi adları olabilir
+已經存好了，要換再填	Stored. Type to replace it	保存済み。変えるときだけ入力	저장됨. 바꿀 때만 입력하세요	已经存好了，要换再填	Kaydedildi. Değiştirmek için yeniden yaz
+還沒填	Not entered yet	未入力	아직 없음	还没填	Henüz girilmedi
+連線中……	Connecting...	接続中……	연결 중…	连接中……	Bağlanıyor...
+連不上，檢查一下網路和網址	No connection. Check the network and the address	つながりません。ネットワークとアドレスを確認してください	연결이 안 돼요. 네트워크와 주소를 확인하세요	连不上，检查一下网络和网址	Bağlantı yok. İnternetini ve adresi kontrol et
+連不上，檢查一下網路	No connection, check the network	つながりません。ネットワークを確認してください	연결이 안 돼요. 네트워크를 확인하세요	连不上，检查一下网络	Bağlantı yok, internetini kontrol et
+這家沒有列出模型，自己填名稱	This company lists none, enter the name yourself	一覧がありません。名前を入力してください	목록이 없어요. 이름을 직접 입력하세요	这家没有列出模型，自己填名称	Bu sağlayıcı model listelemiyor, adı kendin gir
+找到了，從上面的清單選一個	Found them, pick one from the list above	見つかりました。上の一覧から選んでください	찾았어요. 위 목록에서 고르세요	找到了，从上面的清单选一个	Bulundu, yukarıdaki listeden birini seç
+連上了，可是沒有回答，換一個模型試試	Connected, but there was no answer. Try another model	つながりましたが返事がありません。別のモデルを試してください	연결됐지만 대답이 없어요. 다른 모델을 써 보세요	连上了，可是没有回答，换一个模型试试	Bağlandı ama yanıt gelmedi. Başka bir model dene
+牠們寫什麼字、說什麼話、怎麼叫你。	What they write, what they speak, and what they call you.	表示する文字、話す言葉、あなたの呼び方。	표시할 글자, 말하는 언어, 나를 부르는 말.	它们写什么字、说什么话、怎么叫你。	Ne yazdıkları, ne söyledikleri ve sana nasıl seslendikleri.
+按「安裝」才會下載，裝的時候可以關掉這個視窗。之後在設定的「語音」和「小模型與偷看」頁隨時能裝、能移除。不想裝小模型，也可以在那一頁填自己的 API 金鑰。	Nothing is downloaded until you press "Install"; you can close this window meanwhile. Later you can install or remove them in the settings, on the pages "Voice" and "Small AI & peeking". Instead of the small model you can also enter your own API key there.	「インストール」を押すまで何もダウンロードしません。途中でこの画面を閉じても大丈夫です。あとから設定の「声」と「小さなAIとのぞき見」でいつでも入れたり消したりできます。小型モデルの代わりに自分の API キーも使えます。	"설치"를 눌러야 내려받아요. 설치 중에 이 창을 닫아도 돼요. 나중에 설정의 "목소리"와 "작은 AI와 엿보기"에서 언제든 설치하고 지울 수 있어요. 소형 모델 대신 내 API 키를 써도 돼요.	按「安装」才会下载，装的时候可以关掉这个窗口。之后在设置的「语音」和「小模型与偷看」页随时能装、能移除。不想装小模型，也可以在那一页填自己的 API 密钥。	"Yükle" düğmesine basana kadar hiçbir şey indirilmez; bu sırada bu pencereyi kapatabilirsin. Daha sonra ayarlardaki "Ses" ve "Küçük AI ve göz atma" sayfalarından istediğin zaman yükleyip kaldırabilirsin. Küçük model yerine kendi API anahtarını da oraya girebilirsin.
+有模型，牠們才會自己想話說、好好跟你聊天。沒有的話只講台詞庫裡的話，打字也只會簡單回答。	With a model they think of things to say and can really chat. Without one they use the library of lines and give only simple answers.	モデルがあると、自分で考えて話し、ちゃんと会話できます。ないときは台詞集だけで、返事も簡単になります。	모델이 있으면 스스로 생각해서 말하고 제대로 대화해요. 없으면 대사집만 쓰고 간단히만 대답해요.	有模型，它们才会自己想话说、好好跟你聊天。没有的话只讲台词库里的话，打字也只会简单回答。	Model olduğunda söyleyecek şeyler düşünüp gerçekten sohbet ederler. Yoksa yalnızca hazır repliklerden konuşur ve basit yanıtlar verirler.
+讓牠們用模型想話說	Let them use a model	モデルを使って話す	모델을 써서 말하기	让它们用模型想话说	Model kullanarak konuşsunlar
+用哪一種	Which one	どちらを使う	어느 것을 쓸까요	用哪一种	Hangisi kullanılsın
+這台電腦的小模型	Small one on this PC	この PC の小型モデル	이 PC의 소형 모델	这台电脑的小模型	Bu bilgisayardaki küçük model
+網路上的（API）	Online (API)	ネット上の（API）	온라인 (API)	网络上的（API）	İnternetteki (API)
+台詞由模型產生的機率	How often the model writes the line	モデルが台詞を作る確率	모델이 대사를 만들 확률	台词由模型产生的几率	Repliğin model tarafından yazılma sıklığı
+網路上的模型	Online model	ネット上のモデル	온라인 모델	网络上的模型	Çevrimiçi model
+小模型	Small model	小型モデル	소형 모델	小模型	Küçük model
+牠們自己想的話和聊天用，在這台電腦上跑，不用連網、不用錢	For chatting and lines they make up. Runs on this PC, no internet, no cost	会話と自分で考える台詞に使います。この PC で動き、ネットもお金もいりません	대화와 스스로 만드는 대사에 써요. 이 PC에서 돌아가고 인터넷도 돈도 필요 없어요	它们自己想的话和聊天用，在这台电脑上跑，不用连网、不用钱	Kendi ürettikleri replikler ve sohbet için. Bu bilgisayarda çalışır, internet gerekmez, ücretsizdir
+即時語音	Live voice	その場の音声	실시간 음성	实时语音	Canlı ses
+沒有預錄的話（自己想的、有你名字的）當場念出來。沒裝的話，那些只有文字；預錄的台詞照樣有聲音	Speaks what was never recorded (made-up lines, lines with your name). Without it those are text only; recorded lines still have their voice	録音のない台詞（自分で考えたもの、あなたの名前入り）をその場で読み上げます。ないとそれらは文字だけですが、録音済みの台詞は声が出ます	녹음이 없는 대사(스스로 만든 말, 내 이름이 든 말)를 바로 읽어 줘요. 없으면 그런 대사는 글자만 나오고, 녹음된 대사는 그대로 소리가 나요	没有预录的话（自己想的、有你名字的）当场念出来。没装的话，那些只有文字；预录的台词照样有声音	Kaydedilmemiş sözleri (kendi uydurduklarını, adını içerenleri) anlık seslendirir. Yoksa bunlar yalnızca yazı olarak görünür; kayıtlı replikler yine sesli olur
+選檔案	Pick file	ファイル	파일 선택	选文件	Dosya seç
+已經用別的方法下載好了：選那個 zip 檔	Already downloaded it some other way: pick the zip file	別の方法でダウンロード済みなら、その zip を選びます	다른 방법으로 이미 받았다면 그 zip 파일을 고르세요	已经用别的方法下载好了：选那个 zip 档	Başka bir yoldan zaten indirdiysen: zip dosyasını seç
+選下載好的 zip 檔	Pick the downloaded zip file	ダウンロードした zip を選ぶ	받은 zip 파일 고르기	选下载好的 zip 档	İndirilen zip dosyasını seç
+用你自己裝的 Ollama	Uses your own Ollama	自分で入れた Ollama を使用中	직접 설치한 Ollama 사용 중	用你自己装的 Ollama	Kendi Ollama kurulumunu kullanır
+用你自己裝的 NeoTTS	Uses your own NeoTTS	自分で入れた NeoTTS を使用中	직접 설치한 NeoTTS 사용 중	用你自己装的 NeoTTS	Kendi NeoTTS kurulumunu kullanır
+這不是對的檔案，要選 {0}	Not the right file, pick {0}	違うファイルです。{0} を選んでください	다른 파일이에요. {0}을(를) 고르세요	这不是对的文件，要选 {0}	Doğru dosya değil, şunu seç: {0}
+檔案壞了，重新下載一次	The file is damaged, download it again	ファイルが壊れています。もう一度ダウンロードしてください	파일이 손상됐어요. 다시 받아 주세요	文件坏了，重新下载一次	Dosya bozuk, tekrar indir
+還沒裝即時語音	The live voice is not installed	その場の音声が入っていません	실시간 음성이 설치되지 않았어요	还没装实时语音	Canlı ses yüklü değil
+還沒裝小模型，先用台詞庫	No small model installed, using the library	小型モデルがないので台詞集を使います	소형 모델이 없어서 대사집을 써요	还没装小模型，先用台词库	Küçük model yüklü değil, hazır replikler kullanılıyor
+{0}，先用台詞庫	{0}. Using the library for now	{0}。今は台詞集を使います	{0}. 지금은 대사집을 써요	{0}，先用台词库	{0}. Şimdilik hazır replikler kullanılıyor
+還沒填網址	No address yet	アドレスが未入力	주소가 없어요	还没填网址	Henüz adres girilmedi
+網址要用 https:// 開頭，不然金鑰會被別人看到	The address must start with https://, or others could see the key	キーを守るため、アドレスは https:// で始めてください	키가 새지 않게 주소는 https://로 시작해야 해요	网址要用 https:// 开头，不然密钥会被别人看到	Anahtarın başkalarınca görülmemesi için adres https:// ile başlamalı
+還沒填金鑰	No key yet	キーが未入力	키가 없어요	还没填密钥	Henüz anahtar girilmedi
+還沒選模型	No model chosen yet	モデルが未選択	모델을 고르지 않았어요	还没选模型	Henüz model seçilmedi
+額度或餘額不夠了，要到那家公司的網站儲值	No credit left. Top it up on the website of that company	残高が足りません。その会社のサイトでチャージしてください	잔액이 부족해요. 그 회사 사이트에서 충전하세요	额度或余额不够了，要到那家公司的网站储值	Kredi veya bakiye kalmadı. Sağlayıcının sitesinden bakiye yükle
+金鑰不對，或已經失效	The key is wrong or no longer valid	キーが違うか、無効になっています	키가 틀렸거나 만료됐어요	密钥不对，或已经失效	Anahtar yanlış veya artık geçersiz
+這把金鑰不能用這個模型，或你的地區不能用	This key may not use this model, or it is not offered in your region	このキーではこのモデルが使えないか、地域が対象外です	이 키로는 이 모델을 쓸 수 없거나 지역이 지원되지 않아요	这把密钥不能用这个模型，或你的地区不能用	Bu anahtar bu modeli kullanamıyor ya da bölgende sunulmuyor
+找不到這個模型，按「查模型」選一個	No such model. Press "Find models" and pick one	このモデルはありません。「モデルを探す」で選んでください	이 모델이 없어요. "모델 찾기"에서 고르세요	找不到这个模型，按「查模型」选一个	Böyle bir model yok. "Modelleri bul"a basıp birini seç
+問得太快了，等一下再試	Too many questions, try again in a moment	質問が多すぎます。少し待ってください	너무 자주 물었어요. 잠시 후 다시 해 보세요	问得太快了，等一下再试	Çok sık soru soruldu, birazdan tekrar dene
+對方的伺服器現在有問題	Their server has a problem right now	相手のサーバーに問題があります	상대 서버에 문제가 있어요	对方的服务器现在有问题	Karşı sunucuda şu an bir sorun var
+這個模型不能這樣用，換一個試試	This model does not work here, try another	このモデルは使えません。別のものを試してください	이 모델은 여기서 못 써요. 다른 걸 써 보세요	这个模型不能这样用，换一个试试	Bu model burada çalışmıyor, başka birini dene
+對方不接受（代碼 {0}）	They refused (code {0})	受け付けられませんでした（コード {0}）	거절됐어요 (코드 {0})	对方不接受（代码 {0}）	İstek reddedildi (kod {0})
+猜拳	Rock paper scissors	じゃんけん	가위바위보	猜拳	Taş kağıt makas
+石頭	Rock	グー	바위	石头	Taş
+剪刀	Scissors	チョキ	가위	剪刀	Makas
+布	Paper	パー	보	布	Kağıt
+你要出什麼？	What will you throw?	何を出す？	뭐 낼 거야?	你要出什么？	Ne oynayacaksın?
+也可以直接打字	You can also type it	文字で答えてもOK	글자로 답해도 돼요	也可以直接打字	Yazarak da söyleyebilirsin
+平手，再來一次	A tie, once more	あいこ、もう一回	비겼어요, 한 번 더	平手，再来一次	Berabere, bir daha
+你贏了！	You win!	あなたの勝ち！	이겼어요!	你赢了！	Kazandın!
+你輸了	You lose	あなたの負け	졌어요	你输了	Kaybettin
+你出{x}，{y} 出{z}	You: {x}, {y}: {z}	あなたは{x}、{y}は{z}	나: {x}, {y}: {z}	你出{x}，{y} 出{z}	Sen: {x}, {y}: {z}
+Neuro 對 Evil	Neuro against Evil	Neuro 対 Evil	Neuro 대 Evil	Neuro 对 Evil	Neuro ve Evil
+烏龜當裁判，舉起贏的那一邊的旗子	The turtle is the referee and lifts the flag of the winner	カメが審判で、勝ったほうの旗を上げます	거북이가 심판이고, 이긴 쪽 깃발을 들어요	乌龟当裁判，举起赢的那一边的旗子	Kaplumbağa hakem olur ve kazananın bayrağını kaldırır
+跟我比	Against me	わたしと勝負	나랑 하기	跟我比	Bana karşı
+跟 Neuro 比	Play against Neuro	Neuro と勝負	Neuro랑 하기	跟 Neuro 比	Neuro'ya karşı oyna
+跟 Evil 比	Play against Evil	Evil と勝負	Evil이랑 하기	跟 Evil 比	Evil'a karşı oyna
+偶爾自己猜拳	Rock paper scissors now and then	たまにじゃんけんする	가끔 가위바위보 하기	偶尔自己猜拳	Arada bir taş kağıt makas oyna
+Neuro 和 Evil 自己玩起來，烏龜當裁判。想馬上玩：右鍵 → 猜拳，或打「你們猜拳」「跟我猜拳」	Neuro and Evil play by themselves, the turtle is the referee. To play now: right-click → Rock paper scissors, or type "play rock paper scissors with me"	Neuro と Evil が勝手に始めて、カメが審判をします。すぐ遊ぶなら：右クリック → じゃんけん、または「じゃんけんしよう」と入力	Neuro와 Evil이 스스로 하고 거북이가 심판을 봐요. 바로 하려면: 우클릭 → 가위바위보, 또는 "가위바위보 하자"라고 입력	Neuro 和 Evil 自己玩起来，乌龟当裁判。想马上玩：右键 → 猜拳，或打「你们猜拳」「跟我猜拳」	Neuro ve Evil kendi aralarında oynar, kaplumbağa hakemlik yapar. Hemen oynamak için: sağ tık → Taş kağıt makas ya da "benimle taş kağıt makas oyna" yaz
+拍照	Take a photo	写真を撮る	사진 찍기	拍照	Fotoğraf çek
+牠們站在一起擺姿勢，存成一張背景透明的圖；你的桌面不會拍進去	They pose together and it is saved as a picture with a transparent background; your desktop is not in it	みんなでポーズして、背景が透明な画像として保存します。デスクトップは写りません	함께 포즈를 취하고 배경이 투명한 그림으로 저장해요. 바탕화면은 찍히지 않아요	它们站在一起摆姿势，存成一张背景透明的图；你的桌面不会拍进去	Birlikte poz verirler ve saydam arka planlı bir görsel olarak kaydedilir; masaüstün görünmez
+拍好了	Photo taken	撮れました	찍었어요	拍好了	Fotoğraf çekildi
+背景是透明的，可以直接貼去別的地方	The background is transparent, paste it anywhere	背景は透明。どこにでも貼れます	배경이 투명해서 어디든 붙여넣을 수 있어요	背景是透明的，可以直接贴去别的地方	Arka plan saydam, istediğin yere yapıştırabilirsin
+複製	Copy	コピー	복사	复制	Kopyala
+孤單的舞	Lonely dance	ひとりぼっちのダンス	외로운 춤	孤单的舞	Yalnız dans
+舉著雙手左右搖。另一個會走過來看，然後一起跳	Swaying from side to side with both hands up. The other one comes to look, then they dance together	両手を上げて左右に揺れます。もうひとりが見に来て、一緒に踊ります	두 손을 들고 좌우로 흔들어요. 다른 한 명이 보러 와서 같이 춰요	举着双手左右摇。另一个会走过来看，然后一起跳	İki elini kaldırıp iki yana sallanır. Diğeri bakmaya gelir, sonra birlikte dans ederler
+偶爾跳孤單的舞	Lonely dance now and then	たまにひとりぼっちのダンスをする	가끔 외로운 춤 추기	偶尔跳孤单的舞	Arada bir yalnız dans etsinler
+一個人舉著雙手左右搖，另一個走過來陪她。想馬上看：右鍵 → 跳舞 → 孤單的舞，或打「跳孤單的舞」	One sways alone with both hands up until the other one joins in. To see it now: right-click → Dance → Lonely dance, or type "lonely dance"	ひとりが両手を上げて揺れていると、もうひとりが来て付き合います。すぐ見るなら：右クリック → 踊る → ひとりぼっちのダンス、または「ぼっちダンス」と入力	한 명이 두 손을 들고 흔들고 있으면 다른 한 명이 와서 같이 춰요. 바로 보려면: 우클릭 → 춤추기 → 외로운 춤, 또는 "외로운 춤"이라고 입력	一个人举着双手左右摇，另一个走过来陪她。想马上看：右键 → 跳舞 → 孤单的舞，或打「跳孤单的舞」	Biri iki elini kaldırıp tek başına sallanır, sonra diğeri katılır. Hemen görmek için: sağ tık → Dans → Yalnız dans ya da "yalnız dans" yaz
+下載斷了，再按一次會接著下載	The download broke off. Press again and it goes on from there	ダウンロードが途切れました。もう一度押すと続きから始まります	다운로드가 끊겼어요. 다시 누르면 이어서 받아요	下载断了，再按一次会接着下载	İndirme kesildi. Tekrar basarsan kaldığı yerden devam eder
+要賭一塊餅乾嗎？	Bet a cookie?	クッキーを一枚賭ける？	쿠키 하나 걸래요?	要赌一块饼干吗？	Kurabiye üzerine iddiaya var mısın?
+贏的人兩塊都拿走	The winner takes both	勝ったほうが二枚とももらいます	이긴 쪽이 두 개 다 가져가요	赢的人两块都拿走	Kazanan ikisini de alır
+賭一塊餅乾	Bet a cookie	クッキーを一枚賭ける	쿠키 하나 걸기	赌一块饼干	Kurabiye üzerine bahse gir
+不賭	No bet	賭けない	안 걸기	不赌	Bahis yok
+看牠們兩個賭餅乾	Watch the two bet cookies	ふたりがクッキーを賭けるのを見る	둘이 쿠키 내기하는 거 보기	看它们两个赌饼干	İkisinin kurabiye iddiasını izle
+牠從口袋掏出一塊，滑鼠也有一塊，贏的人兩塊都拿走。你贏的餅乾沒有人會偷吃，放到誰手上誰才會吃	One comes out of her pocket, one appears at your mouse, and the winner takes both. Nobody touches the cookies you win until you put one into somebody's hands	ポケットから一枚、マウスにも一枚。勝ったほうが二枚とももらいます。あなたが勝ったクッキーは、誰かの手に渡すまで誰も食べません	주머니에서 하나, 마우스에도 하나. 이긴 쪽이 두 개 다 가져가요. 당신이 딴 쿠키는 누군가의 손에 쥐여 주기 전까지 아무도 안 먹어요	它从口袋掏出一块，鼠标也有一块，赢的人两块都拿走。你赢的饼干没有人会偷吃，放到谁手上谁才会吃	Biri cebinden çıkarır, biri farende belirir; kazanan ikisini de alır. Kazandığın kurabiyelere sen birinin eline verene kadar kimse dokunmaz
+兩塊餅乾都是你的。放到誰手上，誰才會吃	Both cookies are yours. Only who you hand one to will eat it	クッキーは二枚ともあなたのもの。手に渡した相手だけが食べます	쿠키 두 개 다 당신 거예요. 손에 쥐여 준 쪽만 먹어요	两块饼干都是你的。放到谁手上，谁才会吃	İki kurabiye de senin. Kimin eline verirsen sadece o yer
+兩塊餅乾都歸 {x}	Both cookies go to {x}	クッキーは二枚とも {x} のもの	쿠키 두 개 다 {x} 차지	两块饼干都归 {x}	İki kurabiye de {x} karakterine gider
+專心	Focus	集中	집중	专心	Odaklan
+一起跳舞	Dance together	みんなで踊る	다 같이 춤추기	一起跳舞	Birlikte dans et
+說話	Talk	話す	말하기	说话	Konuş
+個性與提示詞	Personality & prompt	性格とプロンプト	성격과 프롬프트	个性与提示词	Kişilik ve istem
+有小模型或 API 時，牠們照這裡寫的個性跟你聊天。改完按儲存，下一句就生效。	With the small model or an API, they chat with the personality written here. Press Save; it counts from the next sentence.	小型モデルか API があるとき、ここに書いた性格で話します。保存すると次の一言から反映されます。	소형 모델이나 API가 있으면 여기 적힌 성격대로 대화해요. 저장하면 다음 말부터 적용돼요.	有小模型或 API 时，它们照这里写的个性跟你聊天。改完按保存，下一句就生效。	Küçük model veya API ile burada yazan kişilikle sohbet ederler. Kaydet'e bas; bir sonraki cümleden itibaren geçerli olur.
+Neuro 的個性	Neuro's personality	Neuro の性格	Neuro의 성격	Neuro 的个性	Neuro'nun kişiliği
+Evil 的個性	Evil's personality	Evil の性格	Evil의 성격	Evil 的个性	Evil'ın kişiliği
+牠們知道的事	What they know	知っていること	알고 있는 것	它们知道的事	Bildikleri şeyler
+一行一件：<b>關鍵字、關鍵字：內容</b>。你說的話裡有關鍵字，牠們才會想到那一件。可以寫你自己的事，例如「我的貓、布丁：主人的貓叫布丁，很怕洗澡。」	One per line: <b>keyword、keyword：what is true</b>. They think of it when a keyword is in what you say. Chinese works best. You can add things about yourself, e.g. 「我的貓、布丁：主人的貓叫布丁，很怕洗澡。」	1行に1つ：<b>キーワード、キーワード：内容</b>。あなたの言葉にキーワードがあると思い出します。中国語が一番うまくいきます。自分のことも書けます。例：「我的貓、布丁：主人的貓叫布丁，很怕洗澡。」	한 줄에 하나: <b>키워드、키워드：내용</b>. 네 말에 키워드가 있으면 떠올려요. 중국어가 가장 잘 돼요. 네 이야기도 적을 수 있어요. 예: 「我的貓、布丁：主人的貓叫布丁，很怕洗澡。」	一行一件：<b>关键字、关键字：内容</b>。你说的话里有关键字，它们才会想到那一件。可以写你自己的事，例如「我的猫、布丁：主人的猫叫布丁，很怕洗澡。」	Her satıra bir tane: <b>anahtar kelime、anahtar kelime：bilgi</b>. Söylediklerinde bir anahtar kelime geçtiğinde bunu hatırlarlar. Çince en iyi sonucu verir. Kendinle ilgili şeyler ekleyebilirsin, ör. 「我的貓、布丁：主人的貓叫布丁，很怕洗澡。」
+示範對話	Example lines	会話の見本	예시 대화	示范对话	Örnek replikler
+想要牠們怎麼回，寫幾句給牠們學最有用。一行一句：<b>你說的話 => 牠的回答</b>。原本附的示範照樣會用；把個性整個改掉的話，就只學你寫的。	A few examples teach them best. One per line: <b>what you say => what they answer</b>. The built-in examples stay in use; if you replace the personality completely, they learn only from yours.	見本を書くのが一番効きます。1行に1つ：<b>あなたの言葉 => 返事</b>。元の見本もそのまま使われます。性格を全部書き換えた場合は、あなたの見本だけを使います。	예시를 몇 줄 적어 주는 게 가장 효과적이에요. 한 줄에 하나: <b>네가 하는 말 => 대답</b>. 기본 예시도 계속 쓰이고, 성격을 완전히 바꾸면 네가 쓴 것만 배워요.	想要它们怎么回，写几句给它们学最有用。一行一句：<b>你说的话 => 它的回答</b>。原本附的示范照样会用；把个性整个改掉的话，就只学你写的。	Onlara en iyi birkaç örnekle öğretirsin. Her satıra bir tane: <b>senin söylediğin => onun cevabı</b>. Yerleşik örnekler kullanılmaya devam eder; kişiliği tamamen değiştirirsen yalnızca seninkilerden öğrenirler.
+寫太長，小模型會變慢、也容易忘記前面。用網路上的 API 時，這些字會跟對話一起送到那家公司，不要寫密碼之類的東西。預錄的台詞不受影響。	If it is too long, the small model gets slow and forgets the beginning. With an online API this text is sent to that company together with the chat, so no passwords here. Recorded lines do not change.	長すぎると小型モデルは遅くなり、前の方を忘れます。ネットの API を使うと、この文章も会話と一緒にその会社へ送られます。パスワードなどは書かないでください。録音済みのセリフは変わりません。	너무 길면 소형 모델이 느려지고 앞부분을 잊어요. 온라인 API를 쓰면 이 글도 대화와 함께 그 회사로 보내지니 비밀번호 같은 건 쓰지 마세요. 녹음된 대사는 바뀌지 않아요.	写太长，小模型会变慢、也容易忘记前面。用网络上的 API 时，这些字会跟对话一起送到那家公司，不要写密码之类的东西。预录的台词不受影响。	Çok uzun olursa küçük model yavaşlar ve başlangıcı unutur. Çevrimiçi API kullanırken bu metin sohbetle birlikte o şirkete gönderilir, buraya şifre yazma. Kayıtlı replikler değişmez.
+越大越像本人、也越慢：1.5b 約 1GB、3b 約 1.9GB、7b 約 4.7GB（要用顯卡）。3b、7b 要自己裝 Ollama 下載	Bigger ones are more in character, and slower: 1.5b about 1 GB, 3b about 1.9 GB, 7b about 4.7 GB (needs the graphics card). For 3b and 7b install Ollama yourself	大きいほど本人らしく、遅くなります：1.5b 約1GB、3b 約1.9GB、7b 約4.7GB（グラボが必要）。3b と 7b は自分で Ollama を入れてください	클수록 본인답지만 느려요: 1.5b 약 1GB, 3b 약 1.9GB, 7b 약 4.7GB(그래픽카드 필요). 3b, 7b는 Ollama를 직접 설치해야 해요	越大越像本人、也越慢：1.5b 约 1GB、3b 约 1.9GB、7b 约 4.7GB（要用显卡）。3b、7b 要自己装 Ollama 下载	Büyüdükçe karaktere daha çok benzer ama yavaşlar: 1.5b yaklaşık 1 GB, 3b yaklaşık 1.9 GB, 7b yaklaşık 4.7 GB (ekran kartı gerekir). 3b ve 7b için Ollama'yı kendin yükle
+有新版本了	There's a new version	新しいバージョンがあるよ	새 버전이 나왔어요	有新版本了	Yeni sürüm var
+有新版本，但這一版太舊了，要重新下載整個桌寵	There's a new version, but this one is too old: download the whole pet again	新しいバージョンがあるけど、今のが古すぎるので、全部ダウンロードし直してね	새 버전이 있지만 지금 버전이 너무 오래돼서 전체를 다시 받아야 해요	有新版本，但这一版太旧了，要重新下载整个桌宠	Yeni sürüm var ama bu sürüm çok eski: tüm uygulamayı yeniden indir
+現在更新	Update now	今すぐ更新	지금 업데이트	现在更新	Şimdi güncelle
+之後再說	Later	あとで	나중에	之后再说	Sonra
+跳過這一版	Skip this one	この版は飛ばす	이 버전 건너뛰기	跳过这一版	Bu sürümü atla
+更新完會自動重開，設定和記憶都會留著	Restarts by itself; settings and memories stay	終わったら自動で再起動。設定も記憶も残るよ	끝나면 저절로 다시 켜져요. 설정과 기억은 그대로예요	更新完会自动重开，设置和记忆都会留着	Kendi kendine yeniden başlar; ayarlar ve anılar kalır
+正在下載更新	Downloading the update	更新をダウンロード中	업데이트 받는 중	正在下载更新	Güncelleme indiriliyor
+下載好會自動重開，這段時間照樣可以玩	It restarts by itself when it's ready. Keep playing meanwhile	終わったら自動で再起動するよ。それまで普通に遊べるよ	다 받으면 저절로 다시 켜져요. 그동안 계속 놀아도 돼요	下载好会自动重开，这段时间照样可以玩	Hazır olunca kendi kendine yeniden başlar. Bu sırada oynamaya devam edebilirsin
+正在換成新版本，馬上就好…	Putting in the new version, just a moment…	新しいバージョンに入れ替え中、もう少し…	새 버전으로 바꾸는 중, 금방 끝나요…	正在换成新版本，马上就好…	Yeni sürüm yükleniyor, bir saniye…
+更新好了	Updated	更新できたよ	업데이트 완료	更新好了	Güncellendi
+這次沒有更新成功	The update didn't work this time	今回は更新できなかった	이번엔 업데이트하지 못했어요	这次没有更新成功	Güncelleme bu sefer olmadı
+已經換回原來的版本，照樣可以用。之後可以在設定裡再試一次	The old version is back and works as before. You can try again in the settings	前のバージョンに戻したので、そのまま使えるよ。設定からもう一度試してね	원래 버전으로 되돌렸으니 그대로 쓸 수 있어요. 설정에서 다시 해 보세요	已经换回原来的版本，照样可以用。之后可以在设置里再试一次	Eski sürüm geri yüklendi ve eskisi gibi çalışıyor. Ayarlardan tekrar deneyebilirsin
+沒有下載成功，等一下再試	The download didn't work. Try again later	ダウンロードできなかった。あとでもう一度	받지 못했어요. 잠시 후 다시 해 보세요	没有下载成功，等一下再试	İndirme tamamlanamadı. Daha sonra tekrar dene
+目前的版本	This version	今のバージョン	지금 버전	目前的版本	Bu sürüm
+檢查更新	Check for updates	更新を確認	업데이트 확인	检查更新	Güncellemeleri kontrol et
+有新版本時告訴我	Tell me about new versions	新しいバージョンが出たら知らせる	새 버전이 나오면 알려 주기	有新版本时告诉我	Yeni sürümleri bana bildir
+一天看兩次有沒有新版本，不會送出你的任何資料。你按「現在更新」才會下載	Looks twice a day and sends nothing about you. Nothing is downloaded until you press "Update now"	1日2回だけ確認。あなたの情報は送らない。「今すぐ更新」を押すまで何もダウンロードしない	하루에 두 번 확인하고, 내 정보는 보내지 않아요. "지금 업데이트"를 눌러야만 받아요	一天看两次有没有新版本，不会送出你的任何数据。你按「现在更新」才会下载	Günde iki kez kontrol eder, seninle ilgili hiçbir veri göndermez. "Şimdi güncelle"ye basana kadar hiçbir şey indirilmez
+正在看有沒有新版本…	Looking for a new version…	新しいバージョンを確認中…	새 버전을 확인하는 중…	正在看有没有新版本…	Yeni sürüm aranıyor…
+已經是最新的了	This is the newest one	これが最新だよ	이미 최신 버전이에요	已经是最新的了	Bu en güncel sürüm
+連不上，等一下再試	No connection. Try again later	つながらない。あとでもう一度	연결이 안 돼요. 잠시 후 다시 해 보세요	连不上，等一下再试	Bağlantı yok. Daha sonra tekrar dene
+馬上重開…	Restarting…	すぐ再起動…	곧 다시 켜져요…	马上重开…	Yeniden başlatılıyor…
+這一版太舊，要重新下載整個桌寵	Too old: download the whole pet again	古すぎるので全部ダウンロードし直してね	너무 오래됐어요. 전체를 다시 받아 주세요	这一版太旧，要重新下载整个桌宠	Çok eski: tüm uygulamayı yeniden indir
+更新	Updates	更新	업데이트	更新	Güncellemeler
+除了看有沒有新版本、你按「安裝」、從網站點歌、自己填的 API 和 NeoTTS／Ollama 位址，全部在本機執行。	Everything runs on this PC, except looking for a new version, what you press "Install" for, songs from the site, and an API or NeoTTS/Ollama address you enter yourself.	新しいバージョンの確認、「インストール」を押したとき、サイトの曲、自分で入れた API や NeoTTS／Ollama のアドレス以外は、すべてこの PC で動きます。	새 버전 확인, "설치"를 누를 때, 사이트의 노래, 직접 입력한 API와 NeoTTS/Ollama 주소를 빼면 모두 이 PC에서 돌아가요.	除了看有没有新版本、你按「安装」、从网站点歌、自己填的 API 和 NeoTTS／Ollama 地址，全部在本机运行。	Yeni sürüm kontrolü, "Yükle" dediklerin, siteden alınan şarkılar ve kendi girdiğin API veya NeoTTS/Ollama adresleri dışında her şey bu bilgisayarda çalışır.
