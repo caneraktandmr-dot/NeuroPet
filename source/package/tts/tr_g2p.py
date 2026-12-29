@@ -4,6 +4,12 @@
 Turkish orthography is almost completely phonemic, so mapping each letter directly to
 ARPAbet symbols lets the bundled English/Chinese GPT-SoVITS v2 ONNX models speak Turkish
 in their own original female voices (no external TTS engine or male system voice).
+
+Tuned against live Neuro/Evil audio tests:
+- ü -> UH (clean rounded vowel without awkward Y-glide distortion)
+- ı -> IH (closer to Turkish unrounded high-back vowel than AH)
+- ğ -> Y next to front vowels (değil -> deyil), silent lengthening otherwise
+- Natural Turkish stress placement (unstressed mi/mı/mu/mü, stress before -yor and -ma/-me)
 """
 import re
 
@@ -17,20 +23,24 @@ TR_LOWER_MAP = str.maketrans({
     'Ü': 'ü',
 })
 
-# Turkish vowels -> (base ARPAbet vowel, ...)
+# Turkish vowels -> base ARPAbet vowel symbol
 VOWELS = {
     'a': ('AA',),
     'e': ('EH',),
-    'ı': ('AH',),
+    'ı': ('IH',),
     'i': ('IY',),
     'o': ('OW',),
     'ö': ('ER',),
     'u': ('UW',),
-    'ü': ('Y', 'UW'),   # palatalized rounded vowel; natural-sounding approximation in English ARPAbet
+    'ü': ('UH',),
     'â': ('AA',),
     'î': ('IY',),
-    'û': ('Y', 'UW'),
+    'û': ('UH',),
 }
+
+FRONT_VOWELS = set('eiöüîû')
+# Pure ARPAbet vowels that take stress digits 0/1
+STRESS_VOWELS = {'AA', 'EH', 'AH', 'IH', 'IY', 'OW', 'ER', 'UW', 'UH'}
 
 # Turkish consonants -> ARPAbet consonant tuple
 CONSONANTS = {
@@ -40,7 +50,7 @@ CONSONANTS = {
     'd': ('D',),
     'f': ('F',),
     'g': ('G',),
-    'ğ': (),            # yumuşak g: silent lengthening in modern Istanbul Turkish
+    'ğ': (),            # handled contextually in word_to_phones
     'h': ('HH',),
     'j': ('ZH',),
     'k': ('K',),
@@ -60,9 +70,40 @@ CONSONANTS = {
     'q': ('K',),
 }
 
-# Common Turkish-specific letters that clearly identify Turkish text
+# Unstressed Turkish question clitics
+UNSTRESSED_WORDS = {
+    'mi', 'mı', 'mu', 'mü',
+    'misin', 'mısın', 'musun', 'müsün',
+    'misiniz', 'mısınız', 'musunuz', 'müsünüz',
+    'miyim', 'mıyım', 'muyum', 'müyüm',
+    'miyiz', 'mıyız', 'muyuz', 'müyüz',
+    'midir', 'mıdır', 'mudur', 'müdür',
+    'de', 'da', 'ki',
+}
+
+# Well-known character names & common loanwords pronounced natively in English
+NAME_PHONES = {
+    'neuro': ('N', 'UW1', 'R', 'OW0'),
+    'neurosama': ('N', 'UW1', 'R', 'OW0', 'S', 'AA1', 'M', 'AA0'),
+    'evil': ('IY1', 'V', 'AH0', 'L'),
+    'eviling': ('IY1', 'V', 'AH0', 'L', 'IH0', 'NG'),
+    'evilsama': ('IY1', 'V', 'AH0', 'L', 'S', 'AA1', 'M', 'AA0'),
+    'vedal': ('V', 'IY1', 'D', 'AH0', 'L'),
+    'tutel': ('T', 'UW1', 'T', 'EH0', 'L'),
+    'tuteling': ('T', 'UW1', 'T', 'EH0', 'L', 'IH0', 'NG'),
+    'neuron': ('N', 'UH1', 'R', 'AA0', 'N'),
+    'chat': ('CH', 'AE1', 'T'),
+    'stream': ('S', 'T', 'R', 'IY1', 'M'),
+    'cookie': ('K', 'UH1', 'K', 'IY0'),
+    'cookies': ('K', 'UH1', 'K', 'IY0', 'Z'),
+    'pc': ('P', 'IY1', 'S', 'IY1'),
+    'ai': ('EY1', 'AY1'),
+    'discord': ('D', 'IH1', 'S', 'K', 'AO0', 'R', 'D'),
+    'youtube': ('Y', 'UW1', 'T', 'UW0', 'B'),
+    'twitch': ('T', 'W', 'IH1', 'CH'),
+}
+
 TR_CHARS_RE = re.compile(r'[çğıİöşüÇĞÖŞÜâîûÂÎÛ]')
-# Allowed punctuation in GPT-SoVITS symbols2
 PUNCT_MAP = {
     '…': '…',
     '...': '…',
@@ -128,7 +169,7 @@ def normalize_tr(text):
     if not text:
         return ''
     s = text.replace('…', '...').replace('’', "'").replace('`', "'")
-    # Times: 14:30 -> on dört otuz, 09:00 -> dokuz
+
     def _time(m):
         h, mi = int(m.group(1)), int(m.group(2))
         if mi == 0:
@@ -136,15 +177,12 @@ def normalize_tr(text):
         if mi < 10:
             return num_to_tr(h) + ' sıfır ' + num_to_tr(mi)
         return num_to_tr(h) + ' ' + num_to_tr(mi)
+
     s = re.sub(r'(?<!\d)([01]?\d|2[0-3]):([0-5]\d)(?::[0-5]\d)?(?!\d)', _time, s)
-    # Percentages: %50 or 50% -> yüzde elli
     s = re.sub(r'%\s*(\d+)', lambda m: 'yüzde ' + num_to_tr(int(m.group(1))), s)
     s = re.sub(r'(\d+)\s*%', lambda m: 'yüzde ' + num_to_tr(int(m.group(1))), s)
-    # Degrees: 25°C / 25°
     s = re.sub(r'(\d+)\s*°\s*[Cc]?', lambda m: num_to_tr(int(m.group(1))) + ' derece', s)
-    # Decimals: 3.14 or 3,14
     s = re.sub(r'(\d+)[.,](\d+)', lambda m: num_to_tr(int(m.group(1))) + ' virgül ' + ' '.join(num_to_tr(int(d)) for d in m.group(2)), s)
-    # Remaining integers (strip digit grouping dots if any)
     s = re.sub(r'\d{1,3}(?:\.\d{3})+(?!\d)', lambda m: num_to_tr(int(m.group(0).replace('.', ''))), s)
     s = re.sub(r'\d+', lambda m: num_to_tr(int(m.group(0))), s)
     # Strip apostrophes inside Turkish suffixes like "Neuro'ya" -> "Neuroya"
@@ -157,56 +195,61 @@ def is_turkish(text):
     return bool(text and TR_CHARS_RE.search(text))
 
 
-# Well-known character/brand names pronounced natively in English
-NAME_PHONES = {
-    'neuro': ('N', 'UW1', 'R', 'OW0'),
-    'neurosama': ('N', 'UW1', 'R', 'OW0', 'S', 'AA1', 'M', 'AA0'),
-    'evil': ('IY1', 'V', 'AH0', 'L'),
-    'eviling': ('IY1', 'V', 'AH0', 'L', 'IH0', 'NG'),
-    'evilsama': ('IY1', 'V', 'AH0', 'L', 'S', 'AA1', 'M', 'AA0'),
-    'vedal': ('V', 'IY1', 'D', 'AH0', 'L'),
-    'tutel': ('T', 'UW1', 'T', 'EH0', 'L'),
-    'tuteling': ('T', 'UW1', 'T', 'EH0', 'L', 'IH0', 'NG'),
-    'neuron': ('N', 'UH1', 'R', 'AA0', 'N'),
-}
+def _stress_index(w, vowel_indices):
+    """Pick the natural Turkish stressed vowel index inside word w."""
+    if not vowel_indices:
+        return -1
+    if w in UNSTRESSED_WORDS:
+        return -1
+    n_v = len(vowel_indices)
+    if n_v == 1:
+        return vowel_indices[0]
+    # Progressive -yor: stress falls on the syllable immediately before "yor"
+    pos_yor = w.rfind('yor')
+    if pos_yor > 0:
+        before = [vi for vi in vowel_indices if vi < pos_yor]
+        if before:
+            return before[-1]
+    # Common negative imperative/aorist endings: stress pulls one syllable earlier
+    for suf in ('miyorum', 'mıyorum', 'muyorum', 'müyorum', 'ma', 'me', 'maz', 'mez'):
+        if w.endswith(suf) and len(w) > len(suf) + 1:
+            cutoff = len(w) - len(suf)
+            before = [vi for vi in vowel_indices if vi < cutoff]
+            if before:
+                return before[-1]
+    # Default Turkish word-final stress
+    return vowel_indices[-1]
 
 
 def word_to_phones(word):
-    """Convert a single Turkish word into GPT-SoVITS v2 ARPAbet phonemes.
-
-    Turkish stress is normally on the final syllable of the word.
-    """
+    """Convert a single Turkish word into GPT-SoVITS v2 ARPAbet phonemes."""
     w = word.translate(TR_LOWER_MAP).lower()
-    # Clean non-letter characters
     w = re.sub(r'[^a-zçğıöşüâîû]', '', w)
     if not w:
         return []
     if w in NAME_PHONES:
         return list(NAME_PHONES[w])
+
     vowel_indices = [i for i, ch in enumerate(w) if ch in VOWELS]
-    last_v = vowel_indices[-1] if vowel_indices else -1
+    stressed = _stress_index(w, vowel_indices)
     out = []
-    prev_ch = ''
     for i, ch in enumerate(w):
         if ch in VOWELS:
-            seq = VOWELS[ch]
-            stress = '1' if i == last_v else '0'
-            for sym in seq:
-                if sym in ('AA', 'EH', 'AH', 'IY', 'OW', 'ER', 'UW'):
-                    out.append(sym + stress)
-                else:
-                    # Skip extra 'Y' glide after palatal consonants or another 'y'
-                    if sym == 'Y' and prev_ch in ('y', 'ç', 'c', 'ş', 'j', 'i', 'e'):
-                        continue
-                    out.append(sym)
+            stress = '1' if i == stressed else '0'
+            for sym in VOWELS[ch]:
+                out.append(sym + stress if sym in STRESS_VOWELS else sym)
+        elif ch == 'ğ':
+            # Front-vowel soft g (değil, eğer, diğer, öğren) sounds like a light Y glide
+            prev_c = w[i - 1] if i > 0 else ''
+            next_c = w[i + 1] if i + 1 < len(w) else ''
+            if (prev_c in FRONT_VOWELS or next_c in FRONT_VOWELS) and (not out or out[-1] != 'Y'):
+                out.append('Y')
+            # Back-vowel soft g (doğru, yağmur, ağaç) acts as silent lengthening
         elif ch in CONSONANTS:
-            seq = CONSONANTS[ch]
-            for sym in seq:
-                # Avoid identical doubled consonant spam from yumuşak g / loanwords
+            for sym in CONSONANTS[ch]:
                 if out and out[-1] == sym:
                     continue
                 out.append(sym)
-        prev_ch = ch
     return out
 
 
