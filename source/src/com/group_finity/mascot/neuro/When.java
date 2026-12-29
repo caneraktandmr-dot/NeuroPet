@@ -68,6 +68,7 @@ final class When {
     private static void words(String all) { for (String x : all.split(" ")) { int k = x.indexOf('='); WORDS.put(x.substring(0, k).replace('_', ' '), Integer.parseInt(x.substring(k + 1))); } }
     static {
         words("a=1 an=1 one=1 two=2 three=3 four=4 five=5 six=6 seven=7 eight=8 nine=9 ten=10 eleven=11 twelve=12 fifteen=15 twenty=20 thirty=30 forty=40 fifty=50 sixty=60 ninety=90 a_couple_of=2 a_couple=2 a_few=3 twenty-five=25 twenty_five=25 forty-five=45 forty_five=45");
+        words("bir=1 iki=2 üç=3 dört=4 beş=5 altı=6 yedi=7 sekiz=8 dokuz=9 on=10 yirmi=20 otuz=30 kırk=40 elli=50 altmış=60");
         words("한=1 두=2 세=3 네=4 다섯=5 여섯=6 일곱=7 여덟=8 아홉=9 열=10 열한=11 열두=12 열다섯=15 스무=20");
     }
     /** -1 when it is no number. */
@@ -107,11 +108,11 @@ final class When {
     private static char unit(String u) {
         if (u == null) return 'm';
         u = u.trim();
-        if (u.matches("小時|鐘頭|小時鐘|h|hr|hrs|hours?|時間|시간")) return 'h';
-        if (u.matches("秒鐘?|s|secs?|seconds?|초")) return 's';
-        if (u.matches("天|日|days?|일")) return 'd';
-        if (u.matches("週|星期|禮拜|weeks?|週間|주|주일")) return 'w';
-        if (u.matches("個?月|months?|[かヶケカ]月|달|개월")) return 'M';
+        if (u.matches("小時|鐘頭|小時鐘|h|hr|hrs|hours?|時間|시간|saat|sa")) return 'h';
+        if (u.matches("秒鐘?|s|secs?|seconds?|초|saniye|sn")) return 's';
+        if (u.matches("天|日|days?|일|gün")) return 'd';
+        if (u.matches("週|星期|禮拜|weeks?|週間|주|주일|hafta")) return 'w';
+        if (u.matches("個?月|months?|[かヶケカ]月|달|개월|ay")) return 'M';
         return 'm';
     }
 
@@ -282,6 +283,26 @@ final class When {
         }),
         new Rule('P', "(?<p>새벽|아침(?!밥)|오전|점심(?!밥)|낮(?!잠)|오후|저녁(?!밥)|한밤중|밤)(?:에)?", (m, s, t) -> part(s, koPart(g(m, "p")))));
 
+    // ------------------------------------------------------------ Turkish
+
+    private static final String TR_N = "(?:\\d+(?:[.,]\\d+)?|bir|iki|üç|dört|beş|altı|yedi|sekiz|dokuz|on|yirmi|otuz|kırk|elli|altmış)";
+    private static final Pattern TR_HINT = Pattern.compile("\\b(?:dakika|dk|saniye|sn|saat|sa|gün|hafta|sonra|yarın|bugün|sabah|öğle|akşam|gece|yarım|her\\s+gün|her\\s+saat|her\\s+hafta)\\b");
+    private static int trPart(String p) { return p.startsWith("sabah") ? MORNING : p.startsWith("öğle") ? NOON : p.startsWith("akşam") ? EVENING : NIGHT; }
+    private static final List<Rule> TR = Arrays.asList(
+        new Rule('E', "\\bher\\s+(?:(?<n>" + TR_N + ")\\s+)?(?<u>saat|dakika|dk|saniye|sn)(?:te|de|da|ta)?(?:\\s+bir)?\\b", (m, s, t) -> every(s, INTERVAL) && length(s, g(m, "n") == null ? 1 : number(g(m, "n").replace(',', '.')), false, g(m, "u"), 0, null)),
+        new Rule('R', "\\bher\\s+gün\\b", (m, s, t) -> every(s, DAILY)),
+        new Rule('R', "\\bher\\s+hafta\\b", (m, s, t) -> every(s, WEEKLY)),
+        new Rule('L', "\\b(?:(?<half>yarım)\\s+(?<hu>saat|dakika)|(?<n>" + TR_N + ")\\s*(?<u>saat|sa|dakika|dk|saniye|sn|gün|hafta|ay)(?:\\s+(?<n2>" + TR_N + ")\\s*(?<u2>dakika|dk|saniye|sn))?)\\s*(?<a>sonra|içinde)?\\b", (m, s, t) -> {
+            s.bare = g(m, "a") == null;
+            if (g(m, "half") != null) return length(s, 0, true, g(m, "hu"), 0, null);
+            String u = g(m, "u");
+            if (s.bare && u.matches("gün|hafta|ay")) return false;
+            return length(s, number(g(m, "n").replace(',', '.')), false, u, g(m, "n2") == null ? 0 : number(g(m, "n2").replace(',', '.')), g(m, "u2"));
+        }),
+        new Rule('D', "\\b(?<w>bugün|yarın|öbür\\s*gün)\\b", (m, s, t) -> { String w = g(m, "w"); return day(s, OFFSET, w.equals("bugün") ? 0 : w.equals("yarın") ? 1 : 2, 0); }),
+        new Rule('T', "\\b(?:saat\\s+)?(?<h>\\d{1,2})[:.](?<m2>\\d{2})(?:'?(?:de|da|te|ta|ye|ya))?\\b|\\bsaat\\s+(?<h2>\\d{1,2})(?:'?(?:de|da|te|ta|ye|ya))?\\b", (m, s, t) -> g(m, "h") != null ? time(s, g(m, "h"), g(m, "m2"), true) : time(s, g(m, "h2"), null, false)),
+        new Rule('P', "\\b(?<p>sabah|öğle(?:n)?|akşam|gece)(?:leyin|ları|leri|de|da|te|ta)?\\b", (m, s, t) -> part(s, trPart(g(m, "p")))));
+
     // ------------------------------------------------------------ finding
 
     /** Digits, letters, colon and space of the full-width kind become ordinary ones; the text keeps its length. */
@@ -307,7 +328,7 @@ final class When {
      */
     static When find(String text, String lang, long now, boolean timer, boolean wake) {
         String s = plain(text, lang);
-        List<Rule> rules = lang.equals("en") ? EN : lang.equals("ja") ? JA : lang.equals("ko") ? KO : ZH;
+        List<Rule> rules = lang.equals("tr") || (lang.equals("en") && TR_HINT.matcher(s).find()) ? TR : lang.equals("en") ? EN : lang.equals("ja") ? JA : lang.equals("ko") ? KO : ZH;
         List<Piece> all = new ArrayList<Piece>();
         for (Rule r : rules) {
             Matcher m = r.p.matcher(s);
