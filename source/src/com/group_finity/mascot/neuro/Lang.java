@@ -28,10 +28,10 @@ import java.util.regex.Pattern;
  */
 public final class Lang {
     private static final Logger log = Logger.getLogger(Lang.class.getName());
-    static final String[] ALL = {"en", "zh-TW", "zh-CN", "ja", "ko", "tr"};
-    static final String[] NAMES = {"English", "繁體中文", "简体中文", "日本語", "한국어", "Türkçe"};
+    static final String[] ALL = {"en", "zh-TW", "zh-CN", "ja", "ko"};
+    static final String[] NAMES = {"English", "繁體中文", "简体中文", "日本語", "한국어"};
     /** Columns of conf/neuro_translations.tsv and ui.tsv after the Taiwan one. */
-    private static final List<String> COLUMN = Arrays.asList("en", "ja", "ko", "zh-CN", "tr");
+    private static final List<String> COLUMN = Arrays.asList("en", "ja", "ko", "zh-CN");
 
     private Lang() {}
 
@@ -90,7 +90,7 @@ public final class Lang {
                 if (v == null) {
                     m.put(key, v = new String[COLUMN.size()]);
                     if (!m.containsKey("\t" + p[1].trim())) m.put("\t" + p[1].trim(), v);
-                    all.add(new String[]{p[0].trim(), p[1].trim(), null, null, null, null, null});
+                    all.add(new String[]{p[0].trim(), p[1].trim(), null, null, null, null});
                 }
                 for (int i = 0; i < v.length && i + 2 < p.length; i++) if (!p[i + 2].trim().isEmpty()) v[i] = p[i + 2].trim();
             }
@@ -167,7 +167,7 @@ public final class Lang {
             String w = gap.apply(m.group(1), lang);
             b.append(s, at, m.start());
             if (zh && !w.isEmpty() && b.length() > 0 && HAN.matcher(b.substring(b.length() - 1)).matches() && w.substring(0, 1).matches("[A-Za-z0-9]")) b.append(' ');
-            if ((lang.equals("en") || lang.equals("tr")) && !w.isEmpty() && b.toString().matches("(?s)(?:|.*[.!?]\\s+)\"?")) w = w.substring(0, 1).toUpperCase(lang.equals("tr") ? new Locale("tr", "TR") : Locale.ROOT) + w.substring(1);
+            if (lang.equals("en") && !w.isEmpty() && b.toString().matches("(?s)(?:|.*[.!?]\\s+)\"?")) w = Character.toUpperCase(w.charAt(0)) + w.substring(1);
             b.append(w);
             at = m.end();
             if (zh && !w.isEmpty() && at < s.length() && HAN.matcher(s.substring(at, at + 1)).matches() && w.substring(w.length() - 1).matches("[A-Za-z0-9]")) b.append(' ');
@@ -184,7 +184,7 @@ public final class Lang {
 
     // ------------------------------------------------------------ which language is that?
 
-    private static final Pattern HAN = Pattern.compile("[\\u4e00-\\u9fff]"), KANA = Pattern.compile("[\\u3041-\\u30ff]"), HANGUL = Pattern.compile("[\\uac00-\\ud7a3\\u3131-\\u318e]"), LATIN = Pattern.compile("[A-Za-zçÇğĞıİöÖşŞüÜ]"), TR_CHAR = Pattern.compile("[çÇğĞıİöÖşŞüÜ]");
+    private static final Pattern HAN = Pattern.compile("[\\u4e00-\\u9fff]"), KANA = Pattern.compile("[\\u3041-\\u30ff]"), HANGUL = Pattern.compile("[\\uac00-\\ud7a3\\u3131-\\u318e]"), LATIN = Pattern.compile("[A-Za-z]");
     static int count(Pattern p, String s) { int n = 0; Matcher m = p.matcher(s); while (m.find()) n++; return n; }
     static int han(String s) { return count(HAN, s); }
 
@@ -194,7 +194,7 @@ public final class Lang {
     /** Is this line already in that language? (「……」 is in every one.) */
     static boolean written(String s, String lang) {
         boolean han = HAN.matcher(s).find(), kana = KANA.matcher(s).find(), hangul = HANGUL.matcher(s).find();
-        if (!han && !kana && !hangul) return lang.equals("en") ? !TR_CHAR.matcher(s).find() : lang.equals("tr") ? true : !LATIN.matcher(s).find();
+        if (!han && !kana && !hangul) return lang.equals("en") || !LATIN.matcher(s).find();
         return lang.equals("ja") ? kana : lang.equals("ko") ? hangul && !kana : lang.equals("zh-TW") && han && !kana && !hangul;
     }
 
@@ -213,7 +213,7 @@ public final class Lang {
     /** The k lines most like this one with their translation, the best one last: the small model translates like its examples. */
     static List<String[]> like(String set, String text, String from, String to, int k) {
         final int a = from.equals("zh-TW") ? 1 : COLUMN.indexOf(from) + 2, b = to.equals("zh-TW") ? 1 : COLUMN.indexOf(to) + 2;
-        boolean latin = from.equals("en") || from.equals("tr");
+        boolean latin = from.equals("en");
         set = Brain.base(set);
         Set<String> q = grams(text, latin);
         List<Object[]> found = new ArrayList<Object[]>();
@@ -236,7 +236,7 @@ public final class Lang {
     private static final Set<String> SMALL = new HashSet<String>(Arrays.asList("the a an is are it to of and in you i my your me that this on so".split(" ")));
     private static Set<String> grams(String s, boolean latin) {
         Set<String> r = new HashSet<String>();
-        if (latin) { for (String w : s.toLowerCase(Locale.ROOT).split("[^a-zçğıöşü']+")) if (!w.isEmpty() && !SMALL.contains(w)) r.add(w); return r; }
+        if (latin) { for (String w : s.toLowerCase(Locale.ROOT).split("[^a-z']+")) if (!w.isEmpty() && !SMALL.contains(w)) r.add(w); return r; }
         s = s.replaceAll("[^\\u3041-\\u30ff\\u4e00-\\u9fff\\uac00-\\ud7a3A-Za-z]", "");
         for (int i = 0; i + 1 < s.length(); i++) r.add(s.substring(i, i + 2));
         return r;
@@ -281,15 +281,13 @@ public final class Lang {
     static String t(String s, String lang) {
         if (s == null || s.isEmpty() || lang.equals("zh-TW") || s.matches("(?s)[A-Za-z]:\\\\.*")) return s;      // where a file is stays as it is
         int c = COLUMN.indexOf(lang);
-        if (c < 0) return s;
         String[] v = words().get(s);
-        if (v != null && c < v.length && v[c] != null && !v[c].isEmpty()) return v[c];
+        if (v != null) return v[c];
         if (han(s) == 0) return s;
         for (Object[] p : patterns) {
             Matcher m = ((Pattern) p[0]).matcher(s);
             if (!m.matches()) continue;
-            String[] pv = (String[]) p[1];
-            String r = c < pv.length && pv[c] != null && !pv[c].isEmpty() ? pv[c] : pv[0];
+            String r = ((String[]) p[1])[c];
             for (int i = m.groupCount(); i > 0; i--) r = r.replace("{" + (i - 1) + "}", t(m.group(i), lang));
             return r;
         }

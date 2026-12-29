@@ -71,6 +71,33 @@ final class Score {
         return new javax.sound.sampled.AudioInputStream(new java.io.ByteArrayInputStream(sound), new javax.sound.sampled.AudioFormat(rate, 16, 1, true, false), sound.length / 2);
     }
 
+    /** The whole song as a .wav, as good as it is. */
+    static void plain(File f, File to) throws IOException {
+        try {
+            READER.submit(() -> {
+                int[] r = {0}; long[] n = {0};
+                try (java.io.RandomAccessFile w = new java.io.RandomAccessFile(to, "rw"); java.nio.channels.FileChannel ch = w.getChannel()) {
+                    w.setLength(0);
+                    java.nio.ByteBuffer b = java.nio.ByteBuffer.allocate(1 << 18).order(java.nio.ByteOrder.LITTLE_ENDIAN);
+                    b.position(44);
+                    decode(f, x -> r[0] = x, (a, c) -> {
+                        if (!b.hasRemaining()) { b.flip(); while (b.hasRemaining()) ch.write(b); b.clear(); }
+                        b.putShort((short) a).putShort((short) c);
+                        if (++n[0] > 3600L * 48000) throw new IOException("too long");
+                    });
+                    if (n[0] == 0) throw new IOException("nothing in it");
+                    b.flip(); while (b.hasRemaining()) ch.write(b);
+                    int bytes = (int) (n[0] * 4);
+                    b.clear();
+                    b.put("RIFF".getBytes("US-ASCII")).putInt(36 + bytes).put("WAVEfmt ".getBytes("US-ASCII")).putInt(16).putShort((short) 1).putShort((short) 2).putInt(r[0]).putInt(r[0] * 4).putShort((short) 4).putShort((short) 16)
+                        .put("data".getBytes("US-ASCII")).putInt(bytes).flip();
+                    while (b.hasRemaining()) ch.write(b, b.position());
+                }
+                return null;
+            }).get(90, java.util.concurrent.TimeUnit.SECONDS);
+        } catch (Exception e) { throw new IOException(f.getName(), e); }
+    }
+
     private interface Rate { void is(int rate); }
     private interface Frame { void at(int l, int r) throws IOException; }
 
@@ -90,7 +117,7 @@ final class Score {
             ok(call(type, 24, id("f7e34c9a-42e8-4714-b74b-cb29d72c35e5"), id("00000001-0000-0010-8000-00AA00389B71")), "pcm");
             int audio = 0xFFFFFFFD;
             ok(call(reader, 7, audio, null, type), "decoder");
-            int ch = 0;
+            int ch = 0, bits = 16;
             Memory flags = new Memory(8), size = new Memory(8);
             PointerByReference sample = new PointerByReference(), buffer = new PointerByReference(), bytes = new PointerByReference();
             while (true) {
@@ -104,14 +131,16 @@ final class Score {
                         Memory n = new Memory(8);
                         ok(call(now, 7, id("5faeeae7-0290-4c31-9e8a-c534f68d9dba"), n), "rate"); int rate = n.getInt(0);
                         ok(call(now, 7, id("37e48bf5-645e-4c5b-89de-ada9e29b696a"), n), "channels"); int c = Math.max(1, n.getInt(0));
-                        ok(call(now, 7, id("f2deb57f-40fa-4764-aa33-ed4f2d1ff669"), n), "bits"); if (n.getInt(0) != 16) throw new IOException("bits " + n.getInt(0));
+                        ok(call(now, 7, id("f2deb57f-40fa-4764-aa33-ed4f2d1ff669"), n), "bits"); bits = n.getInt(0); if (bits != 16 && bits != 24) throw new IOException("bits " + bits);
                         ch = c; start.is(rate);
                     }
                     ok(call(p, 41, buffer), "buffer");
                     Pointer b = buffer.getValue();
                     try {
                         ok(call(b, 3, bytes, null, size), "lock");
-                        short[] x = bytes.getValue().getShortArray(0, size.getInt(0) / 2);
+                        short[] x;
+                        if (bits == 16) x = bytes.getValue().getShortArray(0, size.getInt(0) / 2);
+                        else { byte[] y = bytes.getValue().getByteArray(0, size.getInt(0)); x = new short[y.length / 3]; for (int i = 0; i < x.length; i++) x[i] = (short) (y[3 * i + 1] & 255 | y[3 * i + 2] << 8); }      // flac: the upper two of three bytes
                         call(b, 4);
                         for (int i = 0; i + ch <= x.length; i += ch) {
                             int l = x[i];

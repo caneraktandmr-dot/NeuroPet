@@ -13,9 +13,13 @@ public final class Ollama {
 
     private Ollama() {}
 
+    /** Another model than the one that came with the pet was chosen, and the user's own Ollama has it: that one is asked then. */
+    private static volatile boolean away = false;
+    private static String chatBase() { return away && bundled() ? typed() : base(); }
+    private static String typed() { String u = NeuroCfg.get("LlmUrl").trim(); return u.endsWith("/") ? u.substring(0, u.length() - 1) : u; }
     static String base() {
         if (bundled()) return "http://127.0.0.1:" + OWN_PORT;
-        String u = NeuroCfg.get("LlmUrl"); return u.endsWith("/") ? u.substring(0, u.length() - 1) : u;
+        return typed();
     }
 
     // ------------------------------------------------------------ the one that came with the pet
@@ -28,7 +32,7 @@ public final class Ollama {
     private static volatile boolean shortOfMemory = false;
 
     /** ./ai/ollama.exe is there, and no other address was entered in the settings. */
-    static boolean bundled() { return NeuroCfg.get("LlmUrl").equals(NeuroCfg.DEFAULTS.get("LlmUrl")) && Own.file("ai/ollama.exe").isFile(); }
+    static boolean bundled() { return typed().equals(NeuroCfg.DEFAULTS.get("LlmUrl")) && Own.file("ai/ollama.exe").isFile(); }
 
     /** Starts it if it is there and not running; it takes a second or two until it answers. Not on the event thread. */
     static synchronized void startOwn() {
@@ -77,7 +81,10 @@ public final class Ollama {
             String model = NeuroCfg.get("LlmModel");
             String m0 = model.contains(":") ? model : model + ":latest";
             boolean there = r.code == 200 && (r.text().contains("\"" + model + "\"") || r.text().contains("\"" + m0 + "\""));
-            shortOfMemory = there && bundled() && LiveVoice.freeMB() < OWN_MB && !loaded();      // a small PC: rather the library than a PC that stands still
+            boolean other = false;
+            if (!there && bundled()) try { other = mentions(Http.request("GET", typed() + "/api/tags", null, 800, 1500).text(), model); } catch (Throwable t) { }
+            away = other; there |= other;
+            shortOfMemory = there && !other && bundled() && LiveVoice.freeMB() < OWN_MB && !loaded();      // a small PC: rather the library than a PC that stands still
             available = there && !shortOfMemory;
         } catch (Throwable t) {
             available = false;
@@ -151,7 +158,9 @@ public final class Ollama {
     }
 
     /** One answer about a picture; null on any problem. */
-    public static String vision(String system, String prompt, String imageB64, int maxTokens) {
+    public static String vision(String system, String prompt, String imageB64, int maxTokens) { return vision(system, prompt, imageB64, maxTokens, "你"); }
+    /** {@code first}: the word the answer starts with (it speaks to the user). */
+    static String vision(String system, String prompt, String imageB64, int maxTokens, String first) {
         try {
             if (visionMock != null) return visionMock.apply(prompt, imageB64);
             StringBuilder b = new StringBuilder("{");
@@ -161,19 +170,19 @@ public final class Ollama {
             b.append(",\"images\":[\"").append(imageB64).append("\"]}");
             // qwen3-vl thinks aloud although it is told not to, and has no words left for the answer: it is told that it has thought already, and gets the first word (it speaks to the user), else it goes round in circles
             boolean led = model.startsWith("qwen3");
-            if (led) b.append(",{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n你\"}");
+            if (led) b.append(",{\"role\":\"assistant\",\"content\":\"<think>\\n\\n</think>\\n\\n" + first + "\"}");
             b.append("],\"stream\":false");
             b.append(",\"keep_alive\":").append(Http.q(NeuroCfg.get("VisionKeepAlive")));
             b.append(",\"options\":{\"temperature\":0.7,\"num_predict\":").append(maxTokens);
             if (!NeuroCfg.on("VisionUseGpu")) b.append(",\"num_gpu\":0");
             b.append("}}");
-            Http.Resp r = think("/api/chat", b.toString(), 150000);
+            Http.Resp r = think(base(), "/api/chat", b.toString(), 150000);
             if (r.code != 200) { log.fine("vision http " + r.code + " " + r.text()); return null; }
             String s = finished(r.text(), "content");
             if (s == null || !led) return s;
             int end = s.indexOf("</think>");
             s = (end >= 0 ? s.substring(0, end) : s).trim();
-            return s.isEmpty() ? null : s.startsWith("你") ? s : "你" + s;
+            return s.isEmpty() ? null : s.startsWith(first) ? s : first + (first.equals("你") || s.matches("(?s)['\u2019].*") ? "" : " ") + s;
         } catch (Throwable t) {
             log.log(Level.FINE, "vision failed", t);
             return null;
@@ -196,7 +205,7 @@ public final class Ollama {
             b.append(",\"num_predict\":").append(maxTokens);
             if (!NeuroCfg.on("LlmUseGpu")) b.append(",\"num_gpu\":0");
             b.append("}}");
-            Http.Resp r = think("/api/generate", b.toString(), 60000);
+            Http.Resp r = think(chatBase(), "/api/generate", b.toString(), 60000);
             if (r.code != 200) { log.fine("ollama http " + r.code + " " + r.text()); return null; }
             return json ? Http.str(r.text(), "response") : finished(r.text(), "response");
         } catch (Throwable t) {
@@ -207,9 +216,9 @@ public final class Ollama {
     }
 
     /** A request that makes the model work (its load is not "the PC is busy"). */
-    private static Http.Resp think(String path, String body, int limit) throws Exception {
+    private static Http.Resp think(String base, String path, String body, int limit) throws Exception {
         Perf.own(true);
-        try { return Http.request("POST", base() + path, body, 1500, limit); } finally { Perf.own(false); }
+        try { return Http.request("POST", base + path, body, 1500, limit); } finally { Perf.own(false); }
     }
 
     /** The answer; when the model reached its limit in the middle of a sentence, without that rest. */
@@ -241,7 +250,7 @@ public final class Ollama {
     public static boolean loaded() {
         if (mock != null || Online.on()) return true;
         try {
-            Http.Resp r = Http.request("GET", base() + "/api/ps", null, 500, 1000);
+            Http.Resp r = Http.request("GET", chatBase() + "/api/ps", null, 500, 1000);
             return r.code == 200 && mentions(r.text(), NeuroCfg.get("LlmModel"));
         } catch (Throwable t) { return false; }
     }
@@ -252,7 +261,7 @@ public final class Ollama {
         Thread t = new Thread(() -> {
             try {
                 if (!available() || loaded()) return;
-                think("/api/generate", "{\"model\":" + Http.q(NeuroCfg.get("LlmModel")) + ",\"keep_alive\":" + Http.q(NeuroCfg.get("LlmKeepAlive"))
+                think(chatBase(), "/api/generate", "{\"model\":" + Http.q(NeuroCfg.get("LlmModel")) + ",\"keep_alive\":" + Http.q(NeuroCfg.get("LlmKeepAlive"))
                     + (NeuroCfg.on("LlmUseGpu") ? "" : ",\"options\":{\"num_gpu\":0}") + "}", 60000);
             } catch (Throwable e) { log.log(Level.FINE, "ollama warm-up", e); }
         }, "NeuroWarmUp");
@@ -279,7 +288,7 @@ public final class Ollama {
             b.append(",\"options\":{\"temperature\":").append(temperature).append(",\"num_predict\":").append(maxTokens);
             if (!NeuroCfg.on("LlmUseGpu")) b.append(",\"num_gpu\":0");
             b.append("}}");
-            Http.Resp r = think("/api/chat", b.toString(), 60000);
+            Http.Resp r = think(chatBase(), "/api/chat", b.toString(), 60000);
             if (r.code != 200) { log.fine("ollama chat http " + r.code + " " + r.text()); return null; }
             return finished(r.text(), "content");
         } catch (Throwable t) {

@@ -85,7 +85,7 @@ final class Photo {
             BufferedImage im = compose(cast, s);
             File out = file();
             ImageIO.write(im, "png", out);
-            last = out;
+            last = out; Diary.count("photo");
             tell("taken " + im.getWidth() + "x" + im.getHeight());
             if (!noCards) done(im, out, first);
             Brain.sayCategory(first, "photo.done", true);
@@ -110,6 +110,7 @@ final class Photo {
             BufferedImage p = ImageIO.read(new File("ui/photo/" + who + "_" + (char) ('a' + e.getValue().pose) + ".png"));
             int x = W / 2 + (int) Math.round((e.getKey().getAnchor().x - mid) / s * BIG), w = p.getWidth(), y = floor - p.getHeight();          // the feet are at the bottom, in the middle
             if (e.getValue().right) g.drawImage(p, x + w / 2, y, -w, p.getHeight(), null); else g.drawImage(p, x - w / 2, y, null);
+            if (!Wear.now().isEmpty()) Wear.draw(g, who + "/photo_" + (char) ('a' + e.getValue().pose) + "06", e.getValue().right, w, BIG, x - w / 2, y, Wear.now());
         }
         g.dispose();
         int x0 = W, y0 = H, x1 = 0, y1 = 0; int[] px = im.getRGB(0, 0, W, H, null, 0, W);
@@ -118,7 +119,14 @@ final class Photo {
         g = o.createGraphics(); g.drawImage(im, EDGE - x0, EDGE - y0, null); g.dispose();
         return o;
     }
-    private static File file() {
+    /** The big picture of a pose (0..2) with what they wear now, and a little room above for a hat. */
+    static BufferedImage pose(String who, int k) {
+        try {
+            char c = (char) ('a' + k % POSES); BufferedImage p = ImageIO.read(new File("ui/photo/" + who + "_" + c + ".png")), o = new BufferedImage(p.getWidth(), p.getHeight() + 40, BufferedImage.TYPE_INT_ARGB); Graphics2D g = o.createGraphics(); g.drawImage(p, 0, 40, null);
+            if (!Wear.now().isEmpty()) Wear.draw(g, who + "/photo_" + c + "06", false, p.getWidth(), BIG, 0, 40, Wear.now()); g.dispose(); return o;
+        } catch (Exception e) { log.log(Level.WARNING, "pose", e); return new BufferedImage(8, 8, BufferedImage.TYPE_INT_ARGB); }
+    }
+    static File file() {
         folder.mkdirs();
         String n = new java.text.SimpleDateFormat("yyyy-MM-dd_HH-mm-ss").format(new java.util.Date());
         File f = new File(folder, n + ".png");
@@ -128,30 +136,32 @@ final class Photo {
 
     // ------------------------------------------------------------ afterwards
 
-    private static void done(BufferedImage im, final File f, Mascot m) {
-        double k = Math.min(230.0 / im.getWidth(), 130.0 / im.getHeight()); int w = (int) (im.getWidth() * k), h = (int) (im.getHeight() * k);
+    private static void done(BufferedImage im, final File f, Mascot m) { done(im, f, m, "拍好了", "背景是透明的，可以直接貼去別的地方"); }
+    static void done(BufferedImage im, final File f, Mascot m, String title, String text) { done(im, f, m, title, text + "。" + DRAG, 130, 20000); }
+    static final String DRAG = "圖可以直接拖到聊天視窗裡";
+    /** {@code high}: at most so many pixels of the picture are shown. */
+    static Toast done(BufferedImage im, final File f, Mascot m, String title, String text, int high, long stays) {
+        title = Lang.t(title).replace("{n}", "" + Diary.nth()); StringBuilder words = new StringBuilder(); for (String x : text.split("。")) words.append(words.length() == 0 ? "" : Lang.menu().matches("en|ko") ? ". " : "。").append(Lang.t(x));
+        double k = Math.min(230.0 / im.getWidth(), (double) high / im.getHeight()); int w = (int) (im.getWidth() * k), h = (int) (im.getHeight() * k);
         BufferedImage half = im;
         while (half.getWidth() > w * 2) { BufferedImage o = new BufferedImage(half.getWidth() / 2, half.getHeight() / 2, BufferedImage.TYPE_INT_ARGB); Graphics2D g = o.createGraphics(); g.setRenderingHint(RenderingHints.KEY_INTERPOLATION, RenderingHints.VALUE_INTERPOLATION_BILINEAR); g.drawImage(half, 0, 0, o.getWidth(), o.getHeight(), null); g.dispose(); half = o; }
         BufferedImage s = new BufferedImage(w, h, BufferedImage.TYPE_INT_ARGB); Graphics2D g = s.createGraphics(); UiArt.quality(g); g.drawImage(half, 0, 0, w, h, null); g.dispose();
         final Toast[] t = new Toast[1];
-        t[0] = Toast.card(NeuroUi.face(m), "拍好了", Lang.t("背景是透明的，可以直接貼去別的地方"), null, NeuroSettings.ACCENT, new String[]{"複製", "打開資料夾", "好"}, s, b -> {
+        t[0] = Toast.card(NeuroUi.face(m), title, words.toString(), null, NeuroSettings.ACCENT, new String[]{"複製", "打開資料夾", "好"}, s, b -> {
             t[0].shut();
             if (b == 0) copy(f); else if (b == 1) open(f);
         });
-        card = t[0];
-        Brain.later(20000, () -> t[0].shut());
+        card = t[0]; t[0].file = f;
+        t[0].shutIn(stays);
+        return t[0];
     }
     /** As a file: programs that take pictures keep the transparent background that way. */
     static void copy(final File f) {
-        final List<File> l = java.util.Collections.singletonList(f.getAbsoluteFile());
         try {
-            java.awt.Toolkit.getDefaultToolkit().getSystemClipboard().setContents(new java.awt.datatransfer.Transferable() {
-                @Override public java.awt.datatransfer.DataFlavor[] getTransferDataFlavors() { return new java.awt.datatransfer.DataFlavor[]{java.awt.datatransfer.DataFlavor.javaFileListFlavor}; }
-                @Override public boolean isDataFlavorSupported(java.awt.datatransfer.DataFlavor d) { return d.equals(java.awt.datatransfer.DataFlavor.javaFileListFlavor); }
-                @Override public Object getTransferData(java.awt.datatransfer.DataFlavor d) { return l; }
-            }, null);
+            java.awt.Toolkit.getDefaultToolkit().getSystemClipboard().setContents(new Toast.Carried(f), null);
         } catch (Throwable t) { log.log(Level.WARNING, "copy", t); }
     }
+    static void folder() { folder.mkdirs(); try { new ProcessBuilder("explorer.exe", folder.getAbsolutePath()).start(); } catch (Exception e) { log.log(Level.WARNING, "open", e); } }
     private static void open(File f) { try { new ProcessBuilder("explorer.exe", "/select," + f.getAbsolutePath()).start(); } catch (Exception e) { log.log(Level.WARNING, "open", e); } }
 
     // ------------------------------------------------------------ what one sees of the camera: four corners round them, and the flash

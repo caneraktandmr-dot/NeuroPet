@@ -20,6 +20,7 @@ public final class NeuroCfg {
         DEFAULTS.put("MenuLanguage", "auto");            // auto = the language of Windows
         DEFAULTS.put("UpdateCheck", "true");             // asks twice a day whether there is a new version (see Updater); nothing is fetched without a click
         DEFAULTS.put("UpdateSkip", "");                  // the version the user does not want to hear about
+        DEFAULTS.put("NewsSeen", "");                    // the version whose news the user has read (see News)
         DEFAULTS.put("LanguageChosen", "false");         // the first start asks once
         // behaviour logic
         DEFAULTS.put("Life", "true");
@@ -120,6 +121,13 @@ public final class NeuroCfg {
         DEFAULTS.put("ShellSlide", "true");              // the turtle in its shell slides away when it is pushed
         DEFAULTS.put("HeadHop", "true");                 // the turtle jumps on their heads now and then
         DEFAULTS.put("Cookies", "true");
+        DEFAULTS.put("CookieBank", "true");              // who has won or stolen how many (conf/cookies.tsv, only here)
+        DEFAULTS.put("FileDrop", "true");                // files can be dropped on them; only the name is looked at
+        DEFAULTS.put("Replay", "true");                  // the last ten seconds as a GIF
+        DEFAULTS.put("Wear", "auto");                    // a hat or a scarf: auto (the holidays), none, or its name (Wear.ALL)
+        DEFAULTS.put("Diary", "true");                   // how often what happened today, and since when they are here (conf/diary.tsv, only here)
+        DEFAULTS.put("BedUrge", "true");                 // late at night they yawn and tell the user to go to bed
+        DEFAULTS.put("BedHour", "1");
         DEFAULTS.put("Lonely", "true");                 // now and then one of them dances all alone, until the other one comes
         DEFAULTS.put("Rps", "true");                    // now and then they play paper, scissors, stone by themselves
         DEFAULTS.put("KaraokeDelete", "false");          // a song from there is taken away again when it is over

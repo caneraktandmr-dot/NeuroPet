@@ -169,6 +169,12 @@ public final class Intent {
         if (HeadSeat.wish(in.text)) { in.type = "headhop"; in.sure = true; String h = When.half(in.text).toLowerCase(Locale.ROOT).replaceAll("烏龜|乌龟|vedal|tutel\\w*|turtle|兔兔|亀|カメ|거북이", " "); in.who = setAt(h, 0, h.length()); return in; }
         if (Rps.wish(in.text) != null) { in.type = "rps"; in.sure = true; String h = When.half(in.text).toLowerCase(Locale.ROOT); String who = setAt(h, 0, h.length()); if (who != null) in.who = who; return in; }                          // 「猜拳」
         if (Lonely.wish(in.text) != null) { in.type = "lonely"; in.sure = true; String h = When.half(in.text).toLowerCase(Locale.ROOT); String who = setAt(h, 0, h.length()); if (who != null) in.who = who; return in; }          // 「跳孤單的舞」
+        if (Replay.wish(in.text)) { in.type = "replay"; in.sure = true; return in; }                                            // 「錄下剛剛」
+        if (Bank.wish(in.text) != null) { in.type = "bank"; in.sure = true; return in; }                                        // 「誰最有錢」
+        if (Wear.wish(in.text) != null) { in.type = "wear"; in.sure = true; return in; }                                        // 「戴聖誕帽」
+        if (Bed.wish(in.text)) { in.type = "bed"; in.sure = true; return in; }                                                  // 「不要催我」
+        if (Diary.wish(in.text) != null) { in.type = "diary"; in.sure = true; return in; }                                      // 「今天的日記」, 「我們認識幾天了」
+        if (Snap.wish(in.text)) { in.type = "snap"; in.sure = true; return in; }                                                // 「跟截圖合照」
         if (Photo.wish(in.text)) { in.type = "photo"; in.sure = true; return in; }                                              // 「拍張合照」
         if (Cookie.wish(in.text) != null) { in.type = "cookie"; in.sure = true; String h = When.half(in.text).toLowerCase(Locale.ROOT); in.who = ALL.matcher(h).find() ? "all" : setAt(h, 0, h.length()); return in; }
         boolean focus = Focus.wish(in.text) != null;

@@ -224,7 +224,7 @@ public final class Brain {
             if (Ledges.under(m) != null) return "perch";
             if (!m.getEnvironment().getWorkArea().getBottomBorder().isOn(p)) return "window";
             if (b.startsWith("Sit") || b.endsWith("AndSit")) return "sit";
-            if (b.equals("LieDown") || b.contains("Sprawl")) return "lie";
+            if (b.equals("LieDown") || b.equals("Doze") || b.contains("Sprawl")) return "lie";
             if (b.startsWith("Walk") || b.startsWith("Run") || b.startsWith("Crawl")) return "walk";
         } catch (Throwable t) { log.log(Level.FINE, "state", t); }
         return "stand";
@@ -259,7 +259,7 @@ public final class Brain {
         try {
             if (m == null || m.isDragging() || NeuroExtras.isBusy(m) || Petting.isOn(m) || Songs.sings(m) || Ledges.travels(m) || Errand.pending(m) || Errand.awaited(m)) return false;
             String b = behaviorName(m);
-            return !protectedBehavior(b) && !b.equals("ChaseMouse") && !b.equals("Dance") && !b.equals("ShellSlide") && !b.equals("Snack") && !b.equals("Sing") && !b.equals("Ride") && !b.equals("Carry") && !b.equals("Want") && !b.equals("Rps") && !b.equals("Lonely") && !b.equals("Photo") && !b.equals("Listen");           // on its way to the mouse, dancing or singing: no other idea of its own in between
+            return !protectedBehavior(b) && !b.equals("ChaseMouse") && !b.equals("Dance") && !b.equals("ShellSlide") && !b.equals("Snack") && !b.equals("Sing") && !b.equals("Ride") && !b.equals("Carry") && !b.equals("Want") && !b.equals("Rps") && !b.equals("Lonely") && !b.equals("Photo") && !b.equals("Listen") && !b.equals("Doze") && !b.equals("Yawn");           // on its way to the mouse, dancing or singing: no other idea of its own in between
         } catch (Throwable t) { return false; }
     }
 
@@ -393,6 +393,10 @@ public final class Brain {
         try { HeadSeat.tick(now); } catch (Throwable t) { log.log(Level.FINE, "head", t); }
         try { Rps.tick(now); } catch (Throwable t) { log.log(Level.FINE, "rps", t); }
         try { Lonely.tick(now); } catch (Throwable t) { log.log(Level.FINE, "lonely", t); }
+        try { Bank.tick(now); } catch (Throwable t) { log.log(Level.FINE, "bank", t); }
+        try { Bed.tick(now); } catch (Throwable t) { log.log(Level.FINE, "bed", t); }
+        try { Diary.tick(now); } catch (Throwable t) { log.log(Level.FINE, "diary", t); }
+        try { Wear.tick(); } catch (Throwable t) { log.log(Level.FINE, "wear", t); }
         try { Focus.tick(now); } catch (Throwable t) { log.log(Level.FINE, "focus", t); }
         try { Clones.tick(now); } catch (Throwable t) { log.log(Level.FINE, "clones", t); }
         try { llmNotice(now); } catch (Throwable t) { log.log(Level.FINE, "llm notice", t); }
@@ -1028,7 +1032,7 @@ public final class Brain {
             touch(l);
             long now = System.currentTimeMillis();
             if (now - l.lastPat < 2500) return;              // one long rub counts again every 2.5 s
-            l.lastPat = now;
+            l.lastPat = now; Diary.count("pat");
             l.mood = Math.min(100, l.mood + 6);
             l.affinity = Math.min(100, l.affinity + 1);
             if (l.sulking()) l.sulkUntil -= 20000;
@@ -1179,7 +1183,7 @@ public final class Brain {
             if (m == null || text == null || text.trim().isEmpty()) return;
             if (!NeuroCfg.on("Speech") || left(m)) return;
             final Life l = life(m);
-            if (!force && System.currentTimeMillis() < l.cooldownUntil) return;
+            if (!force && (System.currentTimeMillis() < l.cooldownUntil || Bed.asleep(m))) return;
             ++l.gen;
             l.lastText = text;
             if (spoken != null) spoken.accept(m, text);
@@ -1593,6 +1597,8 @@ public final class Brain {
     public static volatile java.awt.Window talkWindow = null;
     /** Test hook: what happened during the last look ("vision", "titles", "template", "off", "secret"...). */
     public static volatile String lastLookPath = null;
+    /** Why there was no look at the picture: off, busy, none (not installed), failed (nothing usable came). */
+    static volatile String blind = null;
 
     /** 「我在幹嘛？」: peek at the desktop (screenshot for the picture model, else window titles) and answer in character. */
     static void look(Mascot sp, Intent in) {
@@ -1607,12 +1613,12 @@ public final class Brain {
         LiveVoice.can(set);                                            // gets it ready meanwhile, if it is not
         String line = null;
         String path = null;
-        if (!secret && NeuroCfg.on("ScreenLook") && !busy() && Ollama.visionAvailable()) {
+        blind = !NeuroCfg.on("ScreenLook") ? "off" : busy() ? "busy" : !Ollama.visionAvailable() ? "none" : "failed";
+        if (!secret && blind.equals("failed")) {
             String img = Desktop.screenshotBase64(1280, talkWindow);
             if (img != null) {
                 if (answerBy > 0) answerBy = Math.max(answerBy, System.currentTimeMillis() + 90000);      // without a graphics card half a minute
-                line = Ask.seen(set, Ollama.cleanLine(Ollama.vision(Ask.lookSystem(set) + " 你現在看得到主人電腦螢幕的截圖（畫面上的粉色小人是你們自己，不用提）。",
-                    "主人問你：「" + in.text + "」。看截圖，直接對主人說（用「你」稱呼主人）主人正在做什麼，要提到畫面上看到的東西（程式、網站、影片或遊戲的名字），用你的語氣回答，可以吐槽。", img, 120), 70), String.join(" ", titles));
+                line = Ask.eye(set, in.text, fg, titles, img);
                 if (line != null) { path = "vision"; if (!Online.titles()) Online.hide(line); }
             }
         }
@@ -1687,13 +1693,20 @@ public final class Brain {
         for (Mascot m : ts) { Life l = life(m); touch(l); l.affinity = Math.min(100, l.affinity + 0.5); l.cooldownUntil = 0; }
         Mascot speaker = ts.get(0);
         for (Mascot m : ts) if ("Neuron".equals(base(m.getImageSet()))) { speaker = m; break; }
-        String t = in.type;
+        final boolean sum = Ask.sum(in.text) && !"Tuteling".equals(base(speaker.getImageSet()));
+        String t = sum ? "chat" : in.type; if (in.text != null && !in.text.isEmpty()) Diary.count("talk");
         if (t.equals("remind")) { Reminders.command(in, speaker); return; }
         if (t.equals("focus")) { Focus.command(in, speaker); return; }
         if (t.equals("headhop")) { HeadSeat.command(in.who, null); return; }
         if (t.equals("rps")) { Rps.command(in, speaker); return; }
         if (t.equals("lonely")) { Lonely.command(in, speaker); return; }
         if (t.equals("photo")) { Photo.take(speaker); return; }
+        if (t.equals("snap")) { Snap.open(speaker); return; }
+        if (t.equals("diary")) { Diary.command(in, speaker); return; }
+        if (t.equals("replay")) { Replay.command(speaker); return; }
+        if (t.equals("bank")) { Bank.command(in, speaker); return; }
+        if (t.equals("wear")) { Wear.command(in, speaker); return; }
+        if (t.equals("bed")) { Bed.command(speaker); return; }
         if (t.equals("cookie")) { Cookie.command(in, speaker, in.who == null ? java.util.Collections.singletonList(speaker) : ts); return; }
         if (t.equals("memo")) { Memory.command(in, speaker); return; }
         if (t.equals("sing")) { singCommand(in, speaker); return; }
@@ -1730,7 +1743,8 @@ public final class Brain {
             return;
         }
         String written = null;                                         // without a model: what is written for just this question
-        if (!llm && (t.equals("chat") || t.equals("unknown")) && in.text != null && !"Tuteling".equals(base(speaker.getImageSet()))) {
+        if (sum) { Deque<String[]> h = history(base(speaker.getImageSet())); synchronized (h) { written = Ask.twentyOne(speaker.getImageSet(), new ArrayList<String[]>(h)); } }
+        else if (!llm && (t.equals("chat") || t.equals("unknown")) && in.text != null && !"Tuteling".equals(base(speaker.getImageSet()))) {
             String set = base(speaker.getImageSet());
             List<String[]> past;
             Deque<String[]> h = history(set);
@@ -1740,7 +1754,7 @@ public final class Brain {
         if (t.equals("chat") || written != null) {
             String line = written;
             String set = base(speaker.getImageSet());
-            if (llm && !"Tuteling".equals(set)) {
+            if (llm && written == null && !"Tuteling".equals(set)) {
                 List<String[]> past;
                 Deque<String[]> h = history(set);
                 synchronized (h) { past = new ArrayList<String[]>(h); }

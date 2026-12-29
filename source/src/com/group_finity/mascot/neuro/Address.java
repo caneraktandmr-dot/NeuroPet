@@ -15,12 +15,12 @@ final class Address {
     static final String[] NAMES = {"主人", "蜂群", "老大", "人類", "自訂"};
     static final int MOST = 16;
 
-    /** zh, en (in a sentence), en (to call somebody), ja Neuro, ja Evil, ko Neuro, ko Evil, tr (in a sentence), tr (to call somebody). */
+    /** zh, en (in a sentence), en (to call somebody), ja Neuro, ja Evil, ko Neuro, ko Evil. */
     private static final String[][] WORDS = {
-        {"主人", "our human", "human", "ご主人さま", "ご主人", "주인님", "주인", "insanımız", "insan"},
-        {"蜂群", "the swarm", "swarm", "スウォーム", "スウォーム", "스웜", "스웜", "sürü", "sürü"},
-        {"老大", "the boss", "boss", "ボス", "ボス", "보스", "보스", "patron", "patron"},
-        {"人類", "our human", "human", "人間さん", "人間", "인간님", "인간", "insanımız", "insan"}};
+        {"主人", "our human", "human", "ご主人さま", "ご主人", "주인님", "주인"},
+        {"蜂群", "the swarm", "swarm", "スウォーム", "スウォーム", "스웜", "스웜"},
+        {"老大", "the boss", "boss", "ボス", "ボス", "보스", "보스"},
+        {"人類", "our human", "human", "人間さん", "人間", "인간님", "인간"}};
 
     static String own() { String s = clean(NeuroCfg.get("AddressOwn")); return s; }
     static String clean(String s) { s = s == null ? "" : s.replaceAll("[\\p{Cntrl}{}「」『』\"<>|\\\\]", "").trim(); return s.length() > MOST ? s.substring(0, MOST).trim() : s; }
@@ -33,8 +33,6 @@ final class Address {
     private static final Pattern ZH = Pattern.compile("主人(?![公翁])"), JA = Pattern.compile("ご主人(さま|様)?"),
         EN_OUR = Pattern.compile("\\b([Oo])ur human\\b"),
         EN_CALL = Pattern.compile("(^|[,.!?…\"] ?|\\b(?:[Hh]ey|[Oo]kay|[Oo]h|[Hh]i|[Hh]ello|[Mm]orning|[Nn]ight) )([Hh])uman(?=[,.!?…]|$)"),
-        TR_OUR = Pattern.compile("\\b([İi])nsanımız\\b"),
-        TR_CALL = Pattern.compile("(^|[,.!?…\"] ?|\\b(?:[Hh]ey|[Tt]amam|[Oo]h|[Ss]elam|[Mm]erhaba|[Gg]ünaydın) )([İi])nsan(?=[,.!?…]|$)"),
         KO = Pattern.compile("주인(님)?(이랑|이야|이라|이여|이나|이|은|을|과|아|으로)?(?![가-힣])|주인(님)?(?!공)");
 
     /** {@code s} in {@code lang}, with the word the user has chosen. */
@@ -51,10 +49,6 @@ final class Address {
         if (lang.equals("en")) {
             s = put(EN_CALL, m -> m.group(1) + (mine ? own : big(w[2], m.group(2).equals("H"))), s);
             return put(EN_OUR, m -> mine ? own : big(w[1], m.group(1).equals("O")), s);
-        }
-        if (lang.equals("tr")) {
-            s = put(TR_CALL, m -> m.group(1) + (mine ? own : big(w[8], m.group(2).equals("İ"))), s);
-            return put(TR_OUR, m -> mine ? own : big(w[7], m.group(1).equals("İ")), s);
         }
         if (lang.equals("ja")) return put(JA, m -> mine ? own : m.group(1) != null ? w[3] : w[4], s);
         if (lang.equals("ko")) return put(KO, m -> { String to = mine ? own : m.group(1) != null || m.group(3) != null ? w[5] : w[6]; return to + particle(to, m.group(2)); }, s);
@@ -85,7 +79,7 @@ final class Address {
     /** 「叫我老大」: one of the words in the list, or null. */
     static String known(String said) {
         String s = S2T.convert(said).trim().toLowerCase(java.util.Locale.ROOT).replaceAll("^(?:the|your|my|our) ", "");
-        for (int i = 0; i < 4; i++) if (s.equals(NAMES[i]) || s.equals(WORDS[i][2]) || s.equals(WORDS[i][3]) || s.equals(WORDS[i][4]) || s.equals(WORDS[i][5]) || s.equals(WORDS[i][6]) || s.equals(WORDS[i][8]) || i == 0 && s.equals("master")) return KEYS[i];
+        for (int i = 0; i < 4; i++) if (s.equals(NAMES[i]) || s.equals(WORDS[i][2]) || s.equals(WORDS[i][3]) || s.equals(WORDS[i][4]) || s.equals(WORDS[i][5]) || s.equals(WORDS[i][6]) || i == 0 && s.equals("master")) return KEYS[i];
         return null;
     }
 
@@ -94,6 +88,6 @@ final class Address {
         String k = known(name);
         if (k == null) return name;
         String[] w = WORDS[Arrays.asList(KEYS).indexOf(k)];
-        return lang.startsWith("zh") ? lang.equals("zh-CN") ? T2S.convert(w[0]) : w[0] : lang.equals("ja") ? w[3] : lang.equals("ko") ? w[5] : lang.equals("tr") ? big(w[8], true) : big(w[2], true);
+        return lang.startsWith("zh") ? lang.equals("zh-CN") ? T2S.convert(w[0]) : w[0] : lang.equals("ja") ? w[3] : lang.equals("ko") ? w[5] : big(w[2], true);
     }
 }

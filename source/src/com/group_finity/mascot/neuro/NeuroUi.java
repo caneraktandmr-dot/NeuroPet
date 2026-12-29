@@ -33,7 +33,9 @@ public final class NeuroUi {
 
     /** The right-click menu: see MenuPanel. */
     public static void panel(javax.swing.JPopupMenu popup, Mascot m, List<JMenuItem> acts, List<JMenuItem> more, List<JMenuItem> away, JMenuItem pause) {
+        Replay.mark();
         List<JMenuItem> l = new ArrayList<JMenuItem>(more);
+        l.add(0, wear(m));
         l.add(0, gameModeItem()); l.add(1, tweenItem());
         if ("Tuteling".equals(Brain.base(m.getImageSet())) && HeadSeat.possible()) l.add(0, headItem());
         JMenuItem lang = new JMenuItem(Lang.menu().equals("en") ? "Language…" : Lang.t("語言") + " / Language…"); lang.addActionListener(e -> showSettings(NeuroSettings.LANGUAGE)); l.add(lang);
@@ -57,6 +59,7 @@ public final class NeuroUi {
             if (NeuroCfg.on("Cookies")) for (java.awt.Component c : cookies(m).getMenuComponents()) out.add((JComponent) c);
             JMenuItem sway = new JMenuItem("孤單的舞"); sway.setToolTipText("舉著雙手左右搖。另一個會走過來看，然後一起跳"); sway.addActionListener(e -> Lonely.ask(m, m)); out.add(sway);
             out.add(photo(m));
+            out.add(wear(m));
             out.add(game(m, who));
             if ("Tuteling".equals(who) && HeadSeat.possible()) out.add(headItem());
             JMenuItem shut = new JMenuItem("閉嘴");
@@ -81,6 +84,10 @@ public final class NeuroUi {
         JMenuItem c = new JMenuItem("給餅乾"); c.setToolTipText("掉下來一塊餅乾：可以用滑鼠拿起來餵，也可以從牠們手上偷回來。拿著的時候按右鍵，會在那裡再變出一塊"); c.addActionListener(e -> Cookie.give(m)); l.add(c);
         JMenuItem h = new JMenuItem("變出一堆餅乾"); h.setToolTipText("餅乾從空中掉下來，疊成一堆；再按一次會疊得更高。每一塊都可以拿起來"); h.addActionListener(e -> Cookie.pile(m, CookieHeap.POUR)); l.add(h);
         if (CookieHeap.any()) { JMenuItem x = new JMenuItem("收掉餅乾堆"); x.addActionListener(e -> Cookie.away(m)); l.add(x); }
+        if (Bank.on()) {
+            JMenuItem r = new JMenuItem("誰最有錢"); r.setToolTipText("猜拳贏的、偷來的餅乾都記在帳上"); r.addActionListener(e -> Bank.show(m)); l.add(r);
+            if (Bank.owed() > 0) { JMenuItem p = new JMenuItem(Lang.t("還給 Evil {n} 塊").replace("{n}", "" + Bank.owed())); p.addActionListener(e -> Bank.pay()); l.add(p); }
+        }
         return l;
     }
 
@@ -93,9 +100,23 @@ public final class NeuroUi {
     }
 
     /** 「拍照」 */
-    static JMenuItem photo(final Mascot m) {
-        JMenuItem snap = new JMenuItem("拍照"); snap.setToolTipText("牠們站在一起擺姿勢，存成一張背景透明的圖；你的桌面不會拍進去"); snap.addActionListener(e -> Photo.take(m));
-        return snap;
+    static javax.swing.JMenu photo(final Mascot m) {
+        javax.swing.JMenu l = new javax.swing.JMenu("拍照");
+        JMenuItem snap = new JMenuItem("拍合照"); snap.setToolTipText("牠們站在一起擺姿勢，存成一張背景透明的圖；你的桌面不會拍進去"); snap.addActionListener(e -> Photo.take(m)); l.add(snap);
+        if (Replay.on() && NeuroCfg.on("Smooth")) { JMenuItem r = new JMenuItem("錄下剛剛 10 秒"); r.setToolTipText("把牠們剛剛做的事存成一張會動的 GIF，背景透明；你的桌面不會錄進去"); r.addActionListener(e -> Replay.take(m)); l.add(r); }
+        JMenuItem s = new JMenuItem("跟截圖合照…"); s.setToolTipText("把牠們當貼紙貼到你的截圖上，例如遊戲畫面"); s.addActionListener(e -> Snap.open(m)); l.add(s);
+        if (Diary.on()) { JMenuItem d = new JMenuItem("今天的日記"); d.setToolTipText("今天摸了幾次頭、吃了幾塊餅乾、誰猜贏"); d.addActionListener(e -> Diary.show(m)); l.add(d); }
+        JMenuItem f = new JMenuItem("打開照片資料夾"); f.addActionListener(e -> Photo.folder()); l.add(f);
+        return l;
+    }
+
+    /** 「換裝」 */
+    static javax.swing.JMenu wear(final Mascot m) {
+        javax.swing.JMenu l = new javax.swing.JMenu("換裝"); String now = NeuroCfg.get("Wear"); if (now == null) now = "auto";
+        String[] keys = new String[Wear.ALL.length + 2], names = new String[keys.length]; keys[0] = "auto"; names[0] = "照節日自動"; keys[1] = "none"; names[1] = "不戴"; System.arraycopy(Wear.ALL, 0, keys, 2, Wear.ALL.length); System.arraycopy(Wear.NAMES, 0, names, 2, Wear.NAMES.length);
+        for (int i = 0; i < keys.length; i++) { final String k = keys[i]; javax.swing.JCheckBoxMenuItem c = new javax.swing.JCheckBoxMenuItem(names[i], k.equals(now)); c.addActionListener(e -> { if (l.getItemCount() > 0) for (int j = 0; j < l.getItemCount(); j++) l.getItem(j).setSelected(l.getItem(j) == c); Wear.chosen(k, m); }); l.add(c); }
+        l.setToolTipText("聖誕帽、圍巾這些小東西。照節日自動：聖誕節、跨年、過年、情人節、萬聖節、你的生日");
+        return l;
     }
 
     /** 「過一會兒叫我」: without typing anything. */
@@ -154,6 +175,9 @@ public final class NeuroUi {
             stop.addActionListener(e -> Songs.stop());
             l.add(stop);
             if (Playlist.more()) { JMenuItem next = new JMenuItem("下一首"); next.addActionListener(e -> Playlist.next(m)); l.add(next); }
+            final boolean same = Playlist.going() && Playlist.mode() == Playlist.ONE;
+            JMenuItem again = new JMenuItem(same ? "取消單曲循環" : "單曲循環"); again.setToolTipText("這首唱完再唱一次，一直唱到你說別唱了");
+            again.addActionListener(e -> { if (same) Playlist.mode(Playlist.OFF); else Playlist.repeat(); }); l.add(again);
             l.add(NeuroMenus.section("換一首"));
         }
         if (Karaoke.on()) {
@@ -220,7 +244,7 @@ public final class NeuroUi {
         n.put("quiet", "安靜 " + in.minutes + " 分鐘"); n.put("unquiet", "可以講話了"); n.put("come", "過來找滑鼠");
         n.put("play", "去玩" + (in.partner != null ? "（跟 " + nice(in.partner) + "）" : "")); n.put("hug", "抱抱"); n.put("throw", "丟 Tutel");
         n.put("sit", "坐下"); n.put("dance", "跳舞"); n.put("sing", "唱歌"); n.put("unsing", "別唱了"); n.put("sleep", "睡覺"); n.put("transform", "變身"); n.put("untransform", "變回來");
-        n.put("chat", "聊天"); n.put("talk", "兩個人聊天"); n.put("look", "偷看你在幹嘛"); n.put("doing", "說說自己在幹嘛"); n.put("clone", "變出分身"); n.put("unclone", "收回分身"); n.put("remind", "提醒"); n.put("rps", "猜拳"); n.put("lonely", "孤單的舞"); n.put("photo", "拍照"); n.put("memo", "記住你的事"); n.put("unknown", "聽不懂，亂做一通");
+        n.put("replay", "錄下剛剛"); n.put("bank", "餅乾存款"); n.put("wear", "換裝"); n.put("bed", "不催你睡"); n.put("chat", "聊天"); n.put("talk", "兩個人聊天"); n.put("look", "偷看你在幹嘛"); n.put("doing", "說說自己在幹嘛"); n.put("clone", "變出分身"); n.put("unclone", "收回分身"); n.put("remind", "提醒"); n.put("rps", "猜拳"); n.put("lonely", "孤單的舞"); n.put("photo", "拍照"); n.put("memo", "記住你的事"); n.put("unknown", "聽不懂，亂做一通");
         String w = "all".equals(in.who) ? "大家" : nice(in.who);
         return w + "：" + (n.containsKey(in.type) ? n.get(in.type) : in.type) + (in.source.equals("llm") ? "（小模型）" : "（關鍵字）");
     }

@@ -452,24 +452,22 @@ final class When {
     // ------------------------------------------------------------ saying it
 
     static final String[] ZH_WD = {"一", "二", "三", "四", "五", "六", "日"}, EN_WD = {"Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"},
-        EN_MO = {"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"},
-        TR_WD = {"Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"},
-        TR_MO = {"Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"};
+        EN_MO = {"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"};
 
     /** 「30 分鐘」, "an hour and 30 minutes". */
     static String span(long ms, String lang) {
         long sec = Math.round(ms / 1000.0), d = sec / 86400, h = sec % 86400 / 3600, m = sec % 3600 / 60, x = sec % 60;
         if (d > 0) { h = 0; m = 0; x = 0; } else if (h > 0) x = 0;
-        boolean en = lang.equals("en"), tr = lang.equals("tr"), ja = lang.equals("ja"), ko = lang.equals("ko");
+        boolean en = lang.equals("en"), ja = lang.equals("ja"), ko = lang.equals("ko");
         StringBuilder b = new StringBuilder();
         long[] v = {d, h, m, x};
-        String[] u = en ? new String[]{"day", "hour", "minute", "second"} : tr ? new String[]{"gün", "saat", "dakika", "saniye"} : ja ? new String[]{"日", "時間", "分", "秒"} : ko ? new String[]{"일", "시간", "분", "초"} : new String[]{" 天", " 小時", " 分鐘", " 秒"};
+        String[] u = en ? new String[]{"day", "hour", "minute", "second"} : ja ? new String[]{"日", "時間", "分", "秒"} : ko ? new String[]{"일", "시간", "분", "초"} : new String[]{" 天", " 小時", " 分鐘", " 秒"};
         for (int i = 0; i < 4; i++) if (v[i] > 0) {
             if (b.length() > 0) b.append(en ? " and " : ja ? "" : " ");
             b.append(v[i]);
-            if (en) b.append(' ').append(u[i]).append(v[i] == 1 ? "" : "s"); else if (tr) b.append(' ').append(u[i]); else b.append(u[i]);
+            if (en) b.append(' ').append(u[i]).append(v[i] == 1 ? "" : "s"); else b.append(u[i]);
         }
-        return b.length() == 0 ? en ? "a moment" : tr ? "biraz" : ja ? "すこし" : ko ? "잠깐" : "一下" : b.toString();
+        return b.length() == 0 ? en ? "a moment" : ja ? "すこし" : ko ? "잠깐" : "一下" : b.toString();
     }
 
     /** 「下午 3:30」, "3:30 PM", 「午後3時30分」, "오후 3시 30분". */
@@ -477,7 +475,6 @@ final class When {
         Calendar c = at(t);
         int h = c.get(Calendar.HOUR_OF_DAY), m = c.get(Calendar.MINUTE), k = h % 12 == 0 ? 12 : h % 12;
         if (lang.equals("en")) return String.format("%d:%02d %s", k, m, h < 12 ? "AM" : "PM");
-        if (lang.equals("tr")) return String.format("%02d:%02d", h, m);
         if (lang.equals("ja")) return (h < 12 ? "午前" + h : "午後" + (h - 12)) + "時" + (m == 0 ? "" : m + "分");
         if (lang.equals("ko")) return (h < 12 ? "오전 " : "오후 ") + k + "시" + (m == 0 ? "" : " " + m + "분");
         return String.format("%s %d:%02d", h < 5 ? "凌晨" : h < 11 || h == 11 && m < 30 ? "早上" : h < 13 ? "中午" : h < 18 ? "下午" : "晚上", k, m);
@@ -491,7 +488,6 @@ final class When {
         int wd = weekday(b) - 1, mo = b.get(Calendar.MONTH) + 1, d = b.get(Calendar.DAY_OF_MONTH);
         if (n == 0) return "";
         if (lang.equals("en")) return n == 1 ? "tomorrow" : n < 7 ? "on " + EN_WD[wd] : "on " + EN_MO[mo - 1] + " " + d;
-        if (lang.equals("tr")) return n == 1 ? "yarın" : n < 7 ? TR_WD[wd] : d + " " + TR_MO[mo - 1];
         if (lang.equals("ja")) return n == 1 ? "明日の" : n == 2 ? "あさっての" : n < 7 ? JA_DAYS.charAt(wd) + "曜日の" : mo + "月" + d + "日の";
         if (lang.equals("ko")) return n == 1 ? "내일 " : n == 2 ? "모레 " : n < 7 ? KO_DAYS.charAt(wd) + "요일 " : mo + "월 " + d + "일 ";
         return n == 1 ? "明天" : n == 2 ? "後天" : n < 7 ? "週" + ZH_WD[wd] : mo + " 月 " + d + " 日";
@@ -500,21 +496,20 @@ final class When {
     /** As a part of a sentence: 「明天早上 7:00」, "tomorrow at 7:00 AM", 「明日の午前7時に」. For a length of time the hour stands behind it in brackets (the voice leaves that out). */
     static String said(long due, String every, long length, long now, String lang) {
         if (lang.startsWith("zh")) { String s = saidZh(due, every, length, now); return lang.equals("zh-CN") ? T2S.convert(s) : s; }
-        boolean en = lang.equals("en"), tr = lang.equals("tr"), ja = lang.equals("ja");
+        boolean en = lang.equals("en"), ja = lang.equals("ja");
         String c = clock(due, lang), d = day(due, now, lang);
         if (every.startsWith("s")) {
             long ms = Long.parseLong(every.substring(1)) * 1000;
-            return en ? "every " + span(ms, lang).replaceAll("^1 (\\w+)$", "$1") : tr ? "her " + span(ms, lang).replaceAll("^1 (\\S+)$", "$1") : span(ms, lang) + (ja ? "ごとに" : "마다");
+            return en ? "every " + span(ms, lang).replaceAll("^1 (\\w+)$", "$1") : span(ms, lang) + (ja ? "ごとに" : "마다");
         }
         int wd = weekday(at(due)) - 1;
         if (!every.isEmpty()) {
             if (en) return (every.equals("d") ? "every day at " : every.equals("w") ? "every " + EN_WD[wd] + " at " : "on workdays at ") + c;
-            if (tr) return (every.equals("d") ? "her gün saat " : every.equals("w") ? "her " + TR_WD[wd] + " saat " : "hafta içi saat ") + c;
             if (ja) return (every.equals("d") ? "毎日" : every.equals("w") ? "毎週" + JA_DAYS.charAt(wd) + "曜日の" : "平日の") + c + "に";
             return (every.equals("d") ? "매일 " : every.equals("w") ? "매주 " + KO_DAYS.charAt(wd) + "요일 " : "평일 ") + c + "에";
         }
-        if (length > 0) return en ? "in " + span(length, lang) + " (" + (d.isEmpty() ? "" : d + ", ") + c + ")" : tr ? span(length, lang) + " sonra (" + (d.isEmpty() ? "" : d + ", ") + c + ")" : span(length, lang) + (ja ? "後に（" + d + c + "）" : " 뒤에 (" + d + c + ")");
-        return en ? (d.isEmpty() ? "" : d + " ") + "at " + c : tr ? (d.isEmpty() ? "" : d + " ") + "saat " + c : d + c + (ja ? "に" : "에");
+        if (length > 0) return en ? "in " + span(length, lang) + " (" + (d.isEmpty() ? "" : d + ", ") + c + ")" : span(length, lang) + (ja ? "後に（" + d + c + "）" : " 뒤에 (" + d + c + ")");
+        return en ? (d.isEmpty() ? "" : d + " ") + "at " + c : d + c + (ja ? "に" : "에");
     }
     private static String saidZh(long due, String every, long length, long now) {
         String c = clock(due, "zh-TW"), d = day(due, now, "zh-TW");

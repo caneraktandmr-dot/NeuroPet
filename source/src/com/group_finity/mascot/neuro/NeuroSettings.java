@@ -68,7 +68,7 @@ final class NeuroSettings {
         if (f == null) {
             f = Font.DIALOG;
             for (String x : (lang.equals("ja") ? "Yu Gothic UI,Meiryo UI,Meiryo,Yu Gothic,MS UI Gothic" : lang.equals("ko") ? "Malgun Gothic,Gulim" : lang.equals("zh-CN") ? "Microsoft YaHei UI,Microsoft YaHei,SimSun"
-                    : (lang.equals("en") || lang.equals("tr")) ? "Segoe UI,Tahoma" : "Microsoft JhengHei UI,Microsoft JhengHei,微軟正黑體").split(","))
+                    : lang.equals("en") ? "Segoe UI,Tahoma" : "Microsoft JhengHei UI,Microsoft JhengHei,微軟正黑體").split(","))
                 if (!new Font(x, Font.PLAIN, 12).getFamily().equals(Font.DIALOG)) { f = x; break; }
             FAMILY.put(lang, f);
         }
@@ -1068,6 +1068,10 @@ final class NeuroSettings {
         toggle(i, "ShellSlide", "烏龜縮殼時可以推", "往旁邊快速撥一下，牠會像冰壺一樣滑出去；慢慢拖就是拿起來");
         toggle(i, "HeadHop", "烏龜會跳到她們頭上", "偶爾自己跳上去坐一下再下來。想馬上看：打「烏龜跳到 Evil 頭上」");
         toggle(i, "Cookies", "餅乾", "右鍵 → 餅乾 → 給餅乾，或打「給你餅乾」。可以拿起來餵，也可以從牠們手上偷回來");
+        toggle(i, "CookieBank", "餅乾存款", "猜拳贏的、偷來的都記帳，右鍵 → 餅乾 → 誰最有錢。偷了 Evil 的，她會來討債。只存在這台電腦");
+        toggle(i, "Diary", "每日小日記", "記今天摸了幾次頭、吃了幾塊餅乾、誰猜贏，認識滿 7、30、100 天會慶祝。只記次數，不記你說了什麼，只存在這台電腦。右鍵 → 拍照 → 今天的日記，或打「今天的日記」");
+        toggle(i, "FileDrop", "可以把檔案丟給牠們", "把檔案拖到牠們身上，會對檔名說點什麼。只看名字：不打開、不移動、不刪除、不上傳");
+        toggle(i, "Replay", "可以錄下剛剛 10 秒", "右鍵 → 拍照 → 錄下剛剛 10 秒，或打「錄下剛剛」。只記得牠們自己的動作，不會拍到你的桌面");
         toggle(i, "Rps", "偶爾自己猜拳", "Neuro 和 Evil 自己玩起來，烏龜當裁判。想馬上玩：右鍵 → 猜拳，或打「你們猜拳」「跟我猜拳」");
         toggle(i, "Lonely", "偶爾跳孤單的舞", "一個人舉著雙手左右搖，另一個走過來陪她。想馬上看：右鍵 → 跳舞 → 孤單的舞，或打「跳孤單的舞」");
         toggle(i, "PetHearts", "摸頭時冒愛心", "摸得越勤，愛心越多");
@@ -1077,6 +1081,9 @@ final class NeuroSettings {
         toggle(i, "MusicDance", "聽到音樂會跳舞", "電腦在放音樂時，有空的會跟著節拍跳。只看聲音多大，不錄音、不存檔、不上傳");
         toggle(i, "Greetings", "打招呼", "離開一陣子回來會說歡迎回來（鍵盤滑鼠都沒動才算離開）、早上說早安、半夜叫你去睡");
         number(i, "AwayMinutes", "離開幾分鐘算「回來」", null, 1, 120, 1);
+        Card z = new Card(p, "睡覺時間");
+        toggle(z, "BedUrge", "半夜催我去睡", "你還開著電腦時，牠們會打哈欠、來催你，最後自己先睡。玩遊戲、看影片、專心的時候不吵。打「不要催我」，今晚就不再催");
+        number(z, "BedHour", "幾點開始催", "到早上五點為止", 0, 23, 1);
         Card b = new Card(p, "生氣");
         number(b, "SulkThrows", "短時間被甩幾次就生氣", "生氣時會躲開滑鼠、不想抱抱", 1, 50, 1);
         number(b, "SulkWindowSeconds", "「短時間」是幾秒", null, 10, 3600, 10);
@@ -1172,6 +1179,8 @@ final class NeuroSettings {
         JPanel p = page("桌寵基本", "桌寵基本", "大小、畫質、能做哪些動作。原本工作列「設定」裡的東西都在這裡。");
         Card u = new Card(p, "更新");
         u.add("目前的版本", "v" + Updater.version(), new Updater.Row());
+        JButton news = flatButton("看看", false); news.addActionListener(e -> News.show());
+        if (!News.items(Lang.menu()).isEmpty()) u.add("這版更新了什麼", null, news);
         toggle(u, "UpdateCheck", "有新版本時告訴我", "一天看兩次有沒有新版本，不會送出你的任何資料。你按「現在更新」才會下載");
         Card a = new Card(p, "外觀");
         number(a, "@Scaling", "大小（倍）", "原始大小是 1；改了會重新載入牠們", 0.5, 4, 0.1);

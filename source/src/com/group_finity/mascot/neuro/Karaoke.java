@@ -59,7 +59,14 @@ final class Karaoke {
         String singers() { return String.join(" & ", covers); }
         boolean sung(String set) { String n = "Eviling".equals(set) ? "Evil" : "Neuron".equals(set) ? "Neuro" : "Vedal"; for (String c : covers) if (c.toLowerCase(Locale.ROOT).startsWith(n.toLowerCase(Locale.ROOT))) return true; return false; }
         String length() { return seconds <= 0 ? "" : seconds / 60 + ":" + String.format("%02d", seconds % 60); }
-        String url() { String p = path.startsWith("/") ? path.substring(1) : path; return (p.startsWith("uploads/") ? UPLOADS : FILES) + "/" + p.replace(" ", "%20"); }
+        String url() { String p = path.startsWith("/") ? path.substring(1) : path; return (p.startsWith("uploads/") ? UPLOADS : FILES) + "/" + address(p); }
+    }
+    /** The name of a file as it stands in an address: without this "#" and "?" cut it off, and letters like 夜 or ’ arrive as something else. What is written that way already stays. */
+    static String address(String p) {
+        boolean done = p.matches("(?s)(?:[^%]|%[0-9a-fA-F]{2})*") && p.contains("%");
+        StringBuilder b = new StringBuilder();
+        for (byte x : p.getBytes(StandardCharsets.UTF_8)) { char c = (char) (x & 255); if (c < 128 && (Character.isLetterOrDigit(c) || "-._~/!$&'()*+,;=:@".indexOf(c) >= 0 || c == '%' && done)) b.append(c); else b.append(String.format("%%%02X", (int) c)); }
+        return b.toString();
     }
     /** {@code here}: songs that were found, too, but need no site: they are here already. {@code got}: how many the site has sent. */
     static final class Found { final List<Hit> hits = new ArrayList<Hit>(); final List<Songs.Song> here = new ArrayList<Songs.Song>(); int all, got; }
@@ -364,10 +371,22 @@ final class Karaoke {
                 boolean over = getModel().isRollover() && isEnabled();
                 int w = getWidth(), h = getHeight(), x = w / 2, y = h / 2;
                 if (over) { g.setColor(new Color(0xEC, 0xE6, 0xF3)); g.fillOval(1, 1, w - 3, h - 3); }
-                g.setColor(!isEnabled() ? new Color(0xD5, 0xCD, 0xE0) : over ? NeuroSettings.ACCENT_DARK : NeuroSettings.MUTED);
+                g.setColor(!isEnabled() ? new Color(0xD5, 0xCD, 0xE0) : over || isSelected() ? NeuroSettings.ACCENT_DARK : NeuroSettings.MUTED);
                 g.setStroke(new java.awt.BasicStroke(1.8f, java.awt.BasicStroke.CAP_ROUND, java.awt.BasicStroke.JOIN_ROUND));
                 if (what == '+') { g.drawLine(x - 5, y, x + 5, y); g.drawLine(x, y - 5, x, y + 5); }
                 else if (what == 'x') { g.drawLine(x - 4, y - 4, x + 4, y + 4); g.drawLine(x - 4, y + 4, x + 4, y - 4); }
+                else if (what == 'r' || what == '1') {                             // round and round; with a small 1: this song only
+                    java.awt.geom.AffineTransform was = g.getTransform();
+                    for (int k = 0; k < 2; k++) {
+                        java.awt.geom.Path2D q = new java.awt.geom.Path2D.Double(); q.moveTo(x - 7, y); q.lineTo(x - 7, y - 1); q.quadTo(x - 7, y - 4.5, x - 3.5, y - 4.5); q.lineTo(x + 6.5, y - 4.5); q.moveTo(x + 4, y - 7.2); q.lineTo(x + 6.8, y - 4.5); q.lineTo(x + 4, y - 1.8);
+                        g.draw(q); g.rotate(Math.PI, x, y);
+                    }
+                    g.setTransform(was);
+                    if (what == '1') { g.fillOval(x + 2, y, 11, 11); g.setColor(Color.WHITE); g.setFont(NeuroSettings.ui(Font.BOLD, 9)); g.drawString("1", x + 7.5f - g.getFontMetrics().stringWidth("1") / 2f, y + 9f); }
+                }
+                else if (what == 's') for (int k = -1; k < 2; k += 2) {
+                    java.awt.geom.Path2D q = new java.awt.geom.Path2D.Double(); q.moveTo(x - 7, y - 4.5 * k); q.curveTo(x - 1, y - 4.5 * k, x - 1, y + 4.5 * k, x + 6, y + 4.5 * k); q.moveTo(x + 4, y + 4.5 * k - 2.6); q.lineTo(x + 6.8, y + 4.5 * k); q.lineTo(x + 4, y + 4.5 * k + 2.6); g.draw(q);
+                }
                 else if (what == 'u') g.drawPolyline(new int[]{x - 5, x, x + 5}, new int[]{y + 2, y - 3, y + 2}, 3);
                 else if (what == 'd') g.drawPolyline(new int[]{x - 5, x, x + 5}, new int[]{y - 2, y + 3, y - 2}, 3);
                 else for (int k = -1; k < 2; k++) g.fillOval(x + k * 6 - 2, y - 2, 4, 4);
@@ -575,14 +594,17 @@ final class Karaoke {
                 more[0] = sign('.', "其他", () -> {
                     JPopupMenu p = new JPopupMenu();
                     item(p, "打亂順序", () -> Playlist.mix());
-                    JCheckBoxMenuItem again = new JCheckBoxMenuItem(Lang.t("唱完從頭再來"), Playlist.loop()); again.setFont(NeuroSettings.ui(Font.PLAIN, 13)); again.addActionListener(e -> Playlist.loop(again.getState())); p.add(again);
                     item(p, "存成歌單…", () -> { String n = ask("歌單的名字", ""); if (n != null && Playlist.create(n, Playlist.queue()) != null) say("存好了"); });
                     p.addSeparator();
                     item(p, "全部拿掉", () -> { boolean was = Playlist.going(); Playlist.clear(); if (was) Songs.stop(); });
                     p.show(more[0], 0, more[0].getHeight());
                 });
                 more[0].setEnabled(!l.isEmpty());
-                tools.add(tool(go, next), BorderLayout.WEST); tools.add(more[0], BorderLayout.EAST);
+                final int m = Playlist.mode(); final boolean r = Playlist.random();
+                JButton turn = sign(m == Playlist.ONE ? '1' : 'r', Playlist.called(), () -> { int to = m == Playlist.OFF ? Playlist.ALL : m == Playlist.ALL ? Playlist.ONE : Playlist.OFF; if (to != Playlist.ONE || !Playlist.repeat()) Playlist.mode(to); say(Playlist.called()); }),
+                    any = sign('s', r ? "隨機播放：開" : "隨機播放：關", () -> { Playlist.random(!r); say(Playlist.random() ? "隨機播放：開" : "隨機播放：關"); });
+                turn.setSelected(m != Playlist.OFF); any.setSelected(r);
+                tools.add(tool(go, next, turn, any), BorderLayout.WEST); tools.add(more[0], BorderLayout.EAST);
                 for (int i = 0; i < l.size(); i++) other.add(new Line(l.get(i), "", i, going && i == at));
                 if (l.isEmpty()) other.add(empty("還沒有歌。在「網站找歌」或「已經有的」點歌旁邊的「＋」，就會排到這裡。"));
             } else {

@@ -124,6 +124,7 @@ final class Updater {
         Thread t = new Thread(() -> {
             try { hold(); after(); } catch (Throwable e) { log.log(Level.WARNING, "after an update", e); }
             if (from().isEmpty() || version().isEmpty()) return;
+            try { News.afterStart(); } catch (Throwable e) { log.log(Level.WARNING, "what is new", e); }
             long next = System.currentTimeMillis() + FIRST_MS;
             while (true) {
                 try { Thread.sleep(5000); } catch (InterruptedException e) { return; }
@@ -151,7 +152,7 @@ final class Updater {
         String text = ok ? "v" + version() : "已經換回原來的版本，照樣可以用。之後可以在設定裡再試一次";
         if (ok) try { List<String> n = read(new String(Files.readAllBytes(Own.file("update/info.txt").toPath()), StandardCharsets.UTF_8)).notes(); if (!n.isEmpty()) text = "v" + version() + "<br>・" + esc(n, 4); } catch (Exception e) { }
         log.info("update " + String.join(" ", c));
-        if (!noCards) Toast.show("avatar_neuro_chick", ok ? "更新好了" : "這次沒有更新成功", text, NeuroSettings.ACCENT);
+        if (!noCards && !(ok && News.due())) Toast.show("avatar_neuro_chick", ok ? "更新好了" : "這次沒有更新成功", text, NeuroSettings.ACCENT);
         return last = ok ? "ok" : "failed";
     }
     private static String esc(List<String> n, int most) { StringBuilder b = new StringBuilder(); for (int i = 0; i < Math.min(most, n.size()); i++) b.append(i == 0 ? "" : "<br>・").append(TalkBox.esc(n.get(i))); return b.toString(); }
@@ -251,7 +252,7 @@ final class Updater {
     }
 
     /** What belongs to the user, and what is running while the files are changed: never touched, whatever is in the file. */
-    private static final List<String> NEVER = Arrays.asList("conf/settings.properties", "conf/reminders.tsv", "conf/memory.txt", "conf/api_key", "conf/songlists.tsv", "conf/songcounts.tsv", "jre/", "update/", "ai/", "voice_engine/", "ear/");
+    private static final List<String> NEVER = Arrays.asList("conf/settings.properties", "conf/reminders.tsv", "conf/memory.txt", "conf/api_key", "conf/songlists.tsv", "conf/songcounts.tsv", "conf/diary.tsv", "conf/cookies.tsv", "photos/", "jre/", "update/", "ai/", "voice_engine/", "ear/");
     static void unzip(File zip, File to) throws IOException {
         int n = 0;
         try (ZipInputStream in = new ZipInputStream(new java.io.BufferedInputStream(Files.newInputStream(zip.toPath()), 1 << 18))) {

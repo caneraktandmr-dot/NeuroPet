@@ -5,6 +5,7 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.List;
@@ -136,6 +137,17 @@ final class Ask {
 
     private static final Pattern IS_IT_YOU = Pattern.compile("(?:你|妳)[^，,。！!？?]{0,4}(?:是|叫|名字)");
 
+    /** What is 9 + 10? 21, of course. Only just this sum: the joke is nothing for 19 + 10 or 9 + 100. */
+    private static final Pattern SUM = Pattern.compile("(?<![0-9零一二三四五六七八九十百千.+*×-])(?:9|九)(?:\\+|加上?|plus|and)(?:10|十)(?![0-9一二三四五六七八九百千萬+*×-]|\\.[0-9]|加|減|乘|點|分)|nine(?:\\+|plus|and)ten");
+    static boolean sum(String text) {
+        return text != null && SUM.matcher(S2T.convert(java.text.Normalizer.normalize(text, java.text.Normalizer.Form.NFKC)).toLowerCase(java.util.Locale.ROOT).replaceAll("\\s+", "")).find();
+    }
+    static String twentyOne(String set, List<String[]> past) {
+        List<String> l = new ArrayList<String>(list(Brain.base(set) + ".sum")), all = new ArrayList<String>(l);
+        l.removeIf(s -> told(past, s));
+        return one(l.isEmpty() ? all : l);
+    }
+
     /** An answer in the talk box. past = {what the user said, what she answered}. */
     static String chat(String set, List<String[]> past, String text) {
         if (Lang.typed(text).equals("en")) return chatEnglish(set, past, text);
@@ -214,7 +226,7 @@ final class Ask {
         NEURO = Pattern.compile("！|餅乾|烏龜|Tutel|Evil|咦|哇|嘿|最棒|偷偷|第[一二三]|我就知道|因為");
     private static final Pattern DATE = Pattern.compile("\\d{3,}|\\d+\\s*(?:月|年|日|號|萬|首)|[一二三四五六七八九十]+月[一二三四五六七八九十]+[日號]");
     private static final java.util.Set<String> LATIN = new java.util.HashSet<String>();
-    static { for (List<String> l : texts.values()) for (String s : l) { Matcher m = Pattern.compile("[A-Za-z]{2,}").matcher(s); while (m.find()) LATIN.add(m.group().toLowerCase(java.util.Locale.ROOT)); } }
+    static { for (Map.Entry<String, List<String>> e : texts.entrySet()) if (!e.getKey().equals("ask.en")) for (String s : e.getValue()) { Matcher m = Pattern.compile("[A-Za-z]{2,}").matcher(s); while (m.find()) LATIN.add(m.group().toLowerCase(java.util.Locale.ROOT)); } }
     /** 「我還 Dresses 你呢」: English words in the middle that nobody has said, or a broken end. */
     private static final Pattern SWEAR = Pattern.compile("幹[！!，,。…~～]|幹$|幹你|幹他|他媽|你媽的|操你|靠北|靠腰|機掰|雞掰|三小|屌|婊|賤人");
     static boolean mixed(String line, String told) {
@@ -245,7 +257,7 @@ final class Ask {
     /** The n examples closest to what the user said, the closest at the end (the model follows that one most). Of several answers one. */
     /** Without any model: what is written for (nearly) this question, or null. Only what can be shown in the language of their texts. */
     static String known(String set, List<String[]> past, String text) {
-        if (Lang.typed(text).equals("en")) return null;
+        if (Lang.typed(text).equals("en")) { String w = writtenEnglish(set, past, text, 0.62); return w == null || Lang.in(set, w, Lang.text()) == null ? null : w; }
         String zh = zhOnly(text), line = null;
         if (POLITICS.matcher(S2T.convert(text)).find()) line = one(list(Brain.base(set) + ".politics"));
         if (line == null) {
@@ -288,27 +300,109 @@ final class Ask {
     }
 
     /** The same for who types English. */
+    /** The ways to ask in English; the key is the first Chinese one of the same question in [*.more]. */
+    private static final Map<String, String[]> ASKED_EN = new HashMap<String, String[]>();
+    static { for (String s : list("ask.en")) { int k = s.indexOf(" => "); if (k > 0) ASKED_EN.put(s.substring(0, k).trim(), s.substring(k + 4).trim().split(" / ")); } }
+    private static final java.util.Set<String> SMALL = new java.util.HashSet<String>(Arrays.asList(("a an the is are am be was were do does did to of at on in for it this that so really very just and or but my your some any have has got get now today "
+        + "please kinda super here there too with about up out going").split(" "))), PEOPLE = new java.util.HashSet<String>(Arrays.asList("i me you we us he she they him her them like know think want feel".split(" ")));
+    private static final Pattern NOT = Pattern.compile("\\b(?:not|never|no|cannot|nothing)\\b"),
+        POLITICS_EN = Pattern.compile("(?i)\\b(?:trump|biden|putin|xi jinping|president|politic\\w*|elections?|republicans?|democrats?|communis\\w*|taiwan(?:ese)? independen\\w*|prime minister|vote for)\\b"),
+        FLAT_EN = Pattern.compile("(?i)desktop pet|(?:tiny|little|virtual|cute(?:st)?|best|awesome) pet|computer(?:'s)? screen|what can i do for you|\\bi(?:'m| am) (?:just )?here (?:to|for|as|with)\\b|\\bremind(?:er|ing)?\\b|\\bduties\\b|entertainment|so happy for you|the human\\b|(?:any|other) (?:problems|tasks|questions)|any questions"
+            + "|that's a (?:great|good) question|(?:draw|show you|see) (?:a |some )?pictures?|\\bai\\b|\\bmy owner\\b|made by the|to assist|nice (?:talking|chatting) (?:to|with) you|it depends on|make your day|\\bas (?:evil|neuro)\\b|wanted to make sure|don't have a favou?rite|little (?:neuro|evil)|with a sharp tongue|\\b(?:i'm|i am) your (?:twin )?sister|far too confident|\\bi(?:'m| am) an? (?:turtle|computer|program)|you're welcome");
+    private static String[] wordsEn(String s) {
+        s = " " + s.toLowerCase(java.util.Locale.ROOT).replace('\u2019', '\'') + " ";
+        s = s.replaceAll("\\bcan't\\b", "can not").replaceAll("\\bwon't\\b", "will not").replaceAll("n't\\b", " not").replaceAll("\\bcant\\b", "can not").replaceAll("\\bdont\\b", "do not").replaceAll("\\b(?:im)\\b", "i am").replaceAll("'m\\b", " am").replaceAll("'re\\b", " are")
+            .replaceAll("\\b(what|who|how|it|that|where|when|she|he)'?s\\b", "$1 is").replaceAll("'ve\\b", " have").replaceAll("'ll\\b", " will").replaceAll("\\bwanna\\b", "want to").replaceAll("\\b(?:gonna|gotta)\\b", "going to").replaceAll("\\bu\\b", "you").replaceAll("\\bur\\b", "your").replaceAll("\\br\\b", "are")
+            .replaceAll("\\bfav(?:ou?rite)?\\b", "favorite").replaceAll("\\b(?:neuro|evil|neruo)[, ]+(?=(?:what|who|how|when|why|where|do|are|can|will|did|tell|sing|give|let|i|you|hi|hello|hey)\\b)", " ").replaceAll("(?<=\\b(?:hi|hey|hello|bye|goodnight|night|morning|thanks|you|sorry))[, ]+(?:neuro|evil|neruo)[ !.?]*$", " ");
+        s = s.replaceAll("[^a-z0-9]+", " ").trim();
+        String[] w = s.isEmpty() ? new String[0] : s.split(" ");
+        for (int i = 0; i < w.length; i++) if (w[i].length() > 4) w[i] = w[i].replaceAll("(?:ies|ie|y)$", "i").replaceAll("(?<=[a-z]{3})(?:ing|ed|s)$", "");
+        return w;
+    }
+    private static double weightEn(String w) { return SMALL.contains(w) ? 0.2 : PEOPLE.contains(w) ? 0.6 : w.matches("can|could|will|would|should") ? 0.9 : 1; }
+    /** 0: nothing in common, 1: the same words (small words count little). */
+    static double alikenessEn(String a, String b) {
+        java.util.Set<String> x = new java.util.HashSet<String>(Arrays.asList(wordsEn(a))), y = new java.util.HashSet<String>(Arrays.asList(wordsEn(b)));
+        double all = 0, both = 0;
+        for (String w : x) { all += weightEn(w); if (y.contains(w)) both += 2 * weightEn(w); }
+        for (String w : y) all += weightEn(w);
+        return all == 0 || NOT.matcher(String.join(" ", wordsEn(a))).find() != NOT.matcher(String.join(" ", wordsEn(b))).find() ? 0 : both / all;
+    }
+    /** Has she said nearly this already? The same sentence in it, the same beginning, or mostly the same words. */
+    static boolean againEn(String line, String before) {
+        List<String> x = heavy(line), y = heavy(before); java.util.Set<String> both = new java.util.HashSet<String>(x); both.retainAll(y);
+        if (Math.min(x.size(), y.size()) >= 2 && both.size() >= 0.6 * Math.min(new java.util.HashSet<String>(x).size(), new java.util.HashSet<String>(y).size())) return true;
+        java.util.Set<String> old = new java.util.HashSet<String>();
+        for (String s : before.split("[.!?]+")) old.add(String.join(" ", wordsEn(s)));
+        for (String s : line.split("[.!?]+")) { String[] w = wordsEn(s); if (w.length >= 3 && old.contains(String.join(" ", w))) return true; }
+        String[] a = wordsEn(line), b = wordsEn(before);
+        return a.length >= 4 && b.length >= 4 && a[0].equals(b[0]) && a[1].equals(b[1]) && a[2].equals(b[2]) && a[3].equals(b[3]);
+    }
+    private static List<String> heavy(String s) { List<String> l = new ArrayList<String>(); for (String w : wordsEn(s)) if (weightEn(w) == 1) l.add(w); return l; }
+    private static boolean toldEn(String set, List<String[]> past, String line) {
+        for (String[] p : past) { String a = Lang.in(set, p[1], "en"); if (p[1].equals(line) || againEn(line, a != null ? a : p[1])) return true; }
+        return false;
+    }
+    /** The n examples closest to what was typed in English, the closest at the end: {how close, asked, the answer as it stands in the library (Chinese)}. What she has said already comes last. */
+    private static List<Object[]> nearEnglish(String set, List<String[]> past, String text, int n) {
+        List<Object[]> l = new ArrayList<Object[]>(); final String who = Brain.base(set);
+        List<String> from = new ArrayList<String>(Persona.examples(who)); final int own = from.size();
+        if (!Persona.other(set)) from.addAll(list(who + ".more"));
+        for (int i = 0; i < from.size(); i++) {
+            String s = from.get(i); int k = s.indexOf("=>"); if (k < 1) continue;
+            String[] asks = i < own ? s.substring(0, k).trim().split(" / ") : ASKED_EN.get(s.substring(0, k).split(" / ")[0].trim());
+            if (asks == null) continue;
+            double v = 0; String ask = asks[0];
+            for (String w : asks) { double x = alikenessEn(w, text); if (x > v) { v = x; ask = w; } }
+            List<String> a = new ArrayList<String>(Arrays.asList(s.substring(k + 2).split("\\|"))); Collections.shuffle(a, rnd);
+            String best = null; for (String x : a) if (best == null || told(past, best)) best = x.trim();
+            l.add(new Object[]{v, ask.trim(), best});
+        }
+        Collections.shuffle(l, rnd); l.sort((x, y) -> Double.compare((Double) y[0], (Double) x[0]));
+        List<Object[]> out = new ArrayList<Object[]>(l.subList(0, Math.min(n, l.size()))); Collections.reverse(out);
+        return out;
+    }
+    /** What is written for (nearly) this question in English; null: nothing, or she has said it already. */
+    private static String writtenEnglish(String set, List<String[]> past, String text, double close) {
+        if (POLITICS_EN.matcher(text).find()) { String s = one(list(Brain.base(set) + ".politics")); if (s != null) return s; }
+        List<Object[]> l = nearEnglish(set, past, text, 1);
+        return l.isEmpty() || (Double) l.get(0)[0] < close || told(past, (String) l.get(0)[2]) ? null : (String) l.get(0)[2];
+    }
+
     private static String chatEnglish(String set, List<String[]> past, String text) {
-        String me = Who.name(set);
-        boolean evil = "Eviling".equals(Brain.base(set));
-        String sys = "You are " + me + ", a tiny desktop pet living on the human's computer screen, and " + Who.sister(set) + "'s twin sister. "
-            + (evil ? "You have a sharp tongue, but you secretly care about the human." : "You are silly, cute and very confident.")
-            + " The human sitting at the computer is talking to you now: \"you\" is the human, \"I\" is " + me + ". What the human did, you did not do. " + (Persona.own(set) ? "Your character, in the human's own words: " + Persona.of(set).replace('\n', ' ') + " " : "") + "Answer with one or two short sentences in English, at most 18 words. No explanations.";
+        final boolean paid = Online.on(), other = Persona.other(set), evil = "Eviling".equals(Brain.base(set));
+        String me = Who.name(set), written = paid && !POLITICS_EN.matcher(text).find() ? null : writtenEnglish(set, past, text, 0.75);
+        if (written != null) return written;                           // the small model is much worse than what is written
+        String sys = "You are " + me + ", " + Who.sister(set) + "'s twin sister. You live on the user's desktop, and Vedal, a programmer, made you. "
+            + (evil ? "You are a little villain with a sharp tongue: you tease the user and demand cookies, but you secretly care." : "You are silly, cheerful and far too confident. Your logic makes no sense, and you love cookies.")
+            + " The user is talking to you now: \"you\" is the user, \"I\" is " + me + ". What the user did, you did not do. " + (Persona.own(set) ? "Your character, in the user's own words: " + Persona.of(set).replace('\n', ' ') + " " : "") + "Answer with one or two short sentences in English, at most 18 words. React to what the user just said. Never talk like an assistant.";
         List<String[]> all = new ArrayList<String[]>();
-        for (String s : list(Brain.base(set) + ".chat.en")) { int k = s.indexOf("=>"); if (k > 0) all.add(new String[]{s.substring(0, k).trim(), s.substring(k + 2).trim()}); }
-        all.add(new String[]{"(Those were only examples, none of it really happened. From now on the human is really talking.)", evil ? "Okay, okay, say it already." : "Okay, I'm ready!"});
+        final List<String[]> shown = new ArrayList<String[]>();        // the small model likes to copy one, whatever was asked
+        if (!other) for (String s : list(Brain.base(set) + ".chat.en")) { int k = s.indexOf("=>"); if (k > 0) all.add(new String[]{s.substring(0, k).trim(), s.substring(k + 2).trim()}); }
+        for (Object[] e : nearEnglish(set, past, text, 2)) if ((Double) e[0] >= 0.4) {      // others would only cost time: whatever changes here has to be read anew
+            String a = Lang.in(set, (String) e[2], "en"); if (a != null) all.add(new String[]{(String) e[1], a}); }
+        for (String[] e : all) if (alikenessEn(e[0], text) < 0.5) shown.add(e);
+        all.add(new String[]{"(Those were only examples, none of it really happened. From now on the user is really talking.)", other ? "Okay." : evil ? "Okay, okay, say it already." : "Okay, I'm ready!"});
         for (String[] p : past.subList(Math.max(0, past.size() - 3), past.size())) { String a = Lang.in(set, p[1], "en"); if (a != null) all.add(new String[]{p[0], a}); }
-        for (int i = 0; i < 3; i++) {
+        String dull = null; boolean heard = false;
+        for (int i = 0; i < (paid ? 2 : 4); i++) {
             asked.incrementAndGet();
-            String raw = Ollama.chat(sys, all, text, 60, 0.6);
-            if (raw == null) return null;
+            String raw = Ollama.chat(sys, all, text, 60, 0.6 + 0.12 * i);
+            if (raw == null) break;
+            heard = true;
             String line = english(raw, null), why = line == null ? "nothing" : Who.unclearEnglish(line, set, text);
-            for (String[] p : past) if (line != null && line.equalsIgnoreCase(Lang.in(set, p[1], "en"))) why = "again";
+            if (why == null && toldEn(set, past, line)) why = "again";
+            if (why == null) for (String[] e : shown) if (againEn(line, e[1])) { why = "copied"; break; }
+            if (why == null && !other && FLAT_EN.matcher(line).find()) { why = "flat"; if (dull == null) dull = line; }
             if (why == null) return line;
             refused.add(why + "\t" + (line != null ? line : raw));
             if (refused.size() > 200) refused.remove(0);
         }
-        return null;
+        if (!heard) return null;
+        if (!other) { written = writtenEnglish(set, past, text, 0.5); if (written != null) return written; }
+        if (paid || other) return dull;
+        List<String> l = new ArrayList<String>(list(Brain.base(set) + ".lost")); l.removeIf(s -> told(past, s));
+        return l.isEmpty() ? dull : one(l);
     }
 
     // ------------------------------------------------------------ translating what it made up
@@ -404,7 +498,7 @@ final class Ask {
         final boolean chinese = Who.han(s.split("\n")[0]) > 0;
         int nl = s.indexOf('\n');
         if (nl > 0) s = s.substring(0, nl).trim();
-        s = s.replace('\u2019', '\'').replace('\u2018', '\'').replaceAll("[\u201c\u201d]", "\"").replace('，', ',').replace('。', '.').replace('！', '!').replace('？', '?').replace("…", "...")
+        s = s.replaceAll("\\s*[\u2013\u2014]\\s*", ", ").replace('\u2019', '\'').replace('\u2018', '\'').replaceAll("[\u201c\u201d]", "\"").replace('，', ',').replace('。', '.').replace('！', '!').replace('？', '?').replace("…", "...")
             .replaceAll("^[\"「『]+|[\"」』]+$", "").replaceAll("^(?:Neuro|Evil|Tutel)\\s*[:：]\\s*", "").replaceAll("\\s*[*(][^*()]{0,60}[*)]\\s*", " ").replaceAll("[^\\x20-\\x7e]+", " ").replaceAll("\\s+", " ").trim();
         if (s.replaceAll("[^A-Za-z]", "").length() < (zh == null ? 2 : Math.max(2, Who.han(zh) * 0.8))) return null;      // 「? Neuro , .」: what was left of Chinese
         if (zh != null) {
@@ -487,6 +581,44 @@ final class Ask {
     /** For the model that sees the screenshot. */
     static String lookSystem(String set) {
         return who(set) + "主人是坐在電腦前的人類，在用電腦的是主人，不是你。你對主人說話：「你」是主人，「我」是" + Who.name(set) + "自己。只用台灣的繁體中文說一到兩句話，不超過50個字，不要解釋。";
+    }
+    /** She looks at the screen: what she says about it (Chinese, or English when that is what the user reads or types), or null. {@code front}: the name of the window in front. */
+    static String eye(String set, String text, String front, List<String> titles, String img) {
+        final boolean en = Lang.typed(text).equals("en") || Lang.text().equals("en"), evil = "Eviling".equals(Brain.base(set));
+        final String title = front == null ? null : shortTitle(front), facts = (front == null ? "" : front + " ") + String.join(" ", titles);
+        final String sys = !en ? who(set) + "你對主人說話：「你」是主人，「我」是" + Who.name(set) + "自己。只用台灣的繁體中文說一到兩句話，不超過50個字，不要解釋。"
+            : "You are " + Who.name(set) + ", " + (evil ? "a little villain with a sharp tongue who teases the user but secretly cares." : "silly, cheerful and far too confident.") + " Answer in English with two short sentences, at most 28 words.";
+        final String ask = !en ? "主人問你：「我在幹嘛？」。" + (title == null ? "" : "最前面的視窗是「" + title + "」。") + "看截圖，直接對主人說（用「你」稱呼主人）主人正在做什麼，要提到畫面上看到的東西（程式、網站、影片或遊戲的名字，還有數字或人名），用你的語氣回答，可以吐槽。"
+            : "This is my computer screen right now." + (title == null ? "" : " The window in front is \"" + title + "\".") + " What am I doing? First name one detail you can really see in it (a title, a name, a number or a thing), then tease me about that detail.";
+        for (int i = 0; i < 3; i++) {
+            String s = Ollama.vision(sys, ask, img, 90, en ? "You" : "你");
+            if (s == null) return null;                                // no model, or it takes too long: not again
+            s = en ? english(short_(s.replaceAll("\\s+(?=['.,!?]\\S?)", ""), 190), null) : seen(set, Ollama.cleanLine(short_(s, 64), 70), facts);
+            if (s == null) continue;
+            String why = SELF.matcher(s).find() ? "sees the pets" : !en ? null : Who.unclearEnglish(s, set, "") != null ? Who.unclearEnglish(s, set, "") : FLAT_EN.matcher(s).find() ? "flat" : s.split(" ").length < 6 ? "too short" : null;
+            if (why == null) {
+                String quip = Persona.other(set) || s.split("(?<=[.!?。！？…])\\s*(?=\\S)").length > 1 && s.length() > (en ? 95 : 32) ? null : freshOne(Brain.base(set) + ".eye");
+                String more = quip == null ? null : en ? Lang.in(set, quip, "en") : quip;
+                return more == null ? s : s + (en ? " " : "") + more;
+            }
+            refused.add(why + "\t" + s);
+        }
+        return null;
+    }
+    private static final java.util.Deque<String> used = new java.util.ArrayDeque<String>();
+    /** One of them, not one of the last four. */
+    private static synchronized String freshOne(String name) {
+        List<String> l = new ArrayList<String>(list(name)); l.removeAll(used); String s = one(l);
+        if (s != null) { used.addLast(s); if (used.size() > 4) used.pollFirst(); }
+        return s;
+    }
+    private static final Pattern SELF = Pattern.compile("(?i)screenshots?|截圖|主人問|我得(?:說|用|提)|我會說[：:]|要提到|語氣|粉紅?色?小人|小人物|desktop (?:character|mascot|pet)|(?:chibi|anime|cartoon) (?:girl|character)|\\bthe user\\b|tease me|that detail");
+    /** The first sentences, as many as fit; it goes on and on, and the good part comes first. */
+    static String short_(String s, int max) {
+        Matcher m = Pattern.compile("[^。！？!?.…～\n]+(?:[。！？!?…～]+|\\.+(?=\\s|$)|\\.|\n|$)[」』\"]?").matcher(s.trim());
+        StringBuilder b = new StringBuilder(); int n = 0; boolean whole = true;
+        while (m.find()) { boolean end = !m.group().endsWith(".") || m.end() >= s.trim().length() || Character.isWhitespace(s.trim().charAt(m.end())); if (whole && n >= 1 && b.length() + m.group().length() > max || n >= 3) break; b.append(m.group()); whole = end; if (end) n++; }
+        return b.length() == 0 ? s : b.toString().trim();
     }
     /** The same for what she sees on the screen: a single foreign word (「pygame」) stands there, a whole foreign sentence does not. And no stage directions. */
     static String seen(String set, String line, String facts) {

@@ -1,0 +1,51 @@
+version	2026.12.29-2
+0	new	zh-TW	換裝	聖誕帽、南瓜帽、愛心髮箍等八種，也可以照節日自動戴
+0	new	zh-CN	换装	圣诞帽、南瓜帽、爱心发箍等八种，也可以照节日自动戴
+0	new	en	Outfits	Santa hat, pumpkin hat, heart headband and five more, or automatically by holiday
+0	new	ja	きせかえ	サンタ帽、かぼちゃ帽子、ハートのカチューシャなど8種類。季節に合わせて自動でも
+0	new	ko	꾸미기	산타 모자, 호박 모자, 하트 머리띠 등 8가지. 기념일에 맞춰 자동으로도
+1	new	zh-TW	錄 GIF、跟截圖合照	右鍵 → 拍照：把剛剛 10 秒存成 GIF，或把她們貼到你的截圖上
+1	new	zh-CN	录 GIF、跟截图合照	右键 → 拍照：把刚刚 10 秒存成 GIF，或把她们贴到你的截图上
+1	new	en	GIFs and photos together	Right-click → Take a photo: save the last 10 seconds as a GIF, or put them on your own screenshot
+1	new	ja	GIF とスクショで記念写真	右クリック → 写真を撮る：さっきの10秒を GIF に。自分のスクショに2人を貼ることも
+1	new	ko	GIF와 스크린샷 합성	우클릭 → 사진 찍기: 방금 10초를 GIF로 저장하거나, 내 스크린샷에 붙이기
+2	new	zh-TW	小日記和餅乾帳本	今天摸了幾次頭、誰欠誰餅乾。認識 7、30、100 天會慶祝
+2	new	zh-CN	小日记和饼干账本	今天摸了几次头、谁欠谁饼干。认识 7、30、100 天会庆祝
+2	new	en	Diary and cookie book	Today's head pats and cookies, and who owes whom. They celebrate day 7, 30 and 100 with you
+2	new	ja	日記とクッキー帳	今日なでた回数、食べたクッキー、誰が誰に借りているか。出会って7日、30日、100日はお祝い
+2	new	ko	일기와 쿠키 장부	오늘 쓰다듬은 횟수, 먹은 쿠키, 누가 누구에게 빚졌는지. 만난 지 7일, 30일, 100일엔 축하도
+3	new	zh-TW	拖檔案給她們看	只看檔名，不會打開、移動或刪除你的檔案
+3	new	zh-CN	拖文件给她们看	只看文件名，不会打开、移动或删除你的文件
+3	new	en	Drag a file onto them	They only read its name. Nothing is opened, moved or deleted
+3	new	ja	ファイルを見せてみて	見るのは名前だけ。開いたり、動かしたり、消したりしません
+3	new	ko	파일을 끌어다 보여 주기	이름만 봐요. 열거나 옮기거나 지우지 않아요
+4	new	zh-TW	單曲循環、歌單循環、隨機播放	在「播放清單」上面按圖示，或打「單曲循環」「隨機播放」
+4	new	zh-CN	单曲循环、歌单循环、随机播放	在「播放清单」上面按图标，或打「单曲循环」「随机播放」
+4	new	en	Repeat and shuffle	Press the icons above the queue, or type "repeat this song" or "shuffle"
+4	new	ja	リピートとシャッフル	再生リストの上のアイコン、または「この曲をリピート」「シャッフル」と入力
+4	new	ko	반복과 셔플	재생 목록 위의 아이콘을 누르거나 "한 곡 반복", "셔플"이라고 입력
+5	new	zh-TW	太晚會催你去睡	半夜一點以後。不想被催，打「不要催我」，或在設定裡關掉
+5	new	zh-CN	太晚会催你去睡	半夜一点以后。不想被催，打「不要催我」，或在设置里关掉
+5	new	en	A nudge to bed	After 1 a.m. You can turn it off in the settings
+5	new	ja	夜ふかしすると声かけ	夜中の1時から。設定でオフにできます
+5	new	ko	늦으면 자라고 재촉	새벽 1시부터. 설정에서 끌 수 있어요
+6	fix	zh-TW	有些歌打不開，或從網站搜尋到了卻抓不下來
+6	fix	zh-CN	有些歌打不开，或从网站搜索到了却抓不下来
+6	fix	en	Some songs would not open, or could not be fetched after a search
+6	fix	ja	開けない曲や、検索で見つけても取り込めない曲があった
+6	fix	ko	열리지 않거나, 검색해도 가져올 수 없는 노래가 있던 문제
+7	fix	zh-TW	英文聊天一直講一樣的話
+7	fix	zh-CN	英文聊天一直讲一样的话
+7	fix	en	Repeating themselves when you chat in English
+7	fix	ja	英語で話すと同じことばかり言っていた
+7	fix	ko	영어로 대화하면 같은 말만 하던 문제
+8	fix	zh-TW	問「我在幹嘛？」時答得太籠統，現在會講出畫面上的東西
+8	fix	zh-CN	问「我在干嘛？」时答得太笼统，现在会讲出画面上的东西
+8	fix	en	Vague answers to "What am I doing?": they now name things on your screen
+8	fix	ja	「何してると思う？」の答えがあいまいだった。今は画面にある物を話します
+8	fix	ko	"나 뭐 하고 있어?"에 대충 답하던 문제. 이제 화면에 있는 것을 말해요
+9	fix	zh-TW	選了自己裝的 Ollama 模型卻沒有用到
+9	fix	zh-CN	选了自己装的 Ollama 模型却没有用到
+9	fix	en	A model from your own Ollama was ignored
+9	fix	ja	自分で入れた Ollama のモデルが使われていなかった
+9	fix	ko	직접 설치한 Ollama 모델이 쓰이지 않던 문제

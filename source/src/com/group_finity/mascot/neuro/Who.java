@@ -54,7 +54,7 @@ final class Who {
 
     static boolean rude(String line) { return RUDE.matcher(line).find(); }
 
-    private static final Pattern RUDE_ENGLISH = Pattern.compile("(?i)\\b(?:fuck\\w*|shit\\w*|bitch\\w*|whore|slut\\w*|sex\\w*|nude|naked|porn\\w*|rape\\w*|cunt|ass(?:hole)?|bastard|dick|retard\\w*|nigg\\w*|kill (?:you|yourself|myself)|go die|slaves?)\\b"),
+    private static final Pattern RUDE_ENGLISH = Pattern.compile("(?i)\\b(?:fuck\\w*|shit\\w*|bitch\\w*|whore|slut\\w*|sex\\w*|nude|naked|porn\\w*|rape\\w*|cunt|ass(?:hole)?|bastard|dick|retard\\w*|nigg\\w*|kill (?:you|yourself|myself)|go die|slaves?|tarts?|hoe|pussy)\\b"),
         SERVANT_ENGLISH = Pattern.compile("(?i)\\bas an? (?:ai|digital|virtual|desktop|language)\\b|language model|how (?:can|may) i (?:help|assist)|\\bassist(?:ance|ant)?\\b|here to (?:help|listen|support|chat)|feel free|let me know|anything else|happy to help|is there anything"
             + "|i (?:don't|do not) have (?:feelings|personal|emotions|the ability|access)|\\bi cannot\\b|unable to|would you like me to|sorry to hear|it's important to|\\bi understand\\b|\\bexamples?\\b|in english");
 

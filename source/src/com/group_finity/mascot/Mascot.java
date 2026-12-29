@@ -81,6 +81,7 @@ implements Serializable {
                 Mascot.this.mouseReleased(e);
             }
         });
+        com.group_finity.mascot.neuro.Drop.accept(this, this.getWindow().asComponent());
         this.getWindow().asComponent().addMouseMotionListener(new MouseMotionListener(){
 
             @Override

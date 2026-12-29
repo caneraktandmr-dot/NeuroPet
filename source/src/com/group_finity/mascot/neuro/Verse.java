@@ -28,7 +28,7 @@ final class Verse {
 
     private static final Map<String, String> NAMES = new HashMap<String, String>();
     static {
-        NAMES.put("zh-TW", "Traditional Chinese (Taiwan usage)"); NAMES.put("zh-CN", "Simplified Chinese"); NAMES.put("ja", "Japanese"); NAMES.put("ko", "Korean"); NAMES.put("en", "English"); NAMES.put("tr", "Turkish");
+        NAMES.put("zh-TW", "Traditional Chinese (Taiwan usage)"); NAMES.put("zh-CN", "Simplified Chinese"); NAMES.put("ja", "Japanese"); NAMES.put("ko", "Korean"); NAMES.put("en", "English");
     }
 
     /** In the background, once for each song and language. */
@@ -101,8 +101,8 @@ final class Verse {
     /** Nothing in it but this language, and at most a name out of the line itself. */
     static boolean fits(String z, String s, String lang) {
         if (z == null || z.isEmpty() || z.length() > Math.max(24, s.length() * 2)) return false;
-        if (!Lang.typed(z).equals(lang.equals("tr") ? "en" : lang.substring(0, 2)) && !(lang.equals("ja") && Lang.typed(z).equals("zh"))) return false;
-        if (lang.equals("en") || lang.equals("tr")) return true;
+        if (!Lang.typed(z).equals(lang.substring(0, 2)) && !(lang.equals("ja") && Lang.typed(z).equals("zh"))) return false;
+        if (lang.equals("en")) return true;
         if (lang.startsWith("zh") && Pattern.compile("[^\\u4e00-\\u9fff\\u3000-\\u303f\\uff00-\\uffefA-Za-z0-9 ,.!?…—'%-]").matcher(z).find()) return false;
         Matcher m = Pattern.compile("[A-Za-z]+").matcher(z);
         List<String> own = Arrays.asList(s.split("[^A-Za-z]+"));

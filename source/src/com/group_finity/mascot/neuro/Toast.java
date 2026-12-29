@@ -15,6 +15,7 @@ import java.awt.Window;
 import java.awt.event.MouseAdapter;
 import java.awt.event.MouseEvent;
 import java.awt.geom.RoundRectangle2D;
+import java.io.File;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.IntConsumer;
@@ -36,6 +37,28 @@ public final class Toast {
     private java.awt.image.BufferedImage picture = null;
     private static final List<Toast> cards = new ArrayList<Toast>();
 
+    /** The file that is dragged out of the card with its picture (always as a copy: it stays where it is), or null. */
+    volatile File file = null;
+    private volatile boolean dragging = false;
+    /** Goes away by itself after a while, but not out of the user's hand. */
+    void shutIn(long ms) { Brain.later(ms, () -> { if (dragging) shutIn(4000); else shut(); }); }
+    static final class Carried implements java.awt.datatransfer.Transferable {
+        final List<File> l; Carried(File f) { l = java.util.Collections.singletonList(f.getAbsoluteFile()); }
+        @Override public java.awt.datatransfer.DataFlavor[] getTransferDataFlavors() { return new java.awt.datatransfer.DataFlavor[]{java.awt.datatransfer.DataFlavor.javaFileListFlavor}; }
+        @Override public boolean isDataFlavorSupported(java.awt.datatransfer.DataFlavor d) { return d.equals(java.awt.datatransfer.DataFlavor.javaFileListFlavor); }
+        @Override public Object getTransferData(java.awt.datatransfer.DataFlavor d) { return l; }
+    }
+    private void canBeDragged(final JLabel p) {
+        p.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
+        p.addMouseListener(new MouseAdapter() { });                          // a press on the picture is no click on the card
+        java.awt.dnd.DragSource.getDefaultDragSource().createDefaultDragGestureRecognizer(p, java.awt.dnd.DnDConstants.ACTION_COPY, e -> {
+            File f = file; if (f == null || !f.isFile()) return;
+            try {
+                dragging = true;
+                e.startDrag(java.awt.dnd.DragSource.DefaultCopyDrop, new Carried(f), new java.awt.dnd.DragSourceAdapter() { @Override public void dragDropEnd(java.awt.dnd.DragSourceDropEvent x) { dragging = false; } });
+            } catch (Throwable t) { dragging = false; }
+        });
+    }
     private JWindow w;
     private Timer life, anim;
     private boolean translucent;
@@ -129,7 +152,7 @@ public final class Toast {
             JLabel m = new JLabel(small == null ? " " : small);
             m.setFont(NeuroSettings.ui(Font.PLAIN, 11.5f));
             m.setForeground(new Color(0x9C, 0x90, 0xB2));
-            if (picture != null) { JLabel p = new JLabel(new javax.swing.ImageIcon(picture)); p.setHorizontalAlignment(JLabel.LEFT); below.add(p, BorderLayout.NORTH); } else
+            if (picture != null) { JLabel p = new JLabel(new javax.swing.ImageIcon(picture)); p.setHorizontalAlignment(JLabel.LEFT); try { canBeDragged(p); } catch (Throwable x) { } below.add(p, BorderLayout.NORTH); } else
             below.add(m, BorderLayout.NORTH);
             JPanel row = new JPanel(new FlowLayout(FlowLayout.LEFT, 0, 0));
             row.setOpaque(false);

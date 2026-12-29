@@ -8,6 +8,7 @@ import com.sun.jna.WString;
 import com.sun.jna.win32.StdCallLibrary;
 import java.awt.Point;
 import java.io.File;
+import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.util.ArrayDeque;
@@ -202,6 +203,7 @@ public final class Songs {
         private static int count = 0;
         private final String name = "neurosong" + ++count;
         private boolean open, paused;
+        private File copy;
 
         private String ask(String c) {
             char[] b = new char[256];
@@ -209,8 +211,52 @@ public final class Songs {
             if (e != 0) { log.fine("mci " + e + ": " + c); return null; }
             return Native.toString(b);
         }
+        /** It refuses songs with words or a big picture inside, names it cannot read, and whatever is not really an mp3: those are played from a copy, as they are but without what is around the sound, else as plain sound. */
         @Override public boolean open(File f) {
             if (mm == null) mm = Native.load("winmm", Mm.class);
+            if (direct(f)) return true;
+            for (int way = 0; way < 2 && f.isFile(); way++) {
+                try {
+                    copy = new File(copies(), name + "-" + Long.toString(System.nanoTime(), 36) + (way == 0 ? ".mp3" : ".wav"));
+                    copy.deleteOnExit();
+                    if (way == 0) bare(f, copy); else if (!flac(f)) Score.plain(f, copy); else { File g = new File(copy.getPath() + ".flac"); try { bare(f, g); Score.plain(g, copy); } finally { g.delete(); } }
+                    if (direct(copy)) { log.info("played from a copy: " + f.getName()); return true; }
+                } catch (Throwable t) { log.log(Level.INFO, "copy of " + f.getName(), t); }
+                copy.delete();
+            }
+            return false;
+        }
+        /** Windows reads it only under its own name. */
+        private static boolean flac(File f) throws IOException { try (java.io.InputStream in = Files.newInputStream(f.toPath())) { return in.read() == 'f' && in.read() == 'L' && in.read() == 'a' && in.read() == 'C'; } }
+        private static File place;
+        /** Where the copies are; what a pet that was cut off has left there goes away. */
+        private static synchronized File copies() throws IOException {
+            if (place == null) {
+                File d = new File(System.getProperty("java.io.tmpdir"), "NeuroPet");
+                if (!d.isDirectory() && !d.mkdirs()) throw new IOException("no folder " + d);
+                File[] old = d.listFiles((x, n) -> n.matches("neurosong\\d+-\\w+\\.(mp3|wav)(\\.flac)?"));
+                if (old != null) for (File x : old) x.delete();
+                place = d;
+            }
+            return place;
+        }
+        /** The song without the tags in front of it (ID3v2): they are not needed to play it. */
+        static void bare(File f, File to) throws IOException {
+            try (java.io.RandomAccessFile in = new java.io.RandomAccessFile(f, "r"); java.io.OutputStream out = new java.io.BufferedOutputStream(Files.newOutputStream(to.toPath()))) {
+                long at = 0;
+                byte[] h = new byte[10];
+                while (at + 10 < in.length()) {
+                    in.seek(at); in.readFully(h);
+                    if (h[0] != 'I' || h[1] != 'D' || h[2] != '3') break;
+                    at += 10 + ((h[6] & 127) << 21 | (h[7] & 127) << 14 | (h[8] & 127) << 7 | h[9] & 127) + ((h[5] & 16) != 0 ? 10 : 0);
+                }
+                if (at >= in.length()) at = 0;
+                in.seek(at);
+                byte[] b = new byte[1 << 16];
+                for (int n; (n = in.read(b)) > 0; ) out.write(b, 0, n);
+            }
+        }
+        private boolean direct(File f) {
             String p = f.getAbsoluteFile().toPath().normalize().toString();
             if (p.length() > 120 || !StandardCharsets.US_ASCII.newEncoder().canEncode(p)) {                              // it does not like long names
                 if (files == null) files = Native.load("kernel32", Files32.class);
@@ -229,7 +275,7 @@ public final class Songs {
         @Override public void play() { ask((paused ? "resume " : "play ") + name); paused = false; }
         @Override public void pause() { ask("pause " + name); paused = true; }
         @Override public void volume(double v) { ask("setaudio " + name + " volume to " + Math.max(0, Math.min(1000, Math.round(v * 1000)))); }
-        @Override public void close() { if (open) ask("close " + name); open = false; }
+        @Override public void close() { if (open) ask("close " + name); open = false; if (copy != null) { copy.delete(); copy = null; } }
     }
 
     // ------------------------------------------------------------ the song that is sung
@@ -267,8 +313,11 @@ public final class Songs {
     public static boolean on() { Show s = now; return s != null && !s.over; }
     static boolean sounding() { Show s = now; return s != null && !s.over && s.running; }
     static String title() { Show s = now; return s == null ? null : s.song.title; }
+    static Song current() { Show s = now; return s == null || s.over ? null : s.song; }
     static double seconds() { Show s = now; return s == null ? -1 : s.place(); }
     /** Does she sing in it? */
+    /** The turtle sits on her head while they sing. */
+    static boolean carries(Mascot m) { Show s = now; return s != null && !s.over && !s.stop && s.rider != null && !s.cast.isEmpty() && s.cast.get(0) == m; }
     public static boolean sings(Mascot m) { Show s = now; return s != null && !s.over && !s.stop && (s.cast.contains(m) || s.rider == m); }
     /** The beat they dance to, while there is a song (see Music). Not a number: there is none. */
     static double beats(double later) { Show s = now; return s == null || s.over || !s.begun ? Double.NaN : s.add + s.song.beat(s.place() + later); }
@@ -401,7 +450,7 @@ public final class Songs {
                 Karaoke.seek(s.file, s.seconds);
                 if (before != null) before.thread.join(3000);
                 if (show.stop || newest != show) return;                                                                // another one was asked for meanwhile
-                now = show;
+                now = show; Diary.count("song");
                 Encore.close();
                 run(show);
             } catch (Throwable t) { log.log(Level.WARNING, "song", t); }

@@ -38,6 +38,8 @@ public final class SmoothWindow {
     private final Memory args = new Memory(32);                  // place 0, size 8, from 16, blend 24
     private Pointer dc, bitmap, oldBitmap, bits;
     private int w, h;
+    /** For the tests: everything so far to the side that nobody sees it. */
+    public static volatile int shift = 0;
     private boolean closed, ghost;
 
     /** Never takes a click, is no window one can switch to. */
@@ -66,7 +68,7 @@ public final class SmoothWindow {
         want = ghost || NeuroExtras.isClickThrough() ? want | 0x20 : want & ~0x20;
         if (want != style) User32.INSTANCE.SetWindowLongW(hwnd, -20, want);
         if (px != null) bits.write(0, px, 0, w * h);
-        args.setInt(0, x); args.setInt(4, y); args.setInt(8, w); args.setInt(12, h); args.setInt(16, 0); args.setInt(20, 0);
+        args.setInt(0, x + shift); args.setInt(4, y); args.setInt(8, w); args.setInt(12, h); args.setInt(16, 0); args.setInt(20, 0);
         args.setInt(24, 0x01000000 | Math.max(0, Math.min(255, alpha)) << 16);
         return Lib.usr.UpdateLayeredWindow(hwnd, null, args, args.share(8), dc, args.share(16), 0, args.share(24), 2) != 0;
     }

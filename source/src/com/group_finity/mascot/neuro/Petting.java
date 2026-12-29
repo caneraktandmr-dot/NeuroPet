@@ -80,8 +80,8 @@ public final class Petting {
     }
 
     /** "Neuron/shime1" for the picture it shows now. */
-    private static String picture(Mascot m) {
-        MascotImage i = m.getImage();
+    private static String picture(Mascot m) { return name(m.getImage()); }
+    static String name(MascotImage i) {
         if (i == null) return "";
         synchronized (names) {
             String n = names.get(i);

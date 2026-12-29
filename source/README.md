@@ -1,8 +1,8 @@
-# Source code of NeuroPet 2026.12.29
+# Source code of NeuroPet 2026.12.29-2
 
-This is the complete source code of `Neurolings.jar` in NeuroPet 2026.12.29. The program is under [GPL-3.0](../LICENSE); there is no warranty.
+This is the complete source code of `Neurolings.jar` in NeuroPet 2026.12.29-2. The program is under [GPL-3.0](https://github.com/Weiwei1129/NeuroPet/blob/main/LICENSE); there is no warranty.
 
-這裡是 NeuroPet 2026.12.29 主程式 `Neurolings.jar` 的完整原始碼，整體以 [GPL-3.0](../LICENSE) 授權，不提供任何擔保。
+這裡是 NeuroPet 2026.12.29-2 主程式 `Neurolings.jar` 的完整原始碼，整體以 [GPL-3.0](https://github.com/Weiwei1129/NeuroPet/blob/main/LICENSE) 授權，不提供任何擔保。
 
 ## Build / 編譯
 
@@ -21,7 +21,7 @@ You need a JDK 8. Run `build.bat` (Windows) or `sh build.sh`. It makes `Neurolin
 | `lib` | JNA (Apache-2.0 or LGPL-2.1), AbsoluteLayout (CDDL / GPLv2+CPE), NimROD Look and Feel (LGPL); not changed / 沒有改過 | their own |
 | `package` | `Start.bat` and the voice server, as they are in the package / 安裝包裡的啟動檔和語音程式 | GPL-3.0 |
 
-`resources/heads.tsv`, `neuro_who.bin` and `neuro_singing.txt` are tables of numbers measured from the pictures and the songs. The pictures, the songs, the voice and the models are not part of the program and are not under the GPL: see [授權與來源](../授權與來源.md).
+`resources/heads.tsv`, `neuro_who.bin` and `neuro_singing.txt` are tables of numbers measured from the pictures and the songs. The pictures, the songs, the voice and the models are not part of the program and are not under the GPL: see [授權與來源](https://github.com/Weiwei1129/NeuroPet/blob/main/授權與來源.md).
 
 ## What we changed / 我們改了什麼
 

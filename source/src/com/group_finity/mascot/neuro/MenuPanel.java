@@ -80,8 +80,7 @@ final class MenuPanel extends JPanel {
         if (NeuroCfg.on("Cookies")) home.tiles.add(tile(me, "餅乾", COOKIE, NeuroUi.cookies(m)));
         home.tiles.add(tile(me, "猜拳", '\uE7FC', NeuroUi.game(m, who)));
         home.tiles.add(tile(me, "跳舞", '\uE805', NeuroUi.dances(m)));
-        JMenuItem photo = NeuroUi.photo(m);
-        home.tiles.add(new Tile("拍照", '\uE722', photo.getToolTipText(), () -> { close.run(); photo.doClick(0); }));
+        home.tiles.add(tile(me, "拍照", '\uE722', NeuroUi.photo(m)));
         home.tiles.add(tile(me, "專心", '\uE916', NeuroUi.focus(m)));
         if (NeuroCfg.on("Reminders")) home.tiles.add(tile(me, "提醒", '\uEA8F', NeuroUi.later(m, who)));
         JMenu act = new JMenu("叫牠做…"); for (boolean can : new boolean[]{true, false}) for (JMenuItem i : acts) if (i.isEnabled() == can) act.add(i);     // what she cannot do just now comes last

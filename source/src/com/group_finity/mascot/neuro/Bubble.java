@@ -74,10 +74,6 @@ public final class Bubble {
             int size = clamp(parseInt(cfg.apply("BubbleFontSize"), 16), 10, 40);
             s.caption = !"bubble".equalsIgnoreCase(cfg.apply("BubbleStyle"));
             s.latin = resolve(cfg.apply("BubbleLatinFont"), size + 2, 'A');
-            if (("tr".equals(cfg.apply("Language")) || "tr".equals(cfg.apply("Subtitle"))) && s.latin != null && !s.latin.canDisplay('\u011f')) {
-                Font trFont = new Font("Segoe UI", Font.BOLD, size + 1);
-                if (!trFont.getFamily().equals(Font.DIALOG) && trFont.canDisplay('\u011f')) s.latin = trFont;
-            }
             s.cjk = resolve(cfg.apply("BubbleCjkFont"), size, '中');
             s.dialog = new Font(Font.DIALOG, Font.BOLD, size);
             s.maxW = clamp(parseInt(cfg.apply("BubbleMaxWidth"), 260), 120, 600);
@@ -432,8 +428,9 @@ public final class Bubble {
             }
             double sx = bi(ni) > 0 ? (double) b.width / bi(ni) : 1.0;
             double sy = bh(ni) > 0 ? (double) b.height / bh(ni) : 1.0;
-            return new Rectangle(b.x + (int) Math.round(rel.x * sx), b.y + (int) Math.round(rel.y * sy),
-                Math.max(1, (int) Math.round(rel.width * sx)), Math.max(1, (int) Math.round(rel.height * sy)));
+            int hat = Wear.above(m, rel.y);                       // the hat stands out above the head
+            return new Rectangle(b.x + (int) Math.round(rel.x * sx), b.y + (int) Math.round(rel.y * sy) - hat,
+                Math.max(1, (int) Math.round(rel.width * sx)), Math.max(1, (int) Math.round(rel.height * sy)) + hat);
         } catch (Throwable t) { return b; }
     }
 

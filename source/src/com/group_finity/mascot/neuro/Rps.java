@@ -182,7 +182,7 @@ final class Rps {
                 feel(won, 6, 0); feel(lost, -4, 0);
                 a.go(Player.LOWER); b.go(Player.LOWER); if (j != null) j.down();
                 Roles.pause(400);
-                if (bet) { Cookie.toHer(pot, won); Brain.later(150, () -> Brain.actSoon(lost, 4, "SitDown")); }
+                if (bet) { Bank.moves(lost, won, 1); Cookie.toHer(pot, won); Brain.later(150, () -> Brain.actSoon(lost, 4, "SitDown")); }
                 else Brain.later(150, () -> { Brain.actSoon(won, 4, "HeartHeartHeart", "Wink", "Dance"); Brain.actSoon(lost, 4, "SitDown"); });
                 last = System.currentTimeMillis();
                 return;
@@ -267,7 +267,8 @@ final class Rps {
                     int r = she == you ? 0 : beats(you, she) ? 1 : -1;
                     if (j != null) j.up(r == 0 ? NOBODY : r > 0 ? YOU : flag(m), r < 0 ? a.x > j.x : r > 0 ? a.x < j.x : j.right);
                     tell("show " + NAMES[you] + " " + NAMES[she] + (r == 0 ? " draw" : r > 0 ? " you" : " she"));
-                    if (bet && r != 0) { if (r > 0) Cookie.toUser(pot); else Cookie.toHer(pot, m); }
+                    if (r != 0) Diary.count(r > 0 ? "win" : "lose");
+                    if (bet && r != 0) { if (r > 0) { Bank.moves(m, null, 1); Cookie.toUser(pot); } else { Bank.moves(null, m, 1); Cookie.toHer(pot, m); } }
                     if (!noCards) Toast.show(NeuroUi.face(m), r == 0 ? "平手，再來一次" : r > 0 ? "你贏了！" : "你輸了", Lang.t("你出{x}，{y} 出{z}").replace("{x}", Lang.t(NAMES[you])).replace("{y}", name).replace("{z}", Lang.t(NAMES[she])) + (bet && r > 0 ? dot() + Lang.t("兩塊餅乾都是你的。放到誰手上，誰才會吃") : bet && r < 0 ? dot() + Lang.t("兩塊餅乾都歸 {x}").replace("{x}", name) : ""), NeuroSettings.ACCENT);
                     Brain.sayCategory(m, r == 0 ? "rps.draw" : bet ? r > 0 ? "rps.yours" : "rps.pay" : r > 0 ? "rps.lost" : "rps.won", true);
                     hush(m, bet ? 4600 : 3200);

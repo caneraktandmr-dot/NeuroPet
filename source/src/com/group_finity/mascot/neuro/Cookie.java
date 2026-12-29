@@ -66,6 +66,7 @@ public final class Cookie {
     private static final BufferedImage[] pics = new BufferedImage[BITES];
 
     static boolean on() { return NeuroCfg.on("Cookies"); }
+    static double width(Piece p) { return SIZE * Songs.scaling(); }
     static int count() { synchronized (all) { return all.size(); } }
     static List<Piece> pieces() { synchronized (all) { return new ArrayList<Piece>(all); } }
 
@@ -138,10 +139,11 @@ public final class Cookie {
                 synchronized (all) { l = new ArrayList<Piece>(all); }                               // (after the step: what has just been swept away must not come down again)
                 for (Piece p : l) try { if (CookieHeap.placed(p)) { if (p.w != null) show(p); continue; } busy = true; move(p, a, now); show(p); } catch (Throwable t) { log.log(Level.FINE, "cookie", t); }
                 if (now - think > 200) { think = now; try { think(l, now); } catch (Throwable t) { log.log(Level.FINE, "cookie", t); } }
-                CookieHeap.show(a);
+                CookieHeap.show(a); Replay.crumbs(l);
                 Thread.sleep(busy ? 25 : 60);
             }
         } catch (InterruptedException e) { }
+        Replay.crumbs(new ArrayList<Piece>());
         if (!on()) clear(); else CookieHeap.show(area(null));                                  // (somebody may have got a new one just now)
     }
     /** Test hook: the other button. */
@@ -242,8 +244,10 @@ public final class Cookie {
         p.x = best.getAnchor().x; 
         if (!Brain.actNow(best, "Snack")) { p.comes = null; later(p, best); return; }
         Brain.Life li = Brain.life(best);
+        if (victim != best) Diary.count("cookie");
         li.mood = Math.min(100, li.mood + 5); li.affinity = Math.min(100, li.affinity + (victim == best ? 0.3 : 0.8));
         boolean won = p.yours; p.yours = false; p.way = 0;
+        if (victim == best) Bank.theft(best, -1); else if (victim != null || won) Bank.moves(null, best, 1);
         p.victim = null;
         final Mascot who = best; boolean robbed = victim != null && victim != best && !Brain.left(victim);
         if (robbed) Brain.later(1600, () -> Brain.inTurn(who, 16, () -> Brain.sayCategory(who, "cookie.gift", true)));      // first the other one complains
@@ -433,6 +437,8 @@ public final class Cookie {
         flyTo(p, m, false);
         if (!hers) p.victim = victim;                                        // she wants it back
         if (!Brain.actNow(m, "Snack")) { p.to = p.comes = null; p.victim = victim; return false; }
+        if (!hers) Diary.count("cookie");
+        if (hers) Bank.theft(m, -1); else if (victim != null) Bank.moves(null, m, 1);
         Brain.Life l = Brain.life(m); l.mood = Math.min(100, l.mood + 5); if (victim == null || hers) l.affinity = Math.min(100, l.affinity + 0.5);
         tell("catches " + Brain.base(m.getImageSet()));
         Brain.later(260, () -> Brain.sayCategory(m, hers ? "cookie.catch" : victim != null ? "cookie.intercept" : "cookie.nice", true));
@@ -652,7 +658,7 @@ public final class Cookie {
         if (p == null || p.held) return false;
         final Mascot was = p.owner;
         if (p.to == m) {                                                    // caught, or taken back out of the hand
-            boolean hop = p.hop; p.to = null; p.comes = p.wanted = null; p.owner = m; p.way = 0; p.lies = false; p.vx = p.vy = 0;
+            boolean hop = p.hop; if (hop) Bank.theft(m, -1); p.to = null; p.comes = p.wanted = null; p.owner = m; p.way = 0; p.lies = false; p.vx = p.vy = 0;
             tell((hop ? "snatched " : "caught ") + Brain.base(m.getImageSet())); tell("takes " + Brain.base(m.getImageSet()));
             return true;
         }
@@ -661,18 +667,19 @@ public final class Cookie {
         CookieHeap.out(p); p.comes = null; p.wanted = null; p.owner = m; p.way = 0; p.lies = false; p.vx = p.vy = 0;
         if (hers == m) {
             p.victim = null;
+            if (was == null) Bank.theft(m, -1); else { Bank.theft(m, -1); Bank.moves(was, null, 1); }         // (out of other hands: that one had it from the user)
             tell("picks up");
             Brain.later(200, () -> Brain.sayCategory(m, was != null && !turtle(m) ? "cookie.retake" : way == 1 ? "cookie.mypick" : "cookie.back", true));
             if (was != null) { Brain.Life l = Brain.life(was); l.mood = Math.max(0, l.mood - 3); if (!turtle(was) && !turtle(m)) Brain.later(1500, () -> Brain.inTurn(was, 14, () -> Brain.sayCategory(was, "cookie.jealous", true))); }
         } else if (hers != null) {                                         // somebody else has been quicker
-            tell("finds " + Brain.base(m.getImageSet()));
+            tell("finds " + Brain.base(m.getImageSet())); Bank.moves(null, m, 1);
             Brain.later(100, () -> Brain.sayCategory(m, "cookie.find", true));
             protest(p, hers, m, 900);
         } else if (was != null) {
             Brain.Life l = Brain.life(was); l.mood = Math.max(0, l.mood - 6);
             Brain.sayCategory(m, "cookie.rob", true);
             Brain.later(600, () -> Brain.inTurn(was, 14, () -> Brain.sayCategory(was, "cookie.robbed", true)));
-            tell("robbed");
+            tell("robbed"); Bank.moves(was, m, 1);
         } else if (way == 1) Brain.later(200, () -> Brain.sayCategory(m, "cookie.pick", true));
         tell("takes " + Brain.base(m.getImageSet()));
         return true;
@@ -743,7 +750,7 @@ public final class Cookie {
         Brain.touch(Brain.life(was));
         Brain.life(was).mood = Math.max(0, Brain.life(was).mood - 4);
         Brain.life(was).cooldownUntil = 0;
-        tell("stolen " + Brain.base(was.getImageSet()));
+        tell("stolen " + Brain.base(was.getImageSet())); Bank.theft(was, 1);
         Brain.later(20, () -> chase(p, p.taken));                                                  // at once, before she thinks of something else
         Brain.later(60, () -> Brain.sayCategory(was, "cookie.stolen", true));
     }

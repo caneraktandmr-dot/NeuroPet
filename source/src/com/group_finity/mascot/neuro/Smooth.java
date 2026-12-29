@@ -145,7 +145,7 @@ public final class Smooth {
     /** The mascot shows nothing for the moment. */
     public static void hidden(Mascot m) {
         Pet p = pets.get(m);
-        if (p != null) synchronized (p.ring) { p.count = 0; p.shown = false; }
+        if (p != null) { synchronized (p.ring) { p.count = 0; p.shown = false; } Replay.gone(m); }
     }
 
     /** The mascot is gone, or it is drawn the original way again. */
@@ -155,8 +155,12 @@ public final class Smooth {
         if (p == null) return;
         synchronized (p.ring) { p.off = true; }
         p.shown = false;
+        Replay.gone(m);
         p.win.close();
     }
+
+    /** Everybody is drawn once more: they wear something else now. */
+    static void refresh() { if (!pets.isEmpty()) wake(); }
 
     private static void wake() {
         synchronized (wake) {
@@ -307,8 +311,10 @@ public final class Smooth {
             // which picture
             int[] px = original(a.img);
             if (px == null) return more;
-            int w = a.img.getSize().width, h = a.img.getSize().height;
-            double dx = Math.rint((x - a.img.getCenter().x) * 16) / 16, dy = Math.rint((y - a.img.getCenter().y) * 16) / 16;
+            int w = a.img.getSize().width, h = a.img.getSize().height, ox = 0, oy = 0;
+            Wear.Look hat = Wear.dress(p.m, a.img, a.look, px, w, h);                    // with a hat on it is a little larger
+            if (hat != null) { px = hat.px; w = hat.w; h = hat.h; ox = hat.ox; oy = hat.oy; }
+            double dx = Math.rint((x - a.img.getCenter().x - ox) * 16) / 16, dy = Math.rint((y - a.img.getCenter().y - oy) * 16) / 16;
             boolean moved = !p.shown || x != p.shownX || y != p.shownY || px != p.px, same = p.shown && px == p.px
                 && dx == p.dx && dy == p.dy && alpha == p.alpha && a.through == p.through;
             if (same) { p.shownX = x; p.shownY = y; return more; }
@@ -332,6 +338,7 @@ public final class Smooth {
             p.px = px; p.dx = dx; p.dy = dy; p.alpha = alpha; p.through = a.through;
             p.shownX = x; p.shownY = y; p.left = left; p.top = top; p.shown = true;
             drawn++;
+            Replay.saw(p.m, a.img, a.look, dx + ox, dy + oy, alpha);
             List<double[]> tr = trace;
             if (tr != null) tr.add(new double[]{frame, System.identityHashCode(p.m), x, y, System.identityHashCode(a.img), now() - t0});
             List<int[]> sh = shots;
