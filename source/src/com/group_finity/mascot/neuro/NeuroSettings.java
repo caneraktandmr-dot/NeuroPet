@@ -68,7 +68,7 @@ final class NeuroSettings {
         if (f == null) {
             f = Font.DIALOG;
             for (String x : (lang.equals("ja") ? "Yu Gothic UI,Meiryo UI,Meiryo,Yu Gothic,MS UI Gothic" : lang.equals("ko") ? "Malgun Gothic,Gulim" : lang.equals("zh-CN") ? "Microsoft YaHei UI,Microsoft YaHei,SimSun"
-                    : lang.equals("en") ? "Segoe UI,Tahoma" : "Microsoft JhengHei UI,Microsoft JhengHei,微軟正黑體").split(","))
+                    : (lang.equals("en") || lang.equals("tr")) ? "Segoe UI,Tahoma" : "Microsoft JhengHei UI,Microsoft JhengHei,微軟正黑體").split(","))
                 if (!new Font(x, Font.PLAIN, 12).getFamily().equals(Font.DIALOG)) { f = x; break; }
             FAMILY.put(lang, f);
         }
@@ -753,7 +753,7 @@ final class NeuroSettings {
         for (int i = 0; i < none.length; i++) { off[i] = i == 0 ? "off" : Lang.ALL[i - 1]; none[i] = i == 0 ? "不顯示" : Lang.NAMES[i - 1]; auto[i] = i == 0 ? "auto" : Lang.ALL[i - 1]; names[i] = i == 0 ? "跟 Windows 一樣" : Lang.NAMES[i - 1]; }
         Card a = new Card(p, "牠們");
         combo(a, "Language", "文字", "頭上出現的字", Lang.NAMES, Lang.ALL, false);
-        segmented(a, "VoiceLanguage", "語音", "只有英文和中文兩種", new String[]{"英文", "中文"}, new String[]{"en", "zh"});
+        segmented(a, "VoiceLanguage", "語音", "只有英文和中文兩種", new String[]{"英文", "中文", "Türkçe"}, new String[]{"en", "zh", "tr"});
         combo(a, "Subtitle", "翻譯字幕", "在字的下面用小字附上翻譯", none, off, false);
         final String jaKo = "日文和韓文：台詞庫裡的句子都翻好了。小模型臨時想的話，日文和韓文翻得不好，所以選了這兩種的時候，牠們自己開口只講台詞庫裡的話；你跟牠們說話時還是會回答，只是偶爾會怪怪的。";
         if (!first) { a.note(jaKo); addressRows(new Card(p, "稱呼")); }

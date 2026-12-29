@@ -24,11 +24,12 @@ public final class VoiceClips {
         Map<String, String> m = new HashMap<String, String>();
         read("", m);
         read("en/", m);
+        read("tr/", m);
         map = m;
     }
 
-    /** The folder of the recordings of these words: English ones are kept apart. */
-    static String folder(String words) { return Lang.written(words, "en") ? "en/" : ""; }
+    /** The folder of the recordings of these words: English and Turkish ones are kept apart. */
+    static String folder(String words) { return "tr".equals(Lang.voice()) ? "tr/" : Lang.written(words, "en") ? "en/" : ""; }
 
     private static void read(String folder, Map<String, String> m) {
         File f = new File(DIR, folder + "manifest.tsv");

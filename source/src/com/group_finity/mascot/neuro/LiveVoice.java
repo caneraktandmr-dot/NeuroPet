@@ -157,8 +157,10 @@ public final class LiveVoice {
 
     private static byte[] ask(String set, String text) {
         String voice = "Eviling".equals(Brain.base(set)) ? "evil" : "neuro";
+        String lang = Lang.voice();
+        String spoken = "tr".equals(lang) ? text : Aloud.words(text);
         try {
-            Http.Resp r = Http.request("POST", url("/v1/audio/speech"), "{\"input\":" + Http.q(Aloud.words(text)) + ",\"voice\":" + Http.q(voice) + "}", 1000, 30000);
+            Http.Resp r = Http.request("POST", url("/v1/audio/speech"), "{\"input\":" + Http.q(spoken) + ",\"voice\":" + Http.q(voice) + ",\"lang\":" + Http.q(lang) + "}", 1000, 30000);
             if (r.code == 200 && r.body.length > 100) return r.body;
             log.warning("voice: " + r.code + " " + r.text());
         } catch (Throwable t) { log.log(Level.WARNING, "voice", t); }

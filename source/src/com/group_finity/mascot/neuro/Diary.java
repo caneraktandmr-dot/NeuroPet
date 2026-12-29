@@ -164,7 +164,7 @@ final class Diary {
     private static final int W = 360;
     private static Font font(int style, float size) { return NeuroMenus.font().deriveFont(style, size); }
     private static String date(Calendar c) {
-        java.util.Locale l = java.util.Locale.forLanguageTag(Lang.menu()); String p = Lang.menu().equals("en") ? "EEEE, MMMM d" : Lang.menu().equals("ko") ? "M월 d일 (E)" : Lang.menu().equals("ja") ? "M月d日（E）" : "M 月 d 日　EEEE";
+        java.util.Locale l = Lang.menu().equals("tr") ? new java.util.Locale("tr", "TR") : java.util.Locale.forLanguageTag(Lang.menu()); String p = Lang.menu().equals("en") ? "EEEE, MMMM d" : Lang.menu().equals("tr") ? "d MMMM EEEE" : Lang.menu().equals("ko") ? "M월 d일 (E)" : Lang.menu().equals("ja") ? "M月d日（E）" : "M 月 d 日　EEEE";
         return new SimpleDateFormat(p, l).format(c.getTime());
     }
     /** The rows of the page: only what has happened, five at the most. */

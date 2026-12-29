@@ -252,6 +252,11 @@ def english(text):
     """Without any Chinese in it everything is English, the numbers too."""
     return not re.search(r'[\u3400-\u9fff]', text) and re.search('[A-Za-z]', text) is not None
 
+def turkish(text):
+    """True when text contains Turkish-specific letters."""
+    import tr_g2p
+    return tr_g2p.is_turkish(text)
+
 def sentences(text, longest=110):
     """English is read in whole sentences, short ones together with the next; only what is very long is divided at a comma."""
     out = []
@@ -280,9 +285,15 @@ def runs(text):
     return out
 
 
-def read(text, meaning):
+def read(text, meaning, force_lang=None):
     """The sounds of a line and what its characters mean."""
-    r, phones, means = text_rules(), [], []
+    r = text_rules()
+    if force_lang == 'tr' or (force_lang is None and turkish(text) and not re.search(r'[\u3400-\u9fff]', text)):
+        import tr_g2p
+        p = tr_g2p.tr_to_phones(text)
+        if not p: return np.array([], 'i8'), np.zeros((0, 1024), 'f4')
+        return np.array(r['ids'](p, 'v2'), 'i8'), np.zeros((len(p), 1024), 'f4')
+    phones, means = [], []
     for lang, part in runs(text):
         p, per, norm = r['clean'](part, lang, 'v2')
         phones += r['ids'](p, 'v2')

@@ -41,18 +41,20 @@ class Voices:
             self.meaning, voices = nets[0].result(), [n.result() for n in nets[1:]]
         self.who = dict(zip(names, voices))
 
-    def say(self, name, text):
+    def say(self, name, text, lang=None):
         import numpy as np
         v, c, out, spent = self.who[name], self.c, [], [0, 0, 0]
         text = re.sub(r'（[^）]*）|\([^)]*\)', '', text)           # what she does is not read aloud
         text = re.sub(r"[^\w\s，。？！,.?!:：—…、；;～~'’%°+\-&「」『』《》]+", ' ', text).replace('_', ' ')
-        english = c.english(text)
+        is_tr = lang == 'tr' or (lang is None and c.turkish(text) and not re.search(r'[\u3400-\u9fff]', text))
+        english = c.english(text) or is_tr
         for part in c.sentences(text) if english else c.pieces(text):
             part = part.strip()
-            if not re.search(r'[\u4e00-\u9fffA-Za-z0-9]', part): continue
+            if not re.search(r'[\u4e00-\u9fffA-Za-z0-9çğıİöşüÇĞÖŞÜ]', part): continue
             if part[-1] not in c.ENDS: part += '.' if english else '。'
             t = [time.time()]
-            phones, means = c.read(part, self.meaning); t.append(time.time())
+            phones, means = c.read(part, self.meaning, 'tr' if is_tr else None); t.append(time.time())
+            if not len(phones): continue
             tokens = v.say(phones, means); t.append(time.time())
             if not len(tokens): continue
             x = v.wave(tokens, phones); t.append(time.time())
@@ -95,10 +97,11 @@ class Handler(BaseHTTPRequestHandler):
         try:
             q = json.loads(body.decode('utf-8'))
             text, name = str(q['input'])[:300], str(q.get('voice'))
+            lang = str(q.get('lang')) if q.get('lang') else None
             if name not in voice.who: return self.reply(400, {'detail': 'no such voice'})
             state['busy'] += 1
             try:
-                with one: wav = voice.say(name, text)
+                with one: wav = voice.say(name, text, lang)
             finally:
                 state['busy'] -= 1
                 last = time.time()
