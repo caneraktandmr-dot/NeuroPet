@@ -411,6 +411,7 @@ final class Ask {
     static {
         SPOKEN.put("en", "casual spoken English"); SPOKEN.put("zh-TW", "Traditional Chinese as spoken in Taiwan");
         SPOKEN.put("ja", "casual spoken Japanese"); SPOKEN.put("ko", "casual spoken Korean");
+        SPOKEN.put("tr", "casual spoken Turkish");
     }
 
     /**
@@ -519,10 +520,14 @@ final class Ask {
         return s;
     }
 
-    /** The same for Chinese, Japanese and Korean. */
+    /** The same for Chinese, Japanese, Korean and Turkish. */
     private static String foreign(String s, String line, String set, String to) {
         s = to.equals("zh-TW") ? Ollama.cleanLine(s, 70) : s.trim().split("\n")[0].replaceAll("^[\"「『“]+|[\"」』”]+$", "").trim();
         if (s == null || s.isEmpty()) return null;
+        if (to.equals("tr")) {
+            if (Lang.han(s) > 0 || s.matches("(?s).*[\\u3041-\\u30ff\\uac00-\\ud7a3].*") || s.length() < 2 || s.length() > 180) return null;
+            return s;
+        }
         String rest = s;
         for (String n : NAMES) rest = rest.replace(n, "");
         Matcher w = Pattern.compile("[A-Za-z][A-Za-z']+").matcher(rest);
@@ -584,7 +589,7 @@ final class Ask {
     }
     /** She looks at the screen: what she says about it (Chinese, or English when that is what the user reads or types), or null. {@code front}: the name of the window in front. */
     static String eye(String set, String text, String front, List<String> titles, String img) {
-        final boolean en = Lang.typed(text).equals("en") || Lang.text().equals("en"), evil = "Eviling".equals(Brain.base(set));
+        final boolean en = Lang.typed(text).equals("en") || Lang.text().equals("en") || Lang.text().equals("tr"), evil = "Eviling".equals(Brain.base(set));
         final String title = front == null ? null : shortTitle(front), facts = (front == null ? "" : front + " ") + String.join(" ", titles);
         final String sys = !en ? who(set) + "你對主人說話：「你」是主人，「我」是" + Who.name(set) + "自己。只用台灣的繁體中文說一到兩句話，不超過50個字，不要解釋。"
             : "You are " + Who.name(set) + ", " + (evil ? "a little villain with a sharp tongue who teases the user but secretly cares." : "silly, cheerful and far too confident.") + " Answer in English with two short sentences, at most 28 words.";

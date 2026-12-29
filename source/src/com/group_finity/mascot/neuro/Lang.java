@@ -55,7 +55,7 @@ public final class Lang {
 
     /** What the small model makes up can be shown in every language that is wanted. (Its Japanese and Korean are poor: there they only say what was translated by hand.) */
     static boolean free() { return Online.on() || easy(text()) && easy(voice()) && (small() == null || easy(small())); }
-    private static boolean easy(String l) { return l.equals("en") || l.startsWith("zh"); }
+    private static boolean easy(String l) { return l.equals("en") || l.equals("tr") || l.startsWith("zh"); }
 
     // ------------------------------------------------------------ the lines
 
