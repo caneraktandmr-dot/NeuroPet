@@ -24,8 +24,8 @@ import java.util.logging.Logger;
 public final class LiveVoice {
     private static final Logger log = Logger.getLogger(LiveVoice.class.getName());
     static final int PORT = Integer.getInteger("neuro.voicePort", 18601);     // (tests use another one)
-    static final long NEED_MB = 2300, LOW_MB = 700;                     // free memory to start with; below the second it gives its own back
-    static final long RETRY_MS = 5 * 60000L;
+    static final long NEED_MB = 1200, LOW_MB = 350;                     // free memory to start with; below the second it gives its own back
+    static final long RETRY_MS = 30 * 1000L;
     private static volatile Process server = null;
     private static volatile boolean up = false, starting = false;
     private static volatile long failedAt = 0, busySince = 0, lowSince = 0;
